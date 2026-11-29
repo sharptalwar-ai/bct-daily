@@ -2,36 +2,41 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "Reception reported 89 of 183 rooms occupied on Friday 27 Nov (48.6%), 42 of them Rabdan (43 on 26 Nov). There was 1 check-in (room 312) and 1 check-out (room 806). No new inquiries, viewings, bookings or renewals were logged; Reception handled 1 walk-in guest and 5 guest complaints, all resolved, and Operations assisted 3 walk-in site visits for 1BHK and premium units."
+  "text": "Reception reported 89 of 183 rooms occupied on Saturday 28 Nov (48.6%), 42 of them Rabdan, unchanged from 27 Nov. There were no check-ins or check-outs and no new inquiries, viewings, bookings or renewals; Reception received 1 guest complaint and resolved it, and conducted training for the security team."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "All seven tracked reports for 27 Nov were received: Operations (plus the management office update), Housekeeping, Maintenance, HR & Accounts, the Flower shop, IT (sent on the morning of 28 Nov) and AJ1881. Accounts reported no overdue rent, no cheques deposited or returned and no supplier payments awaiting approval."
+  "text": "Reports for 28 Nov were received from Operations (plus the management office update), Maintenance, HR & Accounts, IT and AJ1881; housekeeping results were included in Accounts’ KPI and daily SOP report (28 rooms cleaned, plus all garbage rooms, corridors and the main lobby). No Flower shop daily report was seen for 28 Nov."
  },
  {
   "n": 3,
-  "area": "Safety",
-  "text": "Accounts asked Tamouh Fire & Safety to complete the pending fire safety works urgently, stating that the fire alarm panel is currently shut down. Accounts also asked for approval to renew the lift AMC with Ever Gravity and to arrange an independent third-party lift inspection; Operations lists the lift issue and the hot water issue as still to be solved. Eight rooms are marked out of order and are to be inspected."
+  "area": "Maintenance",
+  "text": "Maintenance completed 10 jobs (8 logged in its task sheet, all done), including ceiling painting in the room 509 and 510 washrooms, the room 807 shower leak, the room 312 water leak and fused lights in rooms 1312 and 510. Still pending: Basement 2 rainwater drainage chamber cleaning and the remaining basement fused lights; basement parking wall painting is ongoing."
  },
  {
   "n": 4,
-  "area": "Maintenance",
-  "text": "Maintenance logged 7 jobs, all marked done, including Basement 1 parking wall painting and fused lights, the guest lift 3 LED strip, the rooftop pool artificial plant panel, the 2nd-floor staircase trap door and basement lift lobby lamps. Still pending: ceiling painting in rooms 509–511, basement wall repair, the B2 drainage chamber cleaning and remaining basement lights. Housekeeping cleaned 12 rooms, parking levels 1–2 and half of level 3, all corridors and garbage rooms, the lobby and the pool area."
+  "area": "Safety and building",
+  "text": "Solo Energy sent its proposal after inspecting the gas boiler and calorifier leakage; a boiler repair proposal is expected by Monday. Operations still lists the lift, hot water, AC thermostat and calorifier leak as problems to solve, and received lift maintenance quotations from 3 vendors with inspection results needing urgent attention."
  },
  {
   "n": 5,
   "area": "Decisions",
-  "text": "Waiting on management approval: the lift AMC (described as urgent), the flap barrier remote quotation, the room 710 FCU motor rewinding, the epoxy paint purchase, AJ1881’s supply purchases and its request to rename to Oui Cafe with a licence amendment, the room 801 guest’s refund request, the florist recruitment package and the Faiz Investment meeting. The Reneco Tawtheeq needs clarification, as an Abu Dhabi trade licence is required."
+  "text": "Waiting on management approval: the lift maintenance quotations and AMC proposal (urgent), the flap barrier remote quotation, the FCU motor rewinding, the Foodics POS quotation (valid two days), AJ1881’s supply purchases and licence amendment, the NexFold laundry and Averda waste purchase requests, offer letters and the PACT agreement signature, and the Faiz Investment meeting. The room 801 refund was approved and is to be paid by bank transfer early next week."
  },
  {
   "n": 6,
-  "area": "New business",
-  "text": "Operations attached the Oui Café and central kitchen, flower, swimming pool and laundry proposals; the car wash proposal is still pending. Operations followed up the NCTH flower contract signing and sent a corporate and events floral proposal, and LifeCore Clinic again asked for a bi-weekly quotation. On Rabdan, one group’s GRN is due by month-end and October’s payment has been received."
+  "area": "Systems",
+  "text": "The Blumont software now has access set up for each department and teams are to use it from Monday; CCTV installation has started. IT resolved 5 complaints (TVs in rooms 312 and 803, doors in 505 and 1101, the card for 501) and installed TV boxes in rooms 510, 511 and 1312. The biometric attendance system is still under process."
  },
  {
   "n": 7,
-  "area": "Systems and sales",
-  "text": "IT fixed the room 509 door and the room 808 TV and encoded key cards; new camera installation and the biometric attendance data are still pending, and the software is being installed on all company laptops. AJ1881 took AED 176 from 10 covers, serving beverages only; the flower shop reported no sales and finalised the supplier order for Sunday’s delivery."
+  "area": "New business",
+  "text": "Operations attached the Oui Café and central kitchen, flower shop, swimming pool, laundry and car wash proposals, and sent an accommodation proposal to Al Yafour General Contracting. BCT Flowers sent LifeCore Clinic a revised bi-weekly offer. Reneco’s Tawtheeq registration is on hold: an Abu Dhabi trade licence is required and Reneco says it has only the licence already shared."
+ },
+ {
+  "n": 8,
+  "area": "Sales and finance",
+  "text": "AJ1881 took AED 452 from 22 covers, beverages only; hot food was unavailable because raw items are missing, and several syrups and lemon juice are out of stock. AJ1881 also sent operational and financial reports covering 22 Oct to date. Accounts reported that records of tenant security deposit cheques from earlier check-ins cannot be found and asked for help tracing them."
  }
 ]
