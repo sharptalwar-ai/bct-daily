@@ -1,5 +1,59 @@
 [
  {
+  "id": "T124",
+  "date": "2026-11-29",
+  "from": "AJ1881 Restaurant",
+  "owner": "AJ1881 Restaurant",
+  "task": "Run a trial of pastry items at the Villa",
+  "due": "2026-11-30",
+  "status": "Planned"
+ },
+ {
+  "id": "T123",
+  "date": "2026-11-29",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Keep managing BCT Flowers social media, prepare more arrangements for content, explore corporate clients and coordinate the IHC and Sirius Holdings weekly deliveries with the driver",
+  "due": "2026-11-30",
+  "status": "Planned"
+ },
+ {
+  "id": "T122",
+  "date": "2026-11-29",
+  "from": "CEO",
+  "owner": "Management office / Accounts",
+  "task": "Verify the Rabdan students’ contract and check-in dates, payment history against bank statements, and invoices",
+  "due": "2026-11-30",
+  "status": "Requested"
+ },
+ {
+  "id": "T121",
+  "date": "2026-11-29",
+  "from": "CEO",
+  "owner": "Management office",
+  "task": "Confirm the status of the signed Alfanar gas documents and make sure all required documents are submitted",
+  "due": "2026-11-30",
+  "status": "Requested"
+ },
+ {
+  "id": "T120",
+  "date": "2026-11-29",
+  "from": "CEO",
+  "owner": "Management office / Accounts",
+  "task": "Finalise the payroll sheet with the agreed deductions and send the final version",
+  "due": "2026-11-30",
+  "status": "In progress"
+ },
+ {
+  "id": "T119",
+  "date": "2026-11-29",
+  "from": "CEO",
+  "owner": "Management office",
+  "task": "Confirm the signed Luvi Bank documents have been submitted and processed",
+  "due": "2026-11-30",
+  "status": "Requested"
+ },
+ {
   "id": "T118",
   "date": "2026-11-28",
   "from": "Operations Manager",
@@ -15,7 +69,7 @@
   "owner": "AJ1881 Restaurant",
   "task": "Purchase the essential kitchen and non-food items needed for the next day’s operation, subject to management approval",
   "due": "2026-11-29",
-  "status": "Planned"
+  "status": "Not confirmed"
  },
  {
   "id": "T116",
@@ -394,23 +448,5 @@
   "task": "Take ownership of the internal maintenance plan; confirm who is responsible for each system and send an action plan with staffing or specialist support, outstanding reports and target completion dates",
   "due": null,
   "status": "Acknowledged"
- },
- {
-  "id": "T65",
-  "date": "2026-11-22",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Prepare the requested pastry items off-site as instructed",
-  "due": "2026-11-23",
-  "status": "Not confirmed"
- },
- {
-  "id": "T64",
-  "date": "2026-11-22",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Deliver the IHC and Sirius Holdings vase arrangements and the event centrepieces, finalise the event arrangements and keep updating BCT social media",
-  "due": "2026-11-23",
-  "status": "Not confirmed"
  }
 ]

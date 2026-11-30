@@ -2,41 +2,36 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "Reception reported 89 of 183 rooms occupied on Saturday 28 Nov (48.6%), 42 of them Rabdan, unchanged from 27 Nov. There were no check-ins or check-outs and no new inquiries, viewings, bookings or renewals; Reception received 1 guest complaint and resolved it, and conducted training for the security team."
+  "text": "No occupancy figure was reported for Sunday 29 Nov; the latest reported figure remains 89 of 183 rooms occupied (48.6%) on 28 Nov, 42 of them Rabdan."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "Reports for 28 Nov were received from Operations (plus the management office update), Maintenance, HR & Accounts, IT and AJ1881; housekeeping results were included in Accounts’ KPI and daily SOP report (28 rooms cleaned, plus all garbage rooms, corridors and the main lobby). No Flower shop daily report was seen for 28 Nov."
+  "text": "For 29 Nov only the Flower shop and AJ1881 Restaurant daily reports were seen. No Operations summary, Maintenance, Housekeeping, HR & Accounts or IT report for 29 Nov was seen. Accounts’ report for 28 Nov arrived on the morning of 29 Nov and listed no overdue rent and no cheques deposited or returned."
  },
  {
   "n": 3,
-  "area": "Maintenance",
-  "text": "Maintenance completed 10 jobs (8 logged in its task sheet, all done), including ceiling painting in the room 509 and 510 washrooms, the room 807 shower leak, the room 312 water leak and fused lights in rooms 1312 and 510. Still pending: Basement 2 rainwater drainage chamber cleaning and the remaining basement fused lights; basement parking wall painting is ongoing."
+  "area": "Hot water",
+  "text": "On 30 Nov Accounts escalated the hot water problem: the electric calorifier is not working and one of the two gas boilers is shut down, so a single boiler runs twice a day and tenants are complaining. The Solo Energy quotation for the corrective works was sent to management for approval."
  },
  {
   "n": 4,
-  "area": "Safety and building",
-  "text": "Solo Energy sent its proposal after inspecting the gas boiler and calorifier leakage; a boiler repair proposal is expected by Monday. Operations still lists the lift, hot water, AC thermostat and calorifier leak as problems to solve, and received lift maintenance quotations from 3 vendors with inspection results needing urgent attention."
+  "area": "AJ1881 and Oui",
+  "text": "AJ1881 recorded AED 120 in sales from 7 covers on 29 Nov. Syrups, lemon juice and tissues are still at zero and coffee beans are low, pending a management purchase decision; AJ1881 also asked for the Oui trade licence to be amended to beverages only and listed signage replacement as pending."
  },
  {
   "n": 5,
-  "area": "Decisions",
-  "text": "Waiting on management approval: the lift maintenance quotations and AMC proposal (urgent), the flap barrier remote quotation, the FCU motor rewinding, the Foodics POS quotation (valid two days), AJ1881’s supply purchases and licence amendment, the NexFold laundry and Averda waste purchase requests, offer letters and the PACT agreement signature, and the Faiz Investment meeting. The room 801 refund was approved and is to be paid by bank transfer early next week."
+  "area": "BCT Flowers",
+  "text": "The flower shop recorded no sales on 29 Nov. It received the Gulf flower shipment, prepared the IHC and Sirius Holdings weekly vases, sent corporate proposals to several offices and prepared an events and pop-up catalogue that awaits approval."
  },
  {
   "n": 6,
-  "area": "Systems",
-  "text": "The Blumont software now has access set up for each department and teams are to use it from Monday; CCTV installation has started. IT resolved 5 complaints (TVs in rooms 312 and 803, doors in 505 and 1101, the card for 501) and installed TV boxes in rooms 510, 511 and 1312. The biometric attendance system is still under process."
+  "area": "CEO instructions",
+  "text": "On the evening of 29 Nov the CEO asked the management office to close four items by noon on 30 Nov: confirm the Luvi Bank documents were submitted, finalise the payroll sheet, confirm the Alfanar gas documents, and verify Rabdan students’ contracts, check-in dates, payments and invoices."
  },
  {
   "n": 7,
-  "area": "New business",
-  "text": "Operations attached the Oui Café and central kitchen, flower shop, swimming pool, laundry and car wash proposals, and sent an accommodation proposal to Al Yafour General Contracting. BCT Flowers sent LifeCore Clinic a revised bi-weekly offer. Reneco’s Tawtheeq registration is on hold: an Abu Dhabi trade licence is required and Reneco says it has only the licence already shared."
- },
- {
-  "n": 8,
-  "area": "Sales and finance",
-  "text": "AJ1881 took AED 452 from 22 covers, beverages only; hot food was unavailable because raw items are missing, and several syrups and lemon juice are out of stock. AJ1881 also sent operational and financial reports covering 22 Oct to date. Accounts reported that records of tenant security deposit cheques from earlier check-ins cannot be found and asked for help tracing them."
+  "area": "Decisions",
+  "text": "Waiting on management: hot water repair quotation, lift maintenance renewal and third-party inspection, AJ1881 purchases and licence amendment, the flower catalogue, Averda and NexFold payments, and the other approvals already on the register."
  }
 ]
