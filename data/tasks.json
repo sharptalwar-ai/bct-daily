@@ -1,12 +1,66 @@
 [
  {
+  "id": "T130",
+  "date": "2026-11-30",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Manage BCT Flowers social media, prepare new arrangements and videos, explore corporate clients, follow up exhibition organisers on pop-up events and coordinate with suppliers",
+  "due": "2026-12-01",
+  "status": "Planned"
+ },
+ {
+  "id": "T129",
+  "date": "2026-11-30",
+  "from": "Reception",
+  "owner": "Reception",
+  "task": "Monitor guest satisfaction and resolved maintenance issues, keep monitoring new inquiries and handle guest requests and complaints promptly",
+  "due": "2026-12-01",
+  "status": "Planned"
+ },
+ {
+  "id": "T128",
+  "date": "2026-11-30",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals to large companies and complete the vacant room inspection reports",
+  "due": "2026-12-01",
+  "status": "Planned"
+ },
+ {
+  "id": "T127",
+  "date": "2026-11-30",
+  "from": "Accounts",
+  "owner": "All departments",
+  "task": "Use the Equal software fully from 1 Dec and update all pending records: reception reports, employee files, inventory and contracts",
+  "due": "2026-12-01",
+  "status": "Requested"
+ },
+ {
+  "id": "T126",
+  "date": "2026-11-30",
+  "from": "Operations Manager",
+  "owner": "All staff",
+  "task": "Follow the email acknowledgment, task deadline, supporting-evidence and escalation protocol for all management instructions",
+  "due": null,
+  "status": "Requested"
+ },
+ {
+  "id": "T125",
+  "date": "2026-11-30",
+  "from": "CEO",
+  "owner": "Flower shop",
+  "task": "Give an immediate status of registration and activation on Keeta, Deliveroo, Talabat and other delivery platforms, with reasons for any delays",
+  "due": "2026-11-30",
+  "status": "Done"
+ },
+ {
   "id": "T124",
   "date": "2026-11-29",
   "from": "AJ1881 Restaurant",
   "owner": "AJ1881 Restaurant",
   "task": "Run a trial of pastry items at the Villa",
   "due": "2026-11-30",
-  "status": "Planned"
+  "status": "Not confirmed"
  },
  {
   "id": "T123",
@@ -15,7 +69,7 @@
   "owner": "Flower shop",
   "task": "Keep managing BCT Flowers social media, prepare more arrangements for content, explore corporate clients and coordinate the IHC and Sirius Holdings weekly deliveries with the driver",
   "due": "2026-11-30",
-  "status": "Planned"
+  "status": "Done"
  },
  {
   "id": "T122",
@@ -24,7 +78,7 @@
   "owner": "Management office / Accounts",
   "task": "Verify the Rabdan students’ contract and check-in dates, payment history against bank statements, and invoices",
   "due": "2026-11-30",
-  "status": "Requested"
+  "status": "Not confirmed"
  },
  {
   "id": "T121",
@@ -33,7 +87,7 @@
   "owner": "Management office",
   "task": "Confirm the status of the signed Alfanar gas documents and make sure all required documents are submitted",
   "due": "2026-11-30",
-  "status": "Requested"
+  "status": "Not confirmed"
  },
  {
   "id": "T120",
@@ -42,7 +96,7 @@
   "owner": "Management office / Accounts",
   "task": "Finalise the payroll sheet with the agreed deductions and send the final version",
   "due": "2026-11-30",
-  "status": "In progress"
+  "status": "Done"
  },
  {
   "id": "T119",
@@ -51,7 +105,7 @@
   "owner": "Management office",
   "task": "Confirm the signed Luvi Bank documents have been submitted and processed",
   "due": "2026-11-30",
-  "status": "Requested"
+  "status": "Not confirmed"
  },
  {
   "id": "T118",
@@ -367,86 +421,5 @@
   "task": "Meta Soft team visit for the pending system requirements",
   "due": "2026-11-25",
   "status": "Done"
- },
- {
-  "id": "T82",
-  "date": "2026-11-23",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Discuss guest requests for a dessert display and food items on the menu, to lift weekend sales",
-  "due": "2026-11-24",
-  "status": "Not confirmed"
- },
- {
-  "id": "T81",
-  "date": "2026-11-23",
-  "from": "Reception",
-  "owner": "Reception",
-  "task": "Monitor guest satisfaction, check-ins and inquiries and follow up upcoming contract renewals",
-  "due": "2026-11-24",
-  "status": "Done"
- },
- {
-  "id": "T80",
-  "date": "2026-11-23",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Follow up the blogger collaboration and potential corporate clients for weekly and monthly arrangements; continue BCT social media",
-  "due": "2026-11-24",
-  "status": "Not confirmed"
- },
- {
-  "id": "T79",
-  "date": "2026-11-23",
-  "from": "Accounts",
-  "owner": "Accounts / Maintenance",
-  "task": "Complete the storage room inventory, set up item tracking for storage access and verify pending payments",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T78",
-  "date": "2026-11-23",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Continue the basement parking painting, replace the basement parking fused lights, check the parking flap barrier remotes and follow up the 10th-floor wooden accessories inspection",
-  "due": "2026-11-24",
-  "status": "In progress"
- },
- {
-  "id": "T77",
-  "date": "2026-11-23",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Follow up the room 212 tenant’s response to the non-renewal notice",
-  "due": "2026-11-24",
-  "status": "Not confirmed"
- },
- {
-  "id": "T76",
-  "date": "2026-11-23",
-  "from": "Operations Manager",
-  "owner": "Operations / Maintenance",
-  "task": "Plan maintenance work for basements B1–B4, drainage and the rooftop, and complete the unoccupied rooms (bedding, linen)",
-  "due": "2026-11-24",
-  "status": "Not confirmed"
- },
- {
-  "id": "T75",
-  "date": "2026-11-23",
-  "from": "CEO",
-  "owner": "IT",
-  "task": "Provide the biometric attendance data urgently so that salaries are processed on time",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T74",
-  "date": "2026-11-23",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Take ownership of the internal maintenance plan; confirm who is responsible for each system and send an action plan with staffing or specialist support, outstanding reports and target completion dates",
-  "due": null,
-  "status": "Acknowledged"
  }
 ]
