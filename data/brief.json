@@ -2,36 +2,41 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "91 of 183 rooms were occupied on Monday 30 Nov (49.7%), 42 of them Rabdan, up from 89 on 28 Nov. Reception recorded 1 check-in, 1 new inquiry, 1 property viewing and no new bookings, confirmed 3 renewals and closed all 3 guest complaints received."
+  "text": "91 of 183 rooms were occupied on Tuesday 1 Dec (49.7%), 42 of them Rabdan, unchanged from 30 Nov. Reception recorded no check-ins or check-outs, no new inquiries, viewings or bookings, and closed all 5 guest complaints received; security team training was held."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "For 30 Nov the Operations, Reception, Accounts, HR & Admin, IT, Housekeeping and Flower shop reports were received. No Maintenance report and no AJ1881 Restaurant report were seen. Accounts listed no overdue rent and no cheques deposited or returned."
+  "text": "For 1 Dec the Operations, Reception, Accounts, Maintenance, IT and Flower shop reports were received. No Housekeeping report and no AJ1881 Restaurant report were seen. Accounts listed no overdue rent and no cheques deposited or returned."
  },
  {
   "n": 3,
-  "area": "Lifts and hot water",
-  "text": "The management office asked management to approve the lift maintenance contract with Ever Gravity Lifts, the lowest of three quotations, plus an independent lift inspection. Operations still lists the lifts, hot water, the calorifier leak and an AC thermostat issue as unresolved; Solo Energy sent its hot water boiler AMC proposal."
+  "area": "Maintenance",
+  "text": "Maintenance logged and closed 11 jobs: staircase lights, ceiling repairs and painting on several floors, Basement 3 wall painting and the reception cable trunking. Basement 4 and floor touch-ups, the remaining staircases and the room 511 ceiling are pending. IT installed TV boxes in rooms 604, 605 and 610."
  },
  {
   "n": 4,
-  "area": "Housekeeping",
-  "text": "Under a new arrangement the facility management housekeeping team will come weekly, with in-house staff cleaning common areas daily. On 30 Nov 36 rooms were recorded as cleaned; not all 47 occupied rooms were done because the team’s shift ends at 6 PM. A check of 21 vacant rooms found 5 ready, 2 locked and the rest needing linen or small repairs."
+  "area": "Lifts and hot water",
+  "text": "Operations still lists the lifts, hot water, an AC thermostat issue and the calorifier leak as unresolved. Maintenance is following up Solo Energy on the calorifier and gas boiler leaks; the lift AMC quotation still awaits approval."
  },
  {
   "n": 5,
-  "area": "BCT Flowers",
-  "text": "No flower shop sales on 30 Nov; the IHC display was installed. IHC sent its licence and VAT certificate for the contract, received the November invoice and asked for a lower weekly rate. LifeCore Clinic asked for contract wording changes for a twice-monthly service. The delivery apps have not responded, and the shop recommends visiting their Dubai offices."
+  "area": "Sales",
+  "text": "The Ras Al Khaimah client is willing to proceed on a revised proposal for 20 Jan – 1 Feb 2027 but asked for an extra discount for the larger group. Accounts sent IHC a revised invoice at a revised weekly rate and resent the flower contract. The GRN for one Rabdan group’s November invoices was submitted."
  },
  {
   "n": 6,
-  "area": "Other updates",
-  "text": "The lobby café is expected to open within 48 hours and barista training has started. All departments must use the Equal software from 1 Dec. The PACT contract was received for signing, CCTV installation is under way, and a staff email acknowledgment and reporting protocol was issued."
+  "area": "Oui Café Al Samha",
+  "text": "Operations recommended launching Oui Café grab-and-go at Greenhouse Al Samha soon, with food prepared at the Villa 11 kitchen and two staff on site, and sent a menu pricing proposal. Signage, EFST training, delivery platform registration and promotion are still to be done."
  },
  {
   "n": 7,
+  "area": "BCT Flowers",
+  "text": "No flower shop sales on 1 Dec; the IHC and Sirius Holdings weekly arrangements are booked. The shop posted hiring adverts and is scheduling interviews with shortlisted florists. Glass vendors inspected the planned flower shop door and window."
+ },
+ {
+  "n": 8,
   "area": "Decisions",
-  "text": "Waiting on management: the lift contract, hot water repair, Foodics POS quotation (expired 30 Nov), café stickers and menu printing, FCU motor rewinding, barrier remote quotation, IHC rate request, florist recruitment, National Day staff arrangement, the Faiz meeting and the other approvals on the register."
+  "text": "Waiting on management: the lift AMC, barrier remote, FCU motor rewinding, Oui Café Al Samha launch and signage, the Ras Al Khaimah discount request, the Averda and NexFold payments, and the other approvals on the register."
  }
 ]
