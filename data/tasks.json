@@ -1,12 +1,57 @@
 [
  {
+  "id": "T139",
+  "date": "2026-12-02",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Manage BCT Flowers social media, prepare new arrangements and video content, and follow up the supplier on the next shipment and delivery schedule for IHC and Sirius Holdings",
+  "due": "2026-12-03",
+  "status": "Planned"
+ },
+ {
+  "id": "T138",
+  "date": "2026-12-02",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Complete Basement 4 touch-up painting, the remaining staircase painting and floor touch-ups; follow up management on the Honest Automatic flap barrier quotation",
+  "due": "2026-12-03",
+  "status": "Planned"
+ },
+ {
+  "id": "T137",
+  "date": "2026-12-02",
+  "from": "HR & Accounts",
+  "owner": "LUO OUI and Oui Café staff",
+  "task": "Review and follow the updated job descriptions, roles and responsibilities for LUO OUI and Oui Café",
+  "due": null,
+  "status": "Requested"
+ },
+ {
+  "id": "T136",
+  "date": "2026-12-02",
+  "from": "HR & Accounts",
+  "owner": "Operations Manager",
+  "task": "Treat the unit 612 guest complaints as a priority, especially the hot water temperature, to avoid a refund request",
+  "due": "2026-12-03",
+  "status": "Requested"
+ },
+ {
+  "id": "T135",
+  "date": "2026-12-02",
+  "from": "HR & Accounts",
+  "owner": "All staff",
+  "task": "Treat 2 and 3 Dec as normal working days; take substitute and regular days off only as scheduled and approved by Management",
+  "due": null,
+  "status": "Requested"
+ },
+ {
   "id": "T134",
   "date": "2026-12-01",
   "from": "Flower shop",
   "owner": "Flower shop",
   "task": "Manage BCT Flowers social media and video content, follow up the supplier on the flower delivery, and prepare a large hand bouquet and a trolley gift arrangement",
   "due": "2026-12-02",
-  "status": "Planned"
+  "status": "Done"
  },
  {
   "id": "T133",
@@ -24,7 +69,7 @@
   "owner": "Maintenance",
   "task": "Complete Basement 4 and floor touch-up painting, remaining staircase painting and the room 511 ceiling; follow up the flap barrier approval, Solo Energy on the calorifier and gas boiler leaks, the flower shop glass door/window and the ETS readings",
   "due": "2026-12-02",
-  "status": "Planned"
+  "status": "In progress"
  },
  {
   "id": "T131",
@@ -331,86 +376,5 @@
   "task": "Follow the new daily KPI and SOP for Housekeeping, RR, Facilities and Maintenance and send daily updates with photos or videos to Management",
   "due": null,
   "status": "Acknowledged"
- },
- {
-  "id": "T97",
-  "date": "2026-11-25",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Prioritise a dessert selection on the display and food items on the menu (hot food unavailable), to lift weekend sales",
-  "due": "2026-11-26",
-  "status": "Not confirmed"
- },
- {
-  "id": "T96",
-  "date": "2026-11-25",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Follow up the blogger collaboration and potential corporate clients for weekly and monthly arrangements; continue BCT social media",
-  "due": "2026-11-26",
-  "status": "Not confirmed"
- },
- {
-  "id": "T95",
-  "date": "2026-11-25",
-  "from": "Reception",
-  "owner": "Reception",
-  "task": "Monitor guest satisfaction and resolved maintenance issues, new inquiries, and handle guest requests and complaints promptly",
-  "due": "2026-11-26",
-  "status": "Done"
- },
- {
-  "id": "T94",
-  "date": "2026-11-25",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Complete ceiling painting in rooms 509–511, basement wall repair and painting, B2 drainage chamber cleaning and remaining basement fused lights; follow up approval of the Honest Automatic flap barrier quotation",
-  "due": "2026-11-26",
-  "status": "In progress"
- },
- {
-  "id": "T93",
-  "date": "2026-11-25",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Email accommodation offer proposals to further companies (including Etihad Airways, Majid Al Futtaim, Arabian Construction Company, Agility, Blue Gulf Ship Builders, Khadamat and Khidmah)",
-  "due": "2026-11-26",
-  "status": "Done"
- },
- {
-  "id": "T92",
-  "date": "2026-11-25",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Contact relevant agents, operators and service providers, arrange visits or discussions, and record contacts, outcomes, next actions and evidence",
-  "due": "2026-11-25",
-  "status": "Not confirmed"
- },
- {
-  "id": "T91",
-  "date": "2026-11-25",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Prepare practical proposals for swimming pool rental for classes, renting the flower shop space, a larger basement laundry, and valet parking and car wash, with costs, staffing, income, approvals and next steps",
-  "due": "2026-11-25",
-  "status": "Done"
- },
- {
-  "id": "T90",
-  "date": "2026-11-25",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Report all companies contacted about bulk room bookings with full contact records and evidence, and copy the CEO on all company communications from now on",
-  "due": "2026-11-25",
-  "status": "In progress"
- },
- {
-  "id": "T89",
-  "date": "2026-11-25",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Prepare a proposal for operating the Samha Oui Café and a separate central kitchen proposal using the Villa 11 outdoor kitchen, and send one end-of-day report by 6 PM",
-  "due": "2026-11-25",
-  "status": "Done"
  }
 ]

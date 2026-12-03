@@ -1,12 +1,12 @@
 [
  {
-  "report_date": "2026-12-01",
-  "updated_at": "2026-12-02T06:35:02Z",
+  "report_date": "2026-12-02",
+  "updated_at": "2026-12-03T06:34:02Z",
   "emails_from": "2026-09-22",
-  "emails_to": "2026-12-02",
+  "emails_to": "2026-12-03",
   "checkins": 0,
   "inquiries": 0,
-  "room_issues_logged": 11,
-  "room_issues_closed": 11
+  "room_issues_logged": 7,
+  "room_issues_closed": 7
  }
 ]
