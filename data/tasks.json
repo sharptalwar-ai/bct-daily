@@ -1,12 +1,111 @@
 [
  {
+  "id": "T150",
+  "date": "2026-12-03",
+  "from": "AJ1881 Restaurant",
+  "owner": "AJ1881 Restaurant",
+  "task": "Buy essential items only and upsell desserts close to the end of their shelf life to avoid wastage",
+  "due": "2026-12-04",
+  "status": "Planned"
+ },
+ {
+  "id": "T149",
+  "date": "2026-12-03",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Manage BCT Flowers social media, prepare arrangements and video content, confirm the selected flowers with the supplier and coordinate the IHC and Sirius Holdings arrangements",
+  "due": "2026-12-04",
+  "status": "Planned"
+ },
+ {
+  "id": "T148",
+  "date": "2026-12-03",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Complete the basement floor plastering, staircase, corridor and Basement 4 touch-up painting and the remaining Basement 2 drainage chamber cleaning; follow up the flap barrier and flower shop glass vendors",
+  "due": "2026-12-04",
+  "status": "Planned"
+ },
+ {
+  "id": "T147",
+  "date": "2026-12-03",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
+  "due": "2026-12-04",
+  "status": "Planned"
+ },
+ {
+  "id": "T146",
+  "date": "2026-12-03",
+  "from": "HR & Accounts",
+  "owner": "HR & Accounts",
+  "task": "Carry out a fresh maintenance inspection round and add completion dates and times to the maintenance report",
+  "due": "2026-12-04",
+  "status": "Planned"
+ },
+ {
+  "id": "T145",
+  "date": "2026-12-03",
+  "from": "HR & Accounts",
+  "owner": "Flower shop",
+  "task": "Send all item and supply orders to the Operations Manager for review and approval before ordering",
+  "due": null,
+  "status": "Acknowledged"
+ },
+ {
+  "id": "T144",
+  "date": "2026-12-03",
+  "from": "HR & Accounts",
+  "owner": "Operations Manager",
+  "task": "Lead the Flower shop team, including ordering, stock monitoring and daily operations",
+  "due": null,
+  "status": "Acknowledged"
+ },
+ {
+  "id": "T143",
+  "date": "2026-12-03",
+  "from": "HR & Accounts",
+  "owner": "Operations Manager",
+  "task": "Focus the Al Samha F&B team on increasing sales, controlling expenses and stock, and team performance",
+  "due": null,
+  "status": "Acknowledged"
+ },
+ {
+  "id": "T142",
+  "date": "2026-12-03",
+  "from": "HR & Accounts",
+  "owner": "Operations Manager",
+  "task": "Start drainage cleaning immediately and complete all required areas",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T141",
+  "date": "2026-12-03",
+  "from": "HR & Accounts",
+  "owner": "Operations Manager",
+  "task": "Ensure full Civil Defence compliance, including inspections, documentation and safety requirements",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T140",
+  "date": "2026-12-03",
+  "from": "HR & Accounts",
+  "owner": "Operations Manager",
+  "task": "Start the in-house pest control schedule immediately, coordinating with RR Pest Control’s Monday and Tuesday visits",
+  "due": null,
+  "status": "In progress"
+ },
+ {
   "id": "T139",
   "date": "2026-12-02",
   "from": "Flower shop",
   "owner": "Flower shop",
   "task": "Manage BCT Flowers social media, prepare new arrangements and video content, and follow up the supplier on the next shipment and delivery schedule for IHC and Sirius Holdings",
   "due": "2026-12-03",
-  "status": "Planned"
+  "status": "Done"
  },
  {
   "id": "T138",
@@ -15,7 +114,7 @@
   "owner": "Maintenance",
   "task": "Complete Basement 4 touch-up painting, the remaining staircase painting and floor touch-ups; follow up management on the Honest Automatic flap barrier quotation",
   "due": "2026-12-03",
-  "status": "Planned"
+  "status": "In progress"
  },
  {
   "id": "T137",
@@ -78,7 +177,7 @@
   "owner": "Operations Manager",
   "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
   "due": "2026-12-02",
-  "status": "Planned"
+  "status": "In progress"
  },
  {
   "id": "T130",
@@ -313,68 +412,5 @@
   "task": "Monitor guest satisfaction and resolved maintenance issues, follow up upcoming check-outs and renewals, and keep monitoring new inquiries",
   "due": "2026-11-28",
   "status": "Done"
- },
- {
-  "id": "T104",
-  "date": "2026-11-26",
-  "from": "Management office",
-  "owner": "All staff",
-  "task": "Follow the follow-up and communication protocol: acknowledge every instruction, meet deadlines, follow up without reminders, give regular updates and escalate delays with a timeline",
-  "due": null,
-  "status": "Acknowledged"
- },
- {
-  "id": "T103",
-  "date": "2026-11-26",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Prioritise a dessert selection on the display and food items on the menu (hot food unavailable), to lift weekend sales",
-  "due": "2026-11-27",
-  "status": "Not confirmed"
- },
- {
-  "id": "T102",
-  "date": "2026-11-26",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Confirm the final flower selection and quantities with the supplier for the upcoming shipment, prepare arrangements for social media and keep posting on BCT social media",
-  "due": "2026-11-27",
-  "status": "Done"
- },
- {
-  "id": "T101",
-  "date": "2026-11-26",
-  "from": "Reception",
-  "owner": "Reception",
-  "task": "Monitor guest satisfaction and resolved maintenance issues, new inquiries, and handle guest requests and complaints promptly",
-  "due": "2026-11-27",
-  "status": "Done"
- },
- {
-  "id": "T100",
-  "date": "2026-11-26",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Complete ceiling painting in rooms 509–511, basement parking wall repair and painting, B2 drainage chamber cleaning and remaining basement fused lights; continue routine inspections",
-  "due": "2026-11-27",
-  "status": "In progress"
- },
- {
-  "id": "T99",
-  "date": "2026-11-26",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Email accommodation offer proposals to further companies (including Majid Al Futtaim, Dussmann Gulf, Enova, Khadamat, Galfar, Fibrex, Western Bainoona and Gulf Contractors)",
-  "due": "2026-11-27",
-  "status": "Done"
- },
- {
-  "id": "T98",
-  "date": "2026-11-26",
-  "from": "Management office",
-  "owner": "Housekeeping and maintenance coordinator",
-  "task": "Follow the new daily KPI and SOP for Housekeeping, RR, Facilities and Maintenance and send daily updates with photos or videos to Management",
-  "due": null,
-  "status": "Acknowledged"
  }
 ]
