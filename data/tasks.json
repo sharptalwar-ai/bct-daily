@@ -1,12 +1,39 @@
 [
  {
+  "id": "T152",
+  "date": "2026-12-04",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal (Talabat, Deliveroo, Keeta, Noon)",
+  "due": "2026-12-05",
+  "status": "Planned"
+ },
+ {
+  "id": "T151",
+  "date": "2026-12-04",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Complete the basement floor plastering, remaining staircase and corridor touch-up painting and Basement 4 painting; replace remaining fused lights; follow up the flap barrier and flower shop glass vendors",
+  "due": "2026-12-05",
+  "status": "Planned"
+ },
+ {
+  "id": "T153",
+  "date": "2026-12-05",
+  "from": "Tamouh Fire & Safety",
+  "owner": "Accounts / Operations Manager",
+  "task": "Arrange a rope access team to replace the damaged fire-system fittings in the riser and share the schedule with Tamouh at least two days ahead",
+  "due": null,
+  "status": "Requested"
+ },
+ {
   "id": "T150",
   "date": "2026-12-03",
   "from": "AJ1881 Restaurant",
   "owner": "AJ1881 Restaurant",
   "task": "Buy essential items only and upsell desserts close to the end of their shelf life to avoid wastage",
   "due": "2026-12-04",
-  "status": "Planned"
+  "status": "Not confirmed"
  },
  {
   "id": "T149",
@@ -15,7 +42,7 @@
   "owner": "Flower shop",
   "task": "Manage BCT Flowers social media, prepare arrangements and video content, confirm the selected flowers with the supplier and coordinate the IHC and Sirius Holdings arrangements",
   "due": "2026-12-04",
-  "status": "Planned"
+  "status": "Not confirmed"
  },
  {
   "id": "T148",
@@ -24,7 +51,7 @@
   "owner": "Maintenance",
   "task": "Complete the basement floor plastering, staircase, corridor and Basement 4 touch-up painting and the remaining Basement 2 drainage chamber cleaning; follow up the flap barrier and flower shop glass vendors",
   "due": "2026-12-04",
-  "status": "Planned"
+  "status": "In progress"
  },
  {
   "id": "T147",
@@ -33,7 +60,7 @@
   "owner": "Operations Manager",
   "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
   "due": "2026-12-04",
-  "status": "Planned"
+  "status": "In progress"
  },
  {
   "id": "T146",
@@ -42,7 +69,7 @@
   "owner": "HR & Accounts",
   "task": "Carry out a fresh maintenance inspection round and add completion dates and times to the maintenance report",
   "due": "2026-12-04",
-  "status": "Planned"
+  "status": "Not confirmed"
  },
  {
   "id": "T145",
@@ -349,68 +376,5 @@
   "task": "Keep workplace communication professional and confidential, and raise any concerns with management",
   "due": null,
   "status": "Requested"
- },
- {
-  "id": "T111",
-  "date": "2026-11-27",
-  "from": "Management office",
-  "owner": "All staff",
-  "task": "Complete all assigned tasks and instructions within the specified timeframe, even where no deadline is stated",
-  "due": null,
-  "status": "Requested"
- },
- {
-  "id": "T110",
-  "date": "2026-11-27",
-  "from": "Accounts",
-  "owner": "Accounts",
-  "task": "Submit the consolidated maintenance issues report and complete the outstanding rental sheets",
-  "due": "2026-11-28",
-  "status": "Not confirmed"
- },
- {
-  "id": "T109",
-  "date": "2026-11-27",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Continue sending bulk room accommodation proposals to large companies and prepare the car wash proposal",
-  "due": "2026-11-28",
-  "status": "Done"
- },
- {
-  "id": "T108",
-  "date": "2026-11-27",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Purchase fresh milk, condensed milk, fresh mint and fresh lemon for the next day’s operation, subject to management approval",
-  "due": "2026-11-28",
-  "status": "Not confirmed"
- },
- {
-  "id": "T107",
-  "date": "2026-11-27",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Keep managing BCT social media, prepare more floral arrangements for content and keep exploring corporate clients",
-  "due": "2026-11-28",
-  "status": "Not confirmed"
- },
- {
-  "id": "T106",
-  "date": "2026-11-27",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Complete ceiling painting in rooms 509–511, the remaining B1 and ground-floor rainwater drainage chamber cleaning and remaining basement fused lights; continue routine inspections",
-  "due": "2026-11-28",
-  "status": "In progress"
- },
- {
-  "id": "T105",
-  "date": "2026-11-27",
-  "from": "Reception",
-  "owner": "Reception",
-  "task": "Monitor guest satisfaction and resolved maintenance issues, follow up upcoming check-outs and renewals, and keep monitoring new inquiries",
-  "due": "2026-11-28",
-  "status": "Done"
  }
 ]

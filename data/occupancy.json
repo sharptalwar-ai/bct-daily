@@ -285,5 +285,12 @@
   "rabdan": 42,
   "total_units": 183,
   "occupancy_pct": 48.6
+ },
+ {
+  "date": "2026-12-04",
+  "occupied": 89,
+  "rabdan": 42,
+  "total_units": 183,
+  "occupancy_pct": 48.6
  }
 ]
