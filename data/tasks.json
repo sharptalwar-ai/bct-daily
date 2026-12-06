@@ -1,12 +1,57 @@
 [
  {
+  "id": "T158",
+  "date": "2026-12-05",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Hold a meeting with RR’s project team and engineer on pest control and swimming pool cleaning procedures, technical and licensing requirements",
+  "due": "2026-12-08",
+  "status": "Planned"
+ },
+ {
+  "id": "T157",
+  "date": "2026-12-05",
+  "from": "CEO (via Operations Manager)",
+  "owner": "Maintenance / in-house team",
+  "task": "Carry out pest control, AC duct cleaning, swimming pool cleaning and drainage cleaning in-house following the issued SOPs and checklists, with proper monitoring and reporting; RR housekeeping to clean occupied rooms on Mondays only",
+  "due": null,
+  "status": "Requested"
+ },
+ {
+  "id": "T156",
+  "date": "2026-12-05",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Manage BCT Flowers social media and video content, follow up the supplier on the flower shipment, collect the vases from IHC and Sirius Holdings, and prepare the vase arrangements for IHC, Sirius Holdings and LifeCore Clinic",
+  "due": "2026-12-06",
+  "status": "Planned"
+ },
+ {
+  "id": "T155",
+  "date": "2026-12-05",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up the TEcon BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
+  "due": "2026-12-06",
+  "status": "Planned"
+ },
+ {
+  "id": "T154",
+  "date": "2026-12-05",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up the Ras Al Khaimah client’s payment and ADNOC on Monday, and go live with the Al Samha operation and main lobby café",
+  "due": "2026-12-07",
+  "status": "Planned"
+ },
+ {
   "id": "T152",
   "date": "2026-12-04",
   "from": "Operations Manager",
   "owner": "Operations Manager",
   "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal (Talabat, Deliveroo, Keeta, Noon)",
   "due": "2026-12-05",
-  "status": "Planned"
+  "status": "In progress"
  },
  {
   "id": "T151",
@@ -15,16 +60,16 @@
   "owner": "Maintenance",
   "task": "Complete the basement floor plastering, remaining staircase and corridor touch-up painting and Basement 4 painting; replace remaining fused lights; follow up the flap barrier and flower shop glass vendors",
   "due": "2026-12-05",
-  "status": "Planned"
+  "status": "Not confirmed"
  },
  {
   "id": "T153",
   "date": "2026-12-05",
   "from": "Tamouh Fire & Safety",
-  "owner": "Accounts / Operations Manager",
+  "owner": "Operations Manager / RR Facility",
   "task": "Arrange a rope access team to replace the damaged fire-system fittings in the riser and share the schedule with Tamouh at least two days ahead",
   "due": null,
-  "status": "Requested"
+  "status": "In progress"
  },
  {
   "id": "T150",
@@ -313,68 +358,5 @@
   "task": "Confirm the signed Luvi Bank documents have been submitted and processed",
   "due": "2026-11-30",
   "status": "Not confirmed"
- },
- {
-  "id": "T118",
-  "date": "2026-11-28",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Follow up the TECON quotation as the new BMS vendor for general maintenance, source the BMS scope of work and inspection, and continue bulk room proposals to large companies",
-  "due": "2026-11-29",
-  "status": "Planned"
- },
- {
-  "id": "T117",
-  "date": "2026-11-28",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Purchase the essential kitchen and non-food items needed for the next day’s operation, subject to management approval",
-  "due": "2026-11-29",
-  "status": "Not confirmed"
- },
- {
-  "id": "T116",
-  "date": "2026-11-28",
-  "from": "Reception",
-  "owner": "Reception",
-  "task": "Monitor guest satisfaction and resolved maintenance issues, keep monitoring new inquiries and handle guest requests and complaints promptly",
-  "due": "2026-11-29",
-  "status": "Planned"
- },
- {
-  "id": "T115",
-  "date": "2026-11-28",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Finish the Basement 2 rainwater drainage chamber cleaning and remaining basement fused lights; follow up the flap barrier quotation approval and Solo Energy on the calorifier and gas boiler leakage",
-  "due": "2026-11-29",
-  "status": "Planned"
- },
- {
-  "id": "T114",
-  "date": "2026-11-28",
-  "from": "Management office",
-  "owner": "Accounts / Housekeeping and maintenance coordinator",
-  "task": "Include signed attendance and duty lists, room cleaning lists, a random inspection checklist, cleaning quality results and a KPI dashboard in the daily report, naming the responsible person and expected completion for every pending item",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T113",
-  "date": "2026-11-28",
-  "from": "Management",
-  "owner": "Operations Manager",
-  "task": "Get the PACT manpower agreement signed and returned",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T112",
-  "date": "2026-11-28",
-  "from": "Management",
-  "owner": "All staff",
-  "task": "Keep workplace communication professional and confidential, and raise any concerns with management",
-  "due": null,
-  "status": "Requested"
  }
 ]
