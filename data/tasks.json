@@ -1,5 +1,14 @@
 [
  {
+  "id": "T159",
+  "date": "2026-12-06",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Keep managing BCT Flowers social media, prepare additional floral arrangements and create more video content for social media",
+  "due": "2026-12-07",
+  "status": "Planned"
+ },
+ {
   "id": "T158",
   "date": "2026-12-05",
   "from": "Operations Manager",
@@ -24,7 +33,7 @@
   "owner": "Flower shop",
   "task": "Manage BCT Flowers social media and video content, follow up the supplier on the flower shipment, collect the vases from IHC and Sirius Holdings, and prepare the vase arrangements for IHC, Sirius Holdings and LifeCore Clinic",
   "due": "2026-12-06",
-  "status": "Planned"
+  "status": "In progress"
  },
  {
   "id": "T155",
@@ -304,59 +313,5 @@
   "task": "Give an immediate status of registration and activation on Keeta, Deliveroo, Talabat and other delivery platforms, with reasons for any delays",
   "due": "2026-11-30",
   "status": "Done"
- },
- {
-  "id": "T124",
-  "date": "2026-11-29",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Run a trial of pastry items at the Villa",
-  "due": "2026-11-30",
-  "status": "Not confirmed"
- },
- {
-  "id": "T123",
-  "date": "2026-11-29",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Keep managing BCT Flowers social media, prepare more arrangements for content, explore corporate clients and coordinate the IHC and Sirius Holdings weekly deliveries with the driver",
-  "due": "2026-11-30",
-  "status": "Done"
- },
- {
-  "id": "T122",
-  "date": "2026-11-29",
-  "from": "CEO",
-  "owner": "Management office / Accounts",
-  "task": "Verify the Rabdan students’ contract and check-in dates, payment history against bank statements, and invoices",
-  "due": "2026-11-30",
-  "status": "Not confirmed"
- },
- {
-  "id": "T121",
-  "date": "2026-11-29",
-  "from": "CEO",
-  "owner": "Management office",
-  "task": "Confirm the status of the signed Alfanar gas documents and make sure all required documents are submitted",
-  "due": "2026-11-30",
-  "status": "Not confirmed"
- },
- {
-  "id": "T120",
-  "date": "2026-11-29",
-  "from": "CEO",
-  "owner": "Management office / Accounts",
-  "task": "Finalise the payroll sheet with the agreed deductions and send the final version",
-  "due": "2026-11-30",
-  "status": "Done"
- },
- {
-  "id": "T119",
-  "date": "2026-11-29",
-  "from": "CEO",
-  "owner": "Management office",
-  "task": "Confirm the signed Luvi Bank documents have been submitted and processed",
-  "due": "2026-11-30",
-  "status": "Not confirmed"
  }
 ]

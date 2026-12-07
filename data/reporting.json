@@ -1,11 +1,5 @@
 [
  {
-  "key": "Operations summary|2026-11-29",
-  "dept": "Operations summary",
-  "date": "2026-11-29",
-  "status": "Not seen"
- },
- {
   "key": "Operations summary|2026-11-30",
   "dept": "Operations summary",
   "date": "2026-11-30",
@@ -42,9 +36,9 @@
   "status": "Received"
  },
  {
-  "key": "Housekeeping|2026-11-29",
-  "dept": "Housekeeping",
-  "date": "2026-11-29",
+  "key": "Operations summary|2026-12-06",
+  "dept": "Operations summary",
+  "date": "2026-12-06",
   "status": "Not seen"
  },
  {
@@ -84,9 +78,9 @@
   "status": "Not seen"
  },
  {
-  "key": "Maintenance|2026-11-29",
-  "dept": "Maintenance",
-  "date": "2026-11-29",
+  "key": "Housekeeping|2026-12-06",
+  "dept": "Housekeeping",
+  "date": "2026-12-06",
   "status": "Not seen"
  },
  {
@@ -126,9 +120,9 @@
   "status": "Not seen"
  },
  {
-  "key": "HR & Accounts|2026-11-29",
-  "dept": "HR & Accounts",
-  "date": "2026-11-29",
+  "key": "Maintenance|2026-12-06",
+  "dept": "Maintenance",
+  "date": "2026-12-06",
   "status": "Not seen"
  },
  {
@@ -168,10 +162,10 @@
   "status": "Received"
  },
  {
-  "key": "Flower shop|2026-11-29",
-  "dept": "Flower shop",
-  "date": "2026-11-29",
-  "status": "Received"
+  "key": "HR & Accounts|2026-12-06",
+  "dept": "HR & Accounts",
+  "date": "2026-12-06",
+  "status": "Not seen"
  },
  {
   "key": "Flower shop|2026-11-30",
@@ -210,10 +204,10 @@
   "status": "Received"
  },
  {
-  "key": "IT|2026-11-29",
-  "dept": "IT",
-  "date": "2026-11-29",
-  "status": "Not seen"
+  "key": "Flower shop|2026-12-06",
+  "dept": "Flower shop",
+  "date": "2026-12-06",
+  "status": "Received"
  },
  {
   "key": "IT|2026-11-30",
@@ -252,10 +246,10 @@
   "status": "Not seen"
  },
  {
-  "key": "Restaurant sales|2026-11-29",
-  "dept": "Restaurant sales",
-  "date": "2026-11-29",
-  "status": "Received"
+  "key": "IT|2026-12-06",
+  "dept": "IT",
+  "date": "2026-12-06",
+  "status": "Not seen"
  },
  {
   "key": "Restaurant sales|2026-11-30",
@@ -292,5 +286,11 @@
   "dept": "Restaurant sales",
   "date": "2026-12-05",
   "status": "Received"
+ },
+ {
+  "key": "Restaurant sales|2026-12-06",
+  "dept": "Restaurant sales",
+  "date": "2026-12-06",
+  "status": "Not seen"
  }
 ]
