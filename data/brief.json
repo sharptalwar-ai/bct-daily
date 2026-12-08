@@ -2,31 +2,41 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "No occupancy figure was reported for Sunday 6 Dec, as no Operations summary or Reception report was seen. The last reported figure is 91 of 183 rooms occupied (49.7%) on 5 Dec."
+  "text": "93 of 183 rooms were occupied on Monday 7 Dec (50.8%), 42 of them Rabdan, up from 91 on 5 Dec. Reception recorded 4 check-ins, no check-outs and 2 walk-in inquiries; 10 rooms are listed out of order and 2 reserved."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "Only the Flower shop report was received for 6 Dec. The Operations summary, Housekeeping, Maintenance, HR & Accounts, IT and AJ1881 sales reports were not seen, so no check-ins, inquiries or room issues were logged for the day."
+  "text": "Operations, Reception, Maintenance, HR & Accounts and Flower shop reports were received for 7 Dec. IT sent a report dated 5 Dec. No Housekeeping or AJ1881 sales report was seen."
  },
  {
   "n": 3,
-  "area": "Flower shop",
-  "text": "The flower shop received and sorted the new flower shipment and completed 18 vase arrangements: 8 for IHC, 4 for Sirius Holdings and the first 6 for LifeCore Clinic. It reported no shop sales for the day and no problems."
+  "area": "New outlets",
+  "text": "The Blumont Oui Café in the lobby completed its soft opening with positive customer feedback. The St Regis Pilates class had 4 clients and recorded AED 627 in sweatshirt sales. The Al Samha Oui Café set-up is complete, with its soft opening scheduled for 8 Dec."
  },
  {
   "n": 4,
-  "area": "IHC",
-  "text": "On 7 Dec Accounts followed up IHC for payment of the revised November flower invoice. IHC’s payment and contract signature are not yet confirmed."
+  "area": "Maintenance",
+  "text": "Maintenance completed 7 jobs: Basement 2 fire pump room wall painting, the ground-floor staircase door lock, lights in rooms 506 and 1409, the room 801 power failure, the room 201 AC filter and a level 1 access panel. Basement floor plastering is ongoing; staircase, corridor and Basement 4 touch-up painting is pending."
  },
  {
   "n": 5,
-  "area": "Hiring",
-  "text": "On 6 Dec the candidate offered the Pilates studio operations administrator role declined the offer, so that position is open again. The florist and operations associate offers issued on 5 Dec had a proposed start on 7 Dec; acceptance is not confirmed."
+  "area": "Fire safety",
+  "text": "Tamouh can open the riser but not do the internal fitting replacement. RR Facility sent a rope access quotation and Operations asked it to proceed. Restoration of the fire alarm panel is not yet confirmed. Operations also asked RR Facility for 2 extra housekeeping staff and a plumber for Villa 11."
  },
  {
   "n": 6,
+  "area": "IHC",
+  "text": "IHC confirmed it received the November flower invoice and will process payment. Its legal team asked for the missed-services clause (6.2) and the cancellation and renewal clause (8.2) to be added before signing; Accounts will revise the contract."
+ },
+ {
+  "n": 7,
   "area": "Decisions",
-  "text": "Items still awaiting management approval from earlier reports include the RR Facility AMC proposal to fix the lift, the barrier remote system quotation, FCU motor rewinding, Oui Café signage at Al Samha and the Averda waste collection payment. No new update on these was seen on 6 Dec."
+  "text": "Still awaiting management approval: the RR Facility AMC proposal to fix the lift, the barrier remote system quotation, FCU motor rewinding, Oui Café signage at Al Samha and the Averda waste collection payment. The lift, hot water, AC thermostat and calorifier leak are still reported as unsolved."
+ },
+ {
+  "n": 8,
+  "area": "Accounts & HR",
+  "text": "Accounts reported no overdue rent and no cheques deposited or returned. Regal Falcon’s next payment due date was confirmed as 14 Jan 2027. HR reported no leave, joiners or leavers; work permit processing is pending for several staff."
  }
 ]
