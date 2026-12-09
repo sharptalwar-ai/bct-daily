@@ -1,12 +1,57 @@
 [
  {
+  "id": "T172",
+  "date": "2026-12-08",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Follow up the NCTH floral arrangement proposal and quotation",
+  "due": "2026-12-09",
+  "status": "Not started"
+ },
+ {
+  "id": "T171",
+  "date": "2026-12-08",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Share the room-by-room Rabdan check-out status with Rabdan Academy, obtain signed check-out forms and agree next steps on unreturned key cards with Management",
+  "due": "2026-12-09",
+  "status": "Not started"
+ },
+ {
+  "id": "T170",
+  "date": "2026-12-09",
+  "from": "Maintenance",
+  "owner": "Accounts",
+  "task": "Confirm the urgent LPG refill with the gas supplier for 10 Dec, as building LPG stock is at 20%",
+  "due": "2026-12-10",
+  "status": "Not started"
+ },
+ {
+  "id": "T169",
+  "date": "2026-12-08",
+  "from": "Management",
+  "owner": "All staff",
+  "task": "Update your own tasks in the Task Tracker every day before sending your daily report",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T168",
+  "date": "2026-12-08",
+  "from": "Management",
+  "owner": "Operations Manager",
+  "task": "Go through every task in the Task Tracker with each owner, update the status of every row (mark finished tasks Done with the date) and confirm when the sheet is fully updated",
+  "due": "2026-12-08",
+  "status": "Not started"
+ },
+ {
   "id": "T167",
   "date": "2026-12-07",
   "from": "IHC",
   "owner": "Accounts",
   "task": "Revise the IHC flower contract to include Clause 6.2 (missed or incomplete services) and Clause 8.2 (cancellation and renewal) and resend for signing",
   "due": null,
-  "status": "Acknowledged"
+  "status": "In progress"
  },
  {
   "id": "T166",
@@ -15,7 +60,7 @@
   "owner": "Operations Manager",
   "task": "Soft-open Oui Café at Greenhouse Al Samha following the approved menu proposal",
   "due": "2026-12-08",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T165",
@@ -24,7 +69,7 @@
   "owner": "RR Facility",
   "task": "Proceed with the rope access work to replace the damaged riser fittings, coordinated with Tamouh",
   "due": null,
-  "status": "Requested"
+  "status": "Not started"
  },
  {
   "id": "T164",
@@ -33,7 +78,7 @@
   "owner": "RR Facility",
   "task": "Provide 2 extra housekeeping staff for Blumont and 1 plumber for Villa 11, 8am–6pm",
   "due": null,
-  "status": "Requested"
+  "status": "Not started"
  },
  {
   "id": "T163",
@@ -42,7 +87,7 @@
   "owner": "Operations Manager",
   "task": "Lead and monitor the daily operations and sales reports for Oui Café, AJ1881 Greenhouse Al Samha and the LUO OUI Pilates studio, submitted at the end of each working day",
   "due": null,
-  "status": "Acknowledged"
+  "status": "In progress"
  },
  {
   "id": "T162",
@@ -51,7 +96,7 @@
   "owner": "Operations Manager",
   "task": "Follow up the TEcon BMS quotation and scope of work, the Ras Al Khaimah client’s payment and ADNOC, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery portal proposal",
   "due": "2026-12-08",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T161",
@@ -60,7 +105,7 @@
   "owner": "Maintenance",
   "task": "Complete the basement floor plastering, continue staircase and corridor touch-up painting, coordinate Tamouh and RR Facility on the riser coupling replacement and rope access, and follow up the door access team on the flap barrier",
   "due": "2026-12-08",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T160",
@@ -69,7 +114,7 @@
   "owner": "Flower shop",
   "task": "Keep managing BCT Flowers social media, prepare additional floral arrangements and create more video content",
   "due": "2026-12-08",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T159",
@@ -78,7 +123,7 @@
   "owner": "Flower shop",
   "task": "Keep managing BCT Flowers social media, prepare additional floral arrangements and create more video content for social media",
   "due": "2026-12-07",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T158",
@@ -87,7 +132,7 @@
   "owner": "Operations Manager",
   "task": "Hold a meeting with RR’s project team and engineer on pest control and swimming pool cleaning procedures, technical and licensing requirements",
   "due": "2026-12-08",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T157",
@@ -96,7 +141,7 @@
   "owner": "Maintenance / in-house team",
   "task": "Carry out pest control, AC duct cleaning, swimming pool cleaning and drainage cleaning in-house following the issued SOPs and checklists, with proper monitoring and reporting; RR housekeeping to clean occupied rooms on Mondays only",
   "due": null,
-  "status": "Requested"
+  "status": "Not started"
  },
  {
   "id": "T156",
@@ -114,7 +159,7 @@
   "owner": "Operations Manager",
   "task": "Follow up the TEcon BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
   "due": "2026-12-06",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T154",
@@ -123,6 +168,15 @@
   "owner": "Operations Manager",
   "task": "Follow up the Ras Al Khaimah client’s payment and ADNOC on Monday, and go live with the Al Samha operation and main lobby café",
   "due": "2026-12-07",
+  "status": "In progress"
+ },
+ {
+  "id": "T153",
+  "date": "2026-12-05",
+  "from": "Tamouh Fire & Safety",
+  "owner": "Operations Manager / RR Facility",
+  "task": "Arrange a rope access team to replace the damaged fire-system fittings in the riser and share the schedule with Tamouh at least two days ahead",
+  "due": null,
   "status": "In progress"
  },
  {
@@ -141,16 +195,7 @@
   "owner": "Maintenance",
   "task": "Complete the basement floor plastering, remaining staircase and corridor touch-up painting and Basement 4 painting; replace remaining fused lights; follow up the flap barrier and flower shop glass vendors",
   "due": "2026-12-05",
-  "status": "Not confirmed"
- },
- {
-  "id": "T153",
-  "date": "2026-12-05",
-  "from": "Tamouh Fire & Safety",
-  "owner": "Operations Manager / RR Facility",
-  "task": "Arrange a rope access team to replace the damaged fire-system fittings in the riser and share the schedule with Tamouh at least two days ahead",
-  "due": null,
-  "status": "In progress"
+  "status": "Not started"
  },
  {
   "id": "T150",
@@ -159,7 +204,7 @@
   "owner": "AJ1881 Restaurant",
   "task": "Buy essential items only and upsell desserts close to the end of their shelf life to avoid wastage",
   "due": "2026-12-04",
-  "status": "Not confirmed"
+  "status": "Not started"
  },
  {
   "id": "T149",
@@ -168,7 +213,7 @@
   "owner": "Flower shop",
   "task": "Manage BCT Flowers social media, prepare arrangements and video content, confirm the selected flowers with the supplier and coordinate the IHC and Sirius Holdings arrangements",
   "due": "2026-12-04",
-  "status": "Not confirmed"
+  "status": "Not started"
  },
  {
   "id": "T148",
@@ -195,7 +240,7 @@
   "owner": "HR & Accounts",
   "task": "Carry out a fresh maintenance inspection round and add completion dates and times to the maintenance report",
   "due": "2026-12-04",
-  "status": "Not confirmed"
+  "status": "Not started"
  },
  {
   "id": "T145",
@@ -204,7 +249,7 @@
   "owner": "Flower shop",
   "task": "Send all item and supply orders to the Operations Manager for review and approval before ordering",
   "due": null,
-  "status": "Acknowledged"
+  "status": "In progress"
  },
  {
   "id": "T144",
@@ -213,7 +258,7 @@
   "owner": "Operations Manager",
   "task": "Lead the Flower shop team, including ordering, stock monitoring and daily operations",
   "due": null,
-  "status": "Acknowledged"
+  "status": "In progress"
  },
  {
   "id": "T143",
@@ -222,7 +267,7 @@
   "owner": "Operations Manager",
   "task": "Focus the Al Samha F&B team on increasing sales, controlling expenses and stock, and team performance",
   "due": null,
-  "status": "Acknowledged"
+  "status": "In progress"
  },
  {
   "id": "T142",
@@ -276,7 +321,7 @@
   "owner": "LUO OUI and Oui Café staff",
   "task": "Review and follow the updated job descriptions, roles and responsibilities for LUO OUI and Oui Café",
   "due": null,
-  "status": "Requested"
+  "status": "Not started"
  },
  {
   "id": "T136",
@@ -285,7 +330,7 @@
   "owner": "Operations Manager",
   "task": "Treat the unit 612 guest complaints as a priority, especially the hot water temperature, to avoid a refund request",
   "due": "2026-12-03",
-  "status": "Requested"
+  "status": "Not started"
  },
  {
   "id": "T135",
@@ -294,16 +339,7 @@
   "owner": "All staff",
   "task": "Treat 2 and 3 Dec as normal working days; take substitute and regular days off only as scheduled and approved by Management",
   "due": null,
-  "status": "Requested"
- },
- {
-  "id": "T134",
-  "date": "2026-12-01",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Manage BCT Flowers social media and video content, follow up the supplier on the flower delivery, and prepare a large hand bouquet and a trolley gift arrangement",
-  "due": "2026-12-02",
-  "status": "Done"
+  "status": "Not started"
  },
  {
   "id": "T133",
@@ -312,7 +348,7 @@
   "owner": "Reception",
   "task": "Monitor guest satisfaction and resolved maintenance issues, keep monitoring new inquiries and handle guest requests and complaints promptly",
   "due": "2026-12-02",
-  "status": "Planned"
+  "status": "Not started"
  },
  {
   "id": "T132",
