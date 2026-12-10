@@ -2,41 +2,36 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "79 of 183 rooms were occupied on Tuesday 8 Dec (43.2%), down from 93 on 7 Dec, after 17 Rabdan students checked out at the end of their programme; Rabdan rooms fell from 42 to 25. Reception recorded 2 check-ins, 17 check-outs and 3 walk-in inquiries; 10 rooms are listed out of order and 3 reserved."
+  "text": "76 of 183 rooms were occupied on Wednesday 9 Dec (41.5%), down from 79 on 8 Dec; Rabdan rooms stayed at 25. Reception recorded no check-ins, 3 check-outs and 1 walk-in inquiry; 10 rooms are listed out of order and 3 reserved."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "Maintenance, Accounts (with the room availability report), Flower shop, IT and AJ1881 sales reports were received for 8 Dec. No Operations summary or Housekeeping report was seen."
+  "text": "Operations, Accounts (with the room availability report), Flower shop and IT reports were received for 9 Dec. No Maintenance daily report, Housekeeping report or AJ1881 sales report was seen."
  },
  {
   "n": 3,
-  "area": "Maintenance",
-  "text": "Maintenance completed 12 jobs, including the 17th-floor staircase painting, the room 509 AC, the room 1312 sink leak, the room 1502 door lock and the 3rd-floor ceiling. Honest Automatic fixed the flap barriers: all 3 barriers and 3 remotes now work. Basement plastering and staircase, corridor and Basement 4 touch-up painting are still pending."
+  "area": "Building",
+  "text": "Operations again listed the lift, hot water, AC thermostat and calorifier leak as unsolved. The fire riser fitting replacement is scheduled for Monday 14 Dec with Tamouh and Smart Rope Access, and the LPG refill (stock at 20%) was booked for 10 Dec; the refill is not yet confirmed. Maintenance sent a snag list for Al Wathba Villa (lights, FCU, pool pump, fountain motor, grating)."
  },
  {
   "n": 4,
-  "area": "Fire safety & gas",
-  "text": "The fire pump panel remains shut down pending the riser fitting replacement; Operations asked for the Tamouh and Smart Rope Access work to be scheduled for Monday 14 Dec. On 9 Dec Maintenance reported building LPG stock at 20%; Accounts scheduled a refill with the gas supplier for 10 Dec."
+  "area": "Decisions",
+  "text": "Still awaiting management approval: the RR AMC proposal for the lift, FCU motor rewinding, Oui Café signage at Al Samha, payment for the Honest Automatic barrier remotes (new), and the Averda waste payment."
  },
  {
   "n": 5,
   "area": "Business",
-  "text": "Operations sent the Ras Al Khaimah client the price agreement, contract and proforma invoice for signature and payment; payment is not yet confirmed. The flower shop prepared a proposal and draft quotation for NCTH and delivered two centerpieces to IHC; flower shop sales were AED 0. AJ1881 sales were AED 108 from 4 covers."
+  "text": "For the NCT&H flower tender, the flower shop met NCT&H on the arrangements and Operations emailed the pricing proposal; NCT&H asked for it in a sealed envelope. Keeta registers F&B businesses only; Talabat needs bank details and the owner’s ID and signature for BCT Flowers. Operations showed the building to clients from Infinity Company. Flower shop sales were AED 0; no AJ1881 sales figure was reported."
  },
  {
   "n": 6,
-  "area": "Decisions",
-  "text": "Still awaiting management approval: the RR Facility AMC proposal and lift, FCU motor rewinding, the calorifier leak, Oui Café signage and launch at Al Samha, the AJ1881 rename and licence amendment, and the Averda waste payment. AJ1881 again reported its display chillers running above 5°C."
+  "area": "Accounts & admin",
+  "text": "Accounts reported no overdue rent and no cheques deposited or returned. On 10 Dec it sent Rabdan Academy the updated November invoice with the students’ IDs, and on 9 Dec it gave the Sama Yalwa vehicle supplier 48 hours to confirm when the vehicles will be returned. Housekeeping will clean all vacant rooms at Blumont every Monday, with one housekeeper Tuesday to Saturday; Villa 11 and Al Wathba cover is still to be confirmed."
  },
  {
   "n": 7,
   "area": "Tasks",
-  "text": "Management launched the shared Task Tracker on 8 Dec and asked Operations to update every task with its owner. 5 new tasks were added today. No task is marked Blocked or Needs decision; 22 open tasks are past their due date, and only 2 are marked Done so far."
- },
- {
-  "n": 8,
-  "area": "Accounts",
-  "text": "Accounts reported no overdue rent and no cheques deposited or returned. Rabdan check-out forms and unreturned key cards are being followed up with Rabdan Academy."
+  "text": "5 new tasks were added to the Task Tracker today. No task is marked Blocked or Needs decision, and no status in the shared sheet has changed since 8 Dec: Operations replied to the update request with a separate Excel file instead of updating the sheet. 24 open tasks are past their due date."
  }
 ]

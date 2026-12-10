@@ -1,5 +1,50 @@
 [
  {
+  "id": "T177",
+  "date": "2026-12-09",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Follow up the Sama Yalwa vehicle supplier for written confirmation of when the vehicles will be returned to Abu Dhabi",
+  "due": "2026-12-11",
+  "status": "Not started"
+ },
+ {
+  "id": "T176",
+  "date": "2026-12-09",
+  "from": "RR Facility",
+  "owner": "Operations Manager",
+  "task": "Confirm to RR Facility the housekeeping and maintenance staff deployment for Villa 11 and Al Wathba Villa, and whether it is temporary or permanent",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T175",
+  "date": "2026-12-09",
+  "from": "Maintenance",
+  "owner": "Operations Manager",
+  "task": "Review the Al Wathba Villa inspection snag list and assign the concerned team to complete the pending rectification works",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T174",
+  "date": "2026-12-09",
+  "from": "NCT&H",
+  "owner": "Operations Manager",
+  "task": "Submit the BCT Flowers proposal for the NCT&H flower arrangement tender in a sealed envelope to the NCT&H Supply Chain Department",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T173",
+  "date": "2026-12-09",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Follow up the BCT Flowers registration with Talabat, Deliveroo and Keeta, and gather Talabat's remaining requirements (bank details, owner's ID and signature)",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T172",
   "date": "2026-12-08",
   "from": "Flower shop",
@@ -295,15 +340,6 @@
   "task": "Start the in-house pest control schedule immediately, coordinating with RR Pest Control’s Monday and Tuesday visits",
   "due": null,
   "status": "In progress"
- },
- {
-  "id": "T139",
-  "date": "2026-12-02",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Manage BCT Flowers social media, prepare new arrangements and video content, and follow up the supplier on the next shipment and delivery schedule for IHC and Sirius Holdings",
-  "due": "2026-12-03",
-  "status": "Done"
  },
  {
   "id": "T138",
