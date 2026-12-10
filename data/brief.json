@@ -32,6 +32,6 @@
  {
   "n": 7,
   "area": "Tasks",
-  "text": "5 new tasks were added to the Task Tracker today. No task is marked Blocked or Needs decision, and no status in the shared sheet has changed since 8 Dec: Operations replied to the update request with a separate Excel file instead of updating the sheet. 24 open tasks are past their due date."
+  "text": "5 new tasks were added to the Task Tracker today. Operations updated the task statuses on 9 Dec in a separate Excel copy of the tracker on OneDrive rather than in the shared sheet, so those updates are not yet reflected here; in the shared sheet no task is marked Blocked or Needs decision. 24 open tasks are past their due date."
  }
 ]
