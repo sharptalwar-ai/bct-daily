@@ -5,7 +5,7 @@
   "tenant": "PHO7 Restaurant",
   "detail": "Ground floor",
   "status": "Paid",
-  "note": "Paid to 14 Dec 2026."
+  "note": "Paid to 14 Dec 2026. Next payment due 14 Dec; on 10 Dec the tenant told Accounts a cheque will be issued on Monday."
  },
  {
   "id": "C2",
@@ -37,15 +37,15 @@
   "tenant": "Reneco",
   "detail": "1st-floor offices",
   "status": "Paid",
-  "note": "Fully paid for 2026–27."
+  "note": "Fully paid for 2026–27 (offices 4 and 5), confirmed again in Accounts’ 10 Dec summary."
  },
  {
   "id": "C6",
   "group": "Tower – commercial",
   "tenant": "Regal Falcon Investment Management",
   "detail": "Contract 15 Jul 2026 – 14 Jul 2027",
-  "status": "Reconciled",
-  "note": "Payment record updated 10 Nov. On 3 Dec Accounts asked the tenant to confirm the payment arrangement for the next instalment due 15 Dec. On 4 Dec Accounts asked the tenant for its updated trade licence and TRN and sent the invoice for the upcoming instalment. On 7 Dec the tenant pointed out that under the contract the next payment is due on 14 Jan 2027, not in December; Accounts confirmed the 14 Jan 2027 due date."
+  "status": "Paid",
+  "note": "Accounts’ 10 Dec summary: payment received by bank transfer covering 15 Jul 2026 – 14 Jan 2027; next payment due 14 Jan 2027."
  },
  {
   "id": "C7",
@@ -53,7 +53,7 @@
   "tenant": "Marina Square TH-202",
   "detail": "Townhouse",
   "status": "Action needed",
-  "note": "Cheque returned. Replacement promised for 11 Nov; receipt not confirmed. Accounts reported no returned cheques or overdue rent on 12–15 Nov, 20, 21, 24, 25, 27, 28 and 30 Nov 1, 3 and 5 Dec."
+  "note": "Cheque returned. Replacement promised for 11 Nov; receipt not confirmed. Accounts reported no returned cheques or overdue rent on 12–15 Nov, 20, 21, 24, 25, 27, 28 and 30 Nov 1, 3 and 5 Dec. Accounts’ 10 Dec summary lists 202 – One Marina Square as fully paid for 30 Mar 2026 – 29 Mar 2027; whether this settles the returned cheque is not confirmed."
  },
  {
   "id": "C8",
@@ -61,7 +61,7 @@
   "tenant": "Hydra Villa B05",
   "detail": "1 Nov 2026 – 31 Jan 2027",
   "status": "Paid",
-  "note": "Quarter's rent received by card."
+  "note": "Paid until 31 Jan 2027; next payment due 1 Feb 2027 (Accounts’ 10 Dec summary)."
  },
  {
   "id": "C9",

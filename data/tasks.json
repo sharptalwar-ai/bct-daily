@@ -1,5 +1,41 @@
 [
  {
+  "id": "T181",
+  "date": "2026-12-11",
+  "from": "Rabdan Academy",
+  "owner": "Accounts / Reception",
+  "task": "Remind the graduating Rabdan students to sign the check-out form and return their key cards, and notify Rabdan Academy as each one completes final check-out",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T180",
+  "date": "2026-12-10",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Follow up PHO7 Restaurant for the rent cheque the tenant confirmed will be issued on Monday, for the payment due 14 Dec",
+  "due": "2026-12-14",
+  "status": "Not started"
+ },
+ {
+  "id": "T179",
+  "date": "2026-12-10",
+  "from": "IT",
+  "owner": "IT",
+  "task": "Replace the 4 offline cameras and the NVR at Al Wathba Farmhouse to restore admin access, and clean all camera lenses, subject to approval",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T178",
+  "date": "2026-12-10",
+  "from": "Management (via Operations Manager)",
+  "owner": "RR Facility",
+  "task": "Assign the full housekeeping team to Blumont every Monday and Tuesday only to complete all housekeeping cleaning",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T177",
   "date": "2026-12-09",
   "from": "Accounts",
