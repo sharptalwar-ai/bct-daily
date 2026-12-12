@@ -142,5 +142,11 @@
   "outlet": "AJ1881 Restaurant",
   "sales_aed": 108,
   "covers": 4
+ },
+ {
+  "date": "2026-12-11",
+  "outlet": "Oui Café Blumont",
+  "sales_aed": 24,
+  "covers": 1
  }
 ]

@@ -1,5 +1,23 @@
 [
  {
+  "id": "T183",
+  "date": "2026-12-11",
+  "from": "RR Facility",
+  "owner": "Operations Manager",
+  "task": "Confirm and attend the meeting RR Facility requested for 12 Dec at 12:00 to review the housekeeping and maintenance requests after its staff stopped work, and agree next steps",
+  "due": "2026-12-12",
+  "status": "Not started"
+ },
+ {
+  "id": "T182",
+  "date": "2026-12-11",
+  "from": "Oui Café",
+  "owner": "Oui Café",
+  "task": "Train the new Oui Café team member in coffee art, basic coffee knowledge and F&B service standards",
+  "due": "2026-12-12",
+  "status": "Not started"
+ },
+ {
   "id": "T181",
   "date": "2026-12-11",
   "from": "Rabdan Academy",

@@ -2,36 +2,41 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "78 of 183 rooms were occupied on Thursday 10 Dec (42.6%), up from 76 on 9 Dec; Rabdan rooms stayed at 25. Reception recorded 2 check-ins, no check-outs and 2 walk-in inquiries; 10 rooms are listed out of order and 3 reserved."
+  "text": "74 of 183 rooms were occupied on Friday 11 Dec (40.4%), down from 78 on 10 Dec; Rabdan rooms stayed at 25. Reception recorded no check-ins, no check-outs and 2 walk-in inquiries; 10 rooms are listed out of order and 3 reserved. Why occupied rooms fell by 4 with no check-outs recorded is not confirmed."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "Operations, Maintenance, Accounts (with the rental accounts summary), Reception, Flower shop and IT reports were received for 10 Dec. No Housekeeping report or AJ1881 sales report was seen."
+  "text": "Only the Reception room availability report and the Oui Café Blumont sales report were received for 11 Dec (a Friday). No Operations, Housekeeping, Maintenance, HR & Accounts, Flower shop or IT daily report was seen, so no room issues were logged."
  },
  {
   "n": 3,
-  "area": "Building",
-  "text": "Maintenance completed 11 jobs, including water leaks in rooms 307 and 201, door locks in rooms 201, 509 and 701, Basement 3 ceiling plastering and fused lights in Basement 4; staircase and corridor touch-up painting continues. Operations again listed the lift, hot water, AC thermostat and calorifier leak as unsolved; Solo Energy inspected the site. Tamouh confirmed it will attend the fire riser work as scheduled for Monday 14 Dec. The LPG refill booked for 10 Dec is not yet confirmed."
+  "area": "F&B",
+  "text": "Oui Café Blumont sold AED 24 (beverages only, 1 cover); the team said the lobby was quiet with no school on Friday. It asks for a management decision on its own card payment machine and proposes entrance signage, a “Coffee at Your Doorstep” offer to residents, background music and Christmas decorations."
  },
  {
   "n": 4,
-  "area": "Decisions",
-  "text": "Still awaiting management approval: the RR AMC proposal for the lift, FCU motor rewinding, Oui Café signage at Al Samha, payment for the Honest Automatic barrier remotes, and the Averda waste payment. IT proposes replacing 4 offline cameras and the NVR at Al Wathba Farmhouse, where 11 of 15 cameras work and the NVR cannot be accessed."
+  "area": "Facilities",
+  "text": "RR Facility said its staff stopped work on 11 Dec as instructed and asked for a meeting on 12 Dec at 12:00 to review all requests and next steps. Management’s instruction stands that the full RR housekeeping team works at Blumont on Mondays and Tuesdays only."
  },
  {
   "n": 5,
   "area": "Business",
-  "text": "Operations showed the building to clients from Oyo Company, met agents on business development and continued bulk room proposals; the ADNOC follow-up is expected on Monday. The flower shop shared profiles and price lists from direct growers in Ethiopia, Ecuador and Kenya and briefed a new florist. Flower shop sales were AED 0; no AJ1881 sales figure was reported."
+  "text": "BCT Flowers sent the draft invoice for the IHC and Sirius Holdings vase arrangements and the Operations Manager told it to proceed with ordering. Accounts issued an offer letter for a florist position, and Rabdan Academy asked to be told as each graduating student completes final check-out."
  },
  {
   "n": 6,
-  "area": "Accounts & housekeeping",
-  "text": "Accounts reported no overdue rent and no cheques deposited or returned. Its rental summary shows Reneco, Regal Falcon (to 14 Jan), Hydra Villa B05 (to 31 Jan) and 202 One Marina Square paid; PHO7’s payment is due 14 Dec and the tenant said a cheque will be issued on Monday. Rabdan Academy asked to be told as its graduating students check out after next week’s exams. RR Facility’s full housekeeping team is now to work at Blumont on Mondays and Tuesdays only."
+  "area": "Accounts",
+  "text": "Accounts, on Management’s instructions, followed up in writing on the 26 missing tenant security deposit cheques; a written response is requested by 16 Dec. Employment visa and insurance processing for the team is still pending with the agency. No rent payment changes were reported."
  },
  {
   "n": 7,
+  "area": "Decisions",
+  "text": "11 items are awaiting a management decision, including the lift and facility AMC proposals, FCU motor rewinding, calorifier leak, Oui Café renaming, licence, signage and Al Samha launch, barrier remote payment, waste supplier and the new Oui Café card machine request."
+ },
+ {
+  "n": 8,
   "area": "Tasks",
-  "text": "4 new tasks were added to the Task Tracker today. No task status changed in the shared sheet since the last report, and no task is marked Blocked or Needs decision. 25 open tasks are past their due date."
+  "text": "2 new tasks were added to the Task Tracker today. No task status changed in the shared sheet since the last report, and no task is marked Blocked or Needs decision. 26 open tasks are past their due date."
  }
 ]
