@@ -148,5 +148,11 @@
   "outlet": "Oui Café Blumont",
   "sales_aed": 24,
   "covers": 1
+ },
+ {
+  "date": "2026-12-12",
+  "outlet": "Oui Café Blumont",
+  "sales_aed": 117,
+  "covers": 5
  }
 ]

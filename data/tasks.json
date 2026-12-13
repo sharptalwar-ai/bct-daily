@@ -1,5 +1,23 @@
 [
  {
+  "id": "T185",
+  "date": "2026-12-12",
+  "from": "Operations Manager",
+  "owner": "Maintenance",
+  "task": "Inspect the leaking fountains at Al Wathba Villa and confirm whether the repairs can be done in-house or need outside support",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T184",
+  "date": "2026-12-12",
+  "from": "Operations Manager",
+  "owner": "RR Facility",
+  "task": "Share copies of all active AMC contracts, current service agreements and contracts nearing expiry (with expiry dates) for Blumont Capital Tower",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T183",
   "date": "2026-12-11",
   "from": "RR Facility",
