@@ -2,41 +2,31 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "73 of 183 rooms were occupied on Saturday 12 Dec (39.9%), down from 74 on 11 Dec; Rabdan rooms stayed at 25. Reception recorded no check-ins, 1 check-out and no walk-in inquiries; 10 rooms are listed out of order and 2 reserved."
+  "text": "No occupancy figure was reported for Sunday 13 Dec, so the latest figure stays at 73 of 183 rooms (39.9%) on 12 Dec, with 25 Rabdan rooms. No Reception report was seen, so check-ins and inquiries for 13 Dec are not reported."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "Maintenance, Accounts, HR & Administration, Reception and Oui Café Blumont reports were received for 12 Dec. No Operations, Housekeeping, Flower shop or IT daily report was seen."
+  "text": "Only the Flower shop daily report was received for 13 Dec. No Operations summary, Housekeeping, Maintenance, HR & Accounts, IT or restaurant/café sales report was seen."
  },
  {
   "n": 3,
-  "area": "Building",
-  "text": "Maintenance closed 5 jobs: lights in rooms 612, 1501 and 601, washroom painting in room 310 and a sink leak in room 601. Staircase 3 patching and basement ceiling plastering are in progress; Solo Energy (hot water system) and Tamouh (riser coupling) are being followed up, and the riser re-fixing waits on RR Facility's rope access team."
+  "area": "Flower shop",
+  "text": "BCT Flowers recorded no sales on 13 Dec. It received and processed a new flower shipment, prepared the IHC vase arrangement and the Sirius Holdings arrangements for delivery on 14 Dec, and started briefing and handing over daily tasks to a new florist."
  },
  {
   "n": 4,
-  "area": "Facilities",
-  "text": "Operations met RR Facility on 12 Dec to clarify requirements and scope, then asked RR for copies of all active AMC contracts, service agreements and contracts nearing expiry. RR also reported the Al Wathba Villa fountains leaking after being refilled before repairs; Operations will have the in-house team inspect them."
+  "area": "Contracts",
+  "text": "IHC asked on the morning of 14 Dec for an update on its flower contract; Accounts sent the updated contract for review the same morning. Task T167 (add Clauses 6.2 and 8.2 and resend) still shows In progress in the Task Tracker."
  },
  {
   "n": 5,
-  "area": "F&B & business",
-  "text": "Oui Café Blumont sold AED 117 (beverages only, 5 covers, including one room delivery) on a slow lobby day and again asked for its own card payment machine. Operations asked NCTH for catering menus and prices as a possible preferred catering supplier. The flower shop shared two wholesale supplier price portals; two other suppliers will quote only on a confirmed order."
+  "area": "Decisions",
+  "text": "9 items are awaiting a management decision: the lift and facility AMC proposals, FCU motor rewinding, calorifier leak, Averda waste payment, Oui Café signage and Al Samha launch, barrier remote payment and the Oui Café card machine. The Oui Café renaming and licence amendment requests have not been repeated for 5 days and are now shown as No update seen."
  },
  {
   "n": 6,
-  "area": "Accounts & HR",
-  "text": "Accounts reported no money received, no cheques deposited or returned and no overdue rent; the Averda payment awaits approval. Accounts told Rabdan Academy that none of its graduating students on the list is still checked in. Work permit and visa processing for 8 new hires is in progress."
- },
- {
-  "n": 7,
-  "area": "Decisions",
-  "text": "11 items are awaiting a management decision: the lift and facility AMC proposals, FCU motor rewinding, calorifier leak, Averda waste payment, Oui Café renaming, licence, signage and Al Samha launch, barrier remote payment and the Oui Café card machine."
- },
- {
-  "n": 8,
   "area": "Tasks",
-  "text": "2 new tasks were added to the Task Tracker. No task status changed in the shared sheet since the last report, and no task is marked Blocked or Needs decision. 26 open tasks are past their due date. The RR Facility meeting in T183 took place on 12 Dec, but the sheet still shows it as Not started."
+  "text": "1 new task was added to the Task Tracker. No task status changed in the shared sheet since the last report, and no task is marked Blocked or Needs decision. 28 open tasks are past their due date."
  }
 ]
