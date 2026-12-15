@@ -1,5 +1,59 @@
 [
  {
+  "id": "T192",
+  "date": "2026-12-14",
+  "from": "RR Facility (via Operations Manager)",
+  "owner": "Operations Manager",
+  "task": "Send the Al Wathba Villa LED wall lamp quotations (8 lamps) to Management for approval",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T191",
+  "date": "2026-12-14",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Carry out the vase inventory with the new florist and prepare new arrangements and social media edits",
+  "due": "2026-12-15",
+  "status": "Not started"
+ },
+ {
+  "id": "T190",
+  "date": "2026-12-14",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Replace the domestic water tank ball valve, clear the dumped materials from the emergency exit area, follow up the room 1112 oven replacement and replace the fused chandelier bulbs on the 11th and 15th floors",
+  "due": "2026-12-15",
+  "status": "Not started"
+ },
+ {
+  "id": "T189",
+  "date": "2026-12-14",
+  "from": "Operations Manager",
+  "owner": "Maintenance",
+  "task": "Assess and repair the ground-floor AHU blower bearing coupling and the Basement 2 domestic water tank wall, and confirm whether in-house work or vendor support is needed",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T188",
+  "date": "2026-12-14",
+  "from": "CEO",
+  "owner": "Operations Manager",
+  "task": "Strictly monitor building cleaning and the staff roster on 14 and 15 Dec, with before-and-after photos and a daily update",
+  "due": "2026-12-15",
+  "status": "Not started"
+ },
+ {
+  "id": "T187",
+  "date": "2026-12-14",
+  "from": "Management",
+  "owner": "Operations Manager",
+  "task": "Share the complete lift AMC proposals from all three vendors for Management review",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T186",
   "date": "2026-12-13",
   "from": "Flower shop",
