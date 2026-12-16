@@ -1,47 +1,5 @@
 [
  {
-  "key": "Operations summary|2026-12-08",
-  "dept": "Operations summary",
-  "date": "2026-12-08",
-  "status": "Not seen"
- },
- {
-  "key": "Housekeeping|2026-12-08",
-  "dept": "Housekeeping",
-  "date": "2026-12-08",
-  "status": "Not seen"
- },
- {
-  "key": "Maintenance|2026-12-08",
-  "dept": "Maintenance",
-  "date": "2026-12-08",
-  "status": "Received"
- },
- {
-  "key": "HR & Accounts|2026-12-08",
-  "dept": "HR & Accounts",
-  "date": "2026-12-08",
-  "status": "Received"
- },
- {
-  "key": "Flower shop|2026-12-08",
-  "dept": "Flower shop",
-  "date": "2026-12-08",
-  "status": "Received"
- },
- {
-  "key": "IT|2026-12-08",
-  "dept": "IT",
-  "date": "2026-12-08",
-  "status": "Received"
- },
- {
-  "key": "Restaurant sales|2026-12-08",
-  "dept": "Restaurant sales",
-  "date": "2026-12-08",
-  "status": "Received"
- },
- {
   "key": "Operations summary|2026-12-09",
   "dept": "Operations summary",
   "date": "2026-12-09",
@@ -285,12 +243,54 @@
   "key": "IT|2026-12-14",
   "dept": "IT",
   "date": "2026-12-14",
-  "status": "Not seen"
+  "status": "Received"
  },
  {
   "key": "Restaurant sales|2026-12-14",
   "dept": "Restaurant sales",
   "date": "2026-12-14",
   "status": "Received"
+ },
+ {
+  "key": "Operations summary|2026-12-15",
+  "dept": "Operations summary",
+  "date": "2026-12-15",
+  "status": "Received"
+ },
+ {
+  "key": "Housekeeping|2026-12-15",
+  "dept": "Housekeeping",
+  "date": "2026-12-15",
+  "status": "Received"
+ },
+ {
+  "key": "Maintenance|2026-12-15",
+  "dept": "Maintenance",
+  "date": "2026-12-15",
+  "status": "Received"
+ },
+ {
+  "key": "HR & Accounts|2026-12-15",
+  "dept": "HR & Accounts",
+  "date": "2026-12-15",
+  "status": "Not seen"
+ },
+ {
+  "key": "Flower shop|2026-12-15",
+  "dept": "Flower shop",
+  "date": "2026-12-15",
+  "status": "Received"
+ },
+ {
+  "key": "IT|2026-12-15",
+  "dept": "IT",
+  "date": "2026-12-15",
+  "status": "Received"
+ },
+ {
+  "key": "Restaurant sales|2026-12-15",
+  "dept": "Restaurant sales",
+  "date": "2026-12-15",
+  "status": "Not seen"
  }
 ]

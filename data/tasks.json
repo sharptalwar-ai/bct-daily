@@ -1,5 +1,32 @@
 [
  {
+  "id": "T195",
+  "date": "2026-12-15",
+  "from": "AJ1881 Restaurant",
+  "owner": "Operations Manager",
+  "task": "Review the Oui Café lobby promotion ideas and the request for menu boards at the main entrances and lifts and printed takeaway menus",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T194",
+  "date": "2026-12-15",
+  "from": "IHC",
+  "owner": "Accounts",
+  "task": "Arrange signature of the IHC flower contract, now approved by IHC's legal team, and send IHC the signed copy",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T193",
+  "date": "2026-12-15",
+  "from": "Operations Manager",
+  "owner": "RR Facility",
+  "task": "Send a maintenance team to the Al Wathba location to refill the swimming pool",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T192",
   "date": "2026-12-14",
   "from": "RR Facility (via Operations Manager)",

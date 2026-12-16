@@ -1,13 +1,13 @@
 [
  {
   "dept": "Operations summary",
-  "last_at": "2026-12-14T15:23:20Z",
-  "covers": "2026-12-14"
+  "last_at": "2026-12-15T17:27:44Z",
+  "covers": "2026-12-15"
  },
  {
   "dept": "Reception",
-  "last_at": "2026-12-14T15:46:35Z",
-  "covers": "2026-12-14"
+  "last_at": "2026-12-16T03:51:03Z",
+  "covers": "2026-12-15"
  },
  {
   "dept": "HR & Accounts",
@@ -16,18 +16,18 @@
  },
  {
   "dept": "Maintenance",
-  "last_at": "2026-12-14T18:25:00Z",
-  "covers": "2026-12-14"
+  "last_at": "2026-12-15T17:40:17Z",
+  "covers": "2026-12-15"
  },
  {
   "dept": "IT",
-  "last_at": "2026-12-14T07:55:36Z",
-  "covers": "2026-12-12"
+  "last_at": "2026-12-16T05:46:34Z",
+  "covers": "2026-12-15"
  },
  {
   "dept": "Flower shop",
-  "last_at": "2026-12-14T15:41:00Z",
-  "covers": "2026-12-14"
+  "last_at": "2026-12-15T16:56:14Z",
+  "covers": "2026-12-15"
  },
  {
   "dept": "Restaurant sales",
@@ -36,7 +36,7 @@
  },
  {
   "dept": "Housekeeping",
-  "last_at": "2026-12-14T15:17:55Z",
-  "covers": "2026-12-14"
+  "last_at": "2026-12-15T17:27:44Z",
+  "covers": "2026-12-15"
  }
 ]
