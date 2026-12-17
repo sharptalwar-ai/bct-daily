@@ -2,36 +2,41 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "75 of 183 units were occupied on Tuesday 15 Dec (41.0%), including 25 Rabdan rooms, up from 74 on 14 Dec. Reception logged 1 check-in, 1 walk-in inquiry and no check-outs; 10 units are out of order and 3 reserved."
+  "text": "75 of 183 units were occupied on Wednesday 16 Dec (41.0%), including 25 Rabdan rooms, unchanged from 15 Dec. Reception logged 1 walk-in inquiry, no check-ins and no check-outs; 10 units are out of order and 3 reserved."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "5 of 7 department reports came in for 15 Dec: Operations summary (with housekeeping figures), Maintenance, Flower shop and IT, plus Reception. No HR & Accounts report or restaurant sales figure was seen for 15 Dec. IT's 14 Dec report arrived on the morning of 15 Dec."
+  "text": "5 of 7 department reports came in for 16 Dec: Operations summary (with housekeeping rounds), Maintenance, Flower shop and restaurant sales, plus Reception. No HR & Accounts report was seen, and IT's 16 Dec report had not arrived by this morning."
  },
  {
   "n": 3,
   "area": "Housekeeping & maintenance",
-  "text": "Housekeeping cleaned 25 rooms plus 7 check-out cleanings, with the remaining cleaning planned for 16 Dec. Maintenance logged 12 items and closed 11, including the 11th-floor chandelier lamps, a room 612 water blockage, a room 205 shower cartridge and the Basement 4 sump cleaning; the riser fire-line coupling replacement is in progress."
+  "text": "Maintenance logged 15 items and closed 14, including FCU leaks on the 7th floor and near room 301, ceiling repairs in rooms 406, 412, 507 and 707, and lift lobby lights on the 4th and 5th floors. Tamouh started the fire extinguisher preventive maintenance. Housekeeping completion is planned for 17 Dec under closer supervision with photos."
  },
  {
   "n": 4,
-  "area": "Problems",
-  "text": "Operations again listed five open problems: lift, hot water, AC thermostats, the calorifier leak and a basement water leak. The rope access work on the riser needs about four days rather than one; Operations confirmed five more days with RR Facility."
+  "area": "CEO notice",
+  "text": "The CEO issued an urgent maintenance notice listing 9 items, including leaks, suspected fungal growth on two washroom ceilings, an AC vent and a corridor wall, and asked for a photo report with completion times. Several items appear in Maintenance's completed list; the photo report has not been seen."
  },
  {
   "n": 5,
-  "area": "Sales & clients",
-  "text": "The flower shop recorded no sales and is handing over to the new florist. IHC's legal team approved the flower contract and asked Blumont to sign and return it. AJ1881 sent promotion ideas for the lobby Oui Café and asked for menu boards and takeaway menus."
+  "area": "Problems",
+  "text": "Operations again listed five open problems: the lift (marked critical), hot water, AC thermostats, the calorifier leak and a basement water leak. Still pending in Maintenance: staircase painting, the water tank ball valve, clearing the emergency exit, the room 1112 oven and the riser fire-line coupling."
  },
  {
   "n": 6,
-  "area": "Decisions",
-  "text": "10 items are awaiting a Management decision, led by the lift AMC, the calorifier and hot water repair, the facility AMC and waste management. New on 15 Dec: Operations asked for approval to reinstate the Al Wathba swimming pool AMC after the pool is refilled."
+  "area": "Sales & clients",
+  "text": "The lobby Oui Café and the flower shop both recorded no sales; the café says most residents are students on holiday and that coffee beans are running out. The flower shop reports the IHC, Sirius Holdings and LifeCore Clinic contracts finalised. Accounts confirmed a Rabdan payment received and the PHO7 cheque deposited."
  },
  {
   "n": 7,
+  "area": "Decisions",
+  "text": "10 items are awaiting a Management decision, led by the lift AMC (all three vendor proposals now sent), the calorifier and hot water repair, the facility AMC and the swimming pool AMC for Al Wathba and Blumont."
+ },
+ {
+  "n": 8,
   "area": "Tasks",
-  "text": "3 new tasks were added to the Task Tracker. No task status changed in the sheet since the last report, and no task is marked Blocked or Needs decision. 33 open tasks are past their due date; the flower shop reports the T191 vase inventory done and Maintenance reports part of T190 done, but the sheet still shows both Not started."
+  "text": "6 new tasks were added to the Task Tracker. No task status changed in the sheet since the last report, and no task is marked Blocked or Needs decision. 33 open tasks are past their due date; emails suggest T187 (lift proposals), T176 and T178 (RR housekeeping deployment) and T180 (PHO7 cheque) are done, but the sheet still shows them Not started."
  }
 ]

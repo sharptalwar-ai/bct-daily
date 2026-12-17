@@ -1,5 +1,59 @@
 [
  {
+  "id": "T201",
+  "date": "2026-12-16",
+  "from": "Oui Café",
+  "owner": "Operations Manager",
+  "task": "Arrange the Oui Café lobby's pending supply request, as coffee beans are running out",
+  "due": "2026-12-17",
+  "status": "Not started"
+ },
+ {
+  "id": "T200",
+  "date": "2026-12-16",
+  "from": "Management office",
+  "owner": "AJ1881 Restaurant",
+  "task": "Hand the original AJ1881 Z-report copies for 22 Oct to 14 Dec to Accounts for checking and filing",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T199",
+  "date": "2026-12-16",
+  "from": "Oui Café",
+  "owner": "Oui Café",
+  "task": "Finalise the Oui Café lobby menu with the chef and team, using guest feedback, and submit it for launch approval",
+  "due": "2026-12-17",
+  "status": "Not started"
+ },
+ {
+  "id": "T198",
+  "date": "2026-12-16",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Complete the handover of BCT Flowers expense records, office contracts and monthly billing details to Accounts",
+  "due": "2026-12-17",
+  "status": "Not started"
+ },
+ {
+  "id": "T197",
+  "date": "2026-12-16",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Follow up Tamouh on completing the fire extinguisher PPM and Solo Energy on the hot water system inspection and repair",
+  "due": "2026-12-17",
+  "status": "Not started"
+ },
+ {
+  "id": "T196",
+  "date": "2026-12-16",
+  "from": "CEO",
+  "owner": "Operations Manager",
+  "task": "Inspect and repair the 9 items in the CEO's urgent maintenance notice (leaks near the control valve and on the 7th floor, washroom ceilings in rooms 406 and 412, room 507 ceiling, 2nd-floor corridor AC vent, a ceiling light fitting, 5th-floor corridor wall, 2nd-floor lift lobby skirting) and return a PDF with before-and-after photos, technician and completion time for each",
+  "due": "2026-12-17",
+  "status": "Not started"
+ },
+ {
   "id": "T195",
   "date": "2026-12-15",
   "from": "AJ1881 Restaurant",

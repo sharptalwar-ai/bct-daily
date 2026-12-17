@@ -4,8 +4,8 @@
   "group": "Tower – commercial",
   "tenant": "PHO7 Restaurant",
   "detail": "Ground floor",
-  "status": "Paid",
-  "note": "Paid to 14 Dec 2026. Next payment due 14 Dec; on 10 Dec the tenant told Accounts a cheque will be issued on Monday."
+  "status": "Deposited",
+  "note": "Paid to 14 Dec 2026. On 16 Dec Marketing handed Accounts the deposit slip for the PHO7 cheque covering 15 Dec 2026 – 14 Jun 2027; Accounts confirmed receipt. Clearance to confirm."
  },
  {
   "id": "C2",
