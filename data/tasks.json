@@ -1,5 +1,59 @@
 [
  {
+  "id": "T207",
+  "date": "2026-12-17",
+  "from": "Oui Café",
+  "owner": "Operations Manager",
+  "task": "Provide the Oui Café's Deliveroo requirements: menu with photos, bank IBAN, trade licence and email ID",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T206",
+  "date": "2026-12-17",
+  "from": "Maintenance",
+  "owner": "Operations Manager",
+  "task": "Review and approve the Maintenance material request list for building maintenance works and arrange the materials",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T205",
+  "date": "2026-12-17",
+  "from": "RR Facility (via Operations Manager)",
+  "owner": "Operations Manager",
+  "task": "Once Management decides, tell RR Facility whether to keep the two-day weekly housekeeping arrangement at the full monthly fee or end the service on 31 Dec",
+  "due": "2026-12-31",
+  "status": "Not started"
+ },
+ {
+  "id": "T204",
+  "date": "2026-12-17",
+  "from": "CEO",
+  "owner": "Operations Manager",
+  "task": "Advise what immediate action can be taken on the room 801 guest's refund complaint, coordinate with the relevant departments and give a clear update on next steps",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T203",
+  "date": "2026-12-17",
+  "from": "CEO",
+  "owner": "Flower shop",
+  "task": "Submit the pending flower supplier quotations, including direct international suppliers from outside the UAE",
+  "due": "2026-12-18",
+  "status": "Not started"
+ },
+ {
+  "id": "T202",
+  "date": "2026-12-17",
+  "from": "CEO",
+  "owner": "Flower shop",
+  "task": "Deep-clean the flower shop inside and outside four times a day, refresh the flower settings daily and post daily photos of the shop and arrangements to the WhatsApp group",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T201",
   "date": "2026-12-16",
   "from": "Oui Café",
