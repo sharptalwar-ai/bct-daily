@@ -202,5 +202,17 @@
   "outlet": "BCT Flowers",
   "sales_aed": 0,
   "covers": 0
+ },
+ {
+  "date": "2026-12-18",
+  "outlet": "Oui Café Blumont",
+  "sales_aed": 0,
+  "covers": 0
+ },
+ {
+  "date": "2026-12-18",
+  "outlet": "Café sales report (outlet not stated)",
+  "sales_aed": 236,
+  "covers": 10
  }
 ]

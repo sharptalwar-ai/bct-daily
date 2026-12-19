@@ -1,5 +1,32 @@
 [
  {
+  "id": "T210",
+  "date": "2026-12-18",
+  "from": "CEO",
+  "owner": "Vehicle supplier (Infinity Logistics)",
+  "task": "Return the outstanding fifth vehicle to Blumont immediately and confirm the return arrangements",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T209",
+  "date": "2026-12-18",
+  "from": "Metasoft (via Operations Manager)",
+  "owner": "Metasoft (IT vendor)",
+  "task": "Complete the Wi-Fi rack cleanup and labelling, submit the project completion report and inspect the site for the additional cameras next week",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T208",
+  "date": "2026-12-18",
+  "from": "Operations Manager",
+  "owner": "Flower shop",
+  "task": "Place the flower order with Gulf Flowers, the lowest complete quotation, after checking that all flowers are fresh and meet quality standards",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T207",
   "date": "2026-12-17",
   "from": "Oui Café",

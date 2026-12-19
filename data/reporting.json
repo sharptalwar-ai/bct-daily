@@ -1,47 +1,5 @@
 [
  {
-  "key": "Operations summary|2026-12-11",
-  "dept": "Operations summary",
-  "date": "2026-12-11",
-  "status": "Not seen"
- },
- {
-  "key": "Housekeeping|2026-12-11",
-  "dept": "Housekeeping",
-  "date": "2026-12-11",
-  "status": "Not seen"
- },
- {
-  "key": "Maintenance|2026-12-11",
-  "dept": "Maintenance",
-  "date": "2026-12-11",
-  "status": "Not seen"
- },
- {
-  "key": "HR & Accounts|2026-12-11",
-  "dept": "HR & Accounts",
-  "date": "2026-12-11",
-  "status": "Not seen"
- },
- {
-  "key": "Flower shop|2026-12-11",
-  "dept": "Flower shop",
-  "date": "2026-12-11",
-  "status": "Not seen"
- },
- {
-  "key": "IT|2026-12-11",
-  "dept": "IT",
-  "date": "2026-12-11",
-  "status": "Not seen"
- },
- {
-  "key": "Restaurant sales|2026-12-11",
-  "dept": "Restaurant sales",
-  "date": "2026-12-11",
-  "status": "Received"
- },
- {
   "key": "Operations summary|2026-12-12",
   "dept": "Operations summary",
   "date": "2026-12-12",
@@ -285,12 +243,54 @@
   "key": "IT|2026-12-17",
   "dept": "IT",
   "date": "2026-12-17",
-  "status": "Not seen"
+  "status": "Received"
  },
  {
   "key": "Restaurant sales|2026-12-17",
   "dept": "Restaurant sales",
   "date": "2026-12-17",
+  "status": "Received"
+ },
+ {
+  "key": "Operations summary|2026-12-18",
+  "dept": "Operations summary",
+  "date": "2026-12-18",
+  "status": "Received"
+ },
+ {
+  "key": "Housekeeping|2026-12-18",
+  "dept": "Housekeeping",
+  "date": "2026-12-18",
+  "status": "Not seen"
+ },
+ {
+  "key": "Maintenance|2026-12-18",
+  "dept": "Maintenance",
+  "date": "2026-12-18",
+  "status": "Received"
+ },
+ {
+  "key": "HR & Accounts|2026-12-18",
+  "dept": "HR & Accounts",
+  "date": "2026-12-18",
+  "status": "Not seen"
+ },
+ {
+  "key": "Flower shop|2026-12-18",
+  "dept": "Flower shop",
+  "date": "2026-12-18",
+  "status": "Not seen"
+ },
+ {
+  "key": "IT|2026-12-18",
+  "dept": "IT",
+  "date": "2026-12-18",
+  "status": "Received"
+ },
+ {
+  "key": "Restaurant sales|2026-12-18",
+  "dept": "Restaurant sales",
+  "date": "2026-12-18",
   "status": "Received"
  }
 ]
