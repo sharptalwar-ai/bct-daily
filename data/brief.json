@@ -2,41 +2,41 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "74 of 183 units were occupied on Friday 18 Dec (40.4%), including 25 Rabdan rooms, down one from 75 on 17 Dec. Reception logged no walk-in inquiries, no check-ins and 1 check-out; 10 units are out of order and 3 reserved."
+  "text": "No occupancy figure was reported for Saturday 19 Dec: Reception's room availability report for that day had not arrived by this morning. The latest figure is 74 of 183 units occupied on 18 Dec (40.4%), including 25 Rabdan rooms."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "4 of 7 department reports came in for 18 Dec: the Operations summary, Maintenance, IT and restaurant sales, plus Reception's room report. No Housekeeping, HR & Accounts or Flower shop daily report was seen by this morning; IT's 17 Dec report arrived late on 18 Dec."
+  "text": "3 of 7 department reports came in for 19 Dec: Maintenance, restaurant and café sales, and a first daily report from the facility team (counted under Housekeeping). No Operations summary, HR & Accounts, Flower shop or IT report was seen by this morning."
  },
  {
   "n": 3,
   "area": "Maintenance",
-  "text": "Maintenance logged 13 items and closed 8, including the ground-floor AHU blower coupling and bearing (now completed), the room 1212 AC, the room 808 refrigerator and pipe and light fixes in rooms 204, 1412 and 1501. Staircase and corridor painting continue; the water tank ball valve, emergency exit clearance and the fire riser coupling replacement are still pending."
+  "text": "Maintenance logged 13 items and closed 8, including the room 612 hot water issue, the room 1103 washroom ceiling and door skirting, the room 812 dishwasher pipe, fused lights in room 207, two shower and wall-door fixes in room 602 and the ground-floor trap door. Staircase and corridor painting continue; the water tank ball valve, emergency exit clearance and the fire riser coupling replacement are still pending."
  },
  {
   "n": 4,
-  "area": "CCTV & Wi-Fi",
-  "text": "The installer confirmed the Wi-Fi installation and all 16 new CCTV cameras are complete; rack cleanup, labelling and a completion report are due next week, with a site inspection for additional cameras. IT fixed the room 1412 TV."
+  "area": "Pest control & vendors",
+  "text": "The facility team supervised pest control in 25 rooms across floors 2 to 16 and checked each room. Maintenance is still following up Tamouh on the fire extinguisher PPM and Solo Energy on the hot water system."
  },
  {
   "n": 5,
-  "area": "Problems & approvals",
-  "text": "Operations listed the lift as an urgent problem, plus the hot water, AC thermostat and calorifier leak issues, and again asked Management to approve the lift AMC quotation. The in-house pest control application started, with completion and a report due on 19 Dec."
+  "area": "Sales & café",
+  "text": "The Oui Café lobby reported zero sales for the third day running, citing low foot traffic and very limited stock; it again asked to go live, for entrance signage and a takeaway menu, and said coffee beans are running out. A separate café sales summary (outlet not stated) showed 114 AED from 5 covers."
  },
  {
   "n": 6,
-  "area": "Vehicles",
-  "text": "The CEO's office sent the vehicle supplier a final legal notice because the fifth and last vehicle was not returned on 18 Dec as promised; rental charges continue until it is handed over."
+  "area": "Business development",
+  "text": "Operations sent Sirius Holdings the completed vendor documents and pre-qualification form for BCT Flowers, resent a corporate accommodation proposal to MBZUAI, and passed NCT&H's e-invoicing company information request to Accounts."
  },
  {
   "n": 7,
-  "area": "Sales & flower shop",
-  "text": "The Oui Café lobby again reported zero sales due to low foot traffic and is still waiting for coffee beans and a go-live decision. A separate café sales summary (outlet not stated) showed 236 AED from 10 covers. Operations approved a flower order from the lowest of three supplier quotations, and the new florist handover was completed."
+  "area": "Decisions waiting",
+  "text": "Six items are waiting on a Management decision: the lift AMC, the calorifier leak repair, the facility management AMC proposal, the room 801 refund, the new housekeeping arrangement and the Al Wathba pool refill."
  },
  {
   "n": 8,
   "area": "Tasks",
-  "text": "No task in the Task Tracker is marked Blocked or Needs decision. 3 new tasks were added; 39 open tasks are past their due date and none was marked Done since the last report."
+  "text": "No task in the Task Tracker is marked Blocked or Needs decision. 1 new task was added; 39 open tasks are past their due date and none was marked Done since the last report."
  }
 ]

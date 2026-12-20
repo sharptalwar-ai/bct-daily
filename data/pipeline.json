@@ -48,22 +48,6 @@
   "note": "Site visit completed 13 Nov; Operations listed it again in its 14 Nov report. Next step not stated. On 26 Nov a Rabdan Academy client made a walk-in site visit for a 1BHK."
  },
  {
-  "id": "P13",
-  "lead": "Engineering company",
-  "need": "Accommodation offer",
-  "stage": "Proposal",
-  "last": "2026-11-18",
-  "note": "Operations contacted the company on 18 Nov about an accommodation proposal."
- },
- {
-  "id": "P14",
-  "lead": "Agent inquiry",
-  "need": "2BHK, check-in mid-December",
-  "stage": "Follow-up",
-  "last": "2026-11-18",
-  "note": "Agent site visit on 18 Nov for a 2-bedroom unit; proposed check-in mid-December."
- },
- {
   "id": "P15",
   "lead": "Site visits and inquiries, 20–27 Nov",
   "need": "Not stated",
@@ -150,5 +134,13 @@
   "stage": "Follow-up",
   "last": "2026-12-09",
   "note": "On 9 Dec Operations held a site viewing with clients from Infinity Company; next step not stated."
+ },
+ {
+  "id": "P26",
+  "lead": "MBZUAI (university)",
+  "need": "Corporate and staff accommodation",
+  "stage": "Proposal",
+  "last": "2026-12-19",
+  "note": "Operations sent a corporate accommodation proposal on 18 Dec and resent it on 19 Dec, offering a viewing and corporate rates. Reply not yet seen."
  }
 ]
