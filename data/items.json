@@ -750,8 +750,8 @@
   "owner": "Management",
   "opened": "2026-11-24",
   "status": "Awaiting decision",
-  "last_update": "2026-12-17",
-  "note": "The guest checked out on 24 Nov and inspected the apartment with the operations team; he is asking for either a full refund or a deduction for the two days of his stay and is waiting for a response. An internal review of why the issues were not reported earlier was requested the same day. On 25 Nov the operations update said the guest is still waiting for a response and Madam’s confirmation is needed to proceed; the internal clarification requested on 24 Nov is still pending. On 26 Nov the management office again said the guest is awaiting a response and confirmation is needed to proceed. On 27 Nov the management office again said the guest is awaiting a response (full refund or a two-day deduction requested) and confirmation is needed to proceed. On 28 Nov the management office said the payment will be made by bank transfer on Monday or Tuesday, as approved. On 30 Nov the management office said the refund, as approved by Madam, is expected to be paid by bank transfer on 30 Nov or 1 Dec; transfer confirmation awaited. No confirmation of the refund transfer was seen in emails by the end of 1 Dec. On 17 Dec the CEO's office forwarded the guest's 15 Dec escalation to Operations, noting that the guest visits the property almost daily asking for the refund, and asked for immediate action. Operations asked Management the same day for urgent approval of a proposed refund settlement (charges for the nights stayed deducted); the guest has posted a negative Google review and said he would consider removing it once the matter is settled.",
+  "last_update": "2026-12-20",
+  "note": "Guest refund complaint escalated to the CEO on 15 Dec with a request for a refund of the 10 unused nights and a written reply that week, and a warning that the guest may go to the Abu Dhabi tourism and consumer protection authorities. On 20 Dec the guest emailed again asking for an update; Reception and Operations forwarded it to the CEO on 21 Dec. Still waiting on a Management decision on the refund.",
   "needs_decision": "yes",
   "resolved_on": null
  },
@@ -1205,7 +1205,7 @@
   "area": "Private property",
   "owner": "Operations Manager",
   "opened": "2026-12-09",
-  "status": "Open",
+  "status": "No update seen",
   "last_update": "2026-12-15",
   "note": "On 9 Dec Maintenance sent the Al Wathba Villa snag list: faulty lights, FCU problems, swimming pool pump and fountain motor issues, damaged grating and other pending works. Some works are in progress by the RR Facility team; the rest need inspection and rectification. Maintenance asked Operations to assign the concerned team. On 10 Dec RR Facility asked whether Blumont housekeeping staff will do indoor or indoor and outdoor cleaning at Al Wathba Villa; Operations replied that the existing arrangement and monthly cleaning scope continue for now. 12 Dec: RR Facility reported water leaking from the Al Wathba Villa fountains after they were refilled before the pending repairs; Operations will have the in-house team inspect them. On 15 Dec Operations asked RR Facility to send a team to refill the Al Wathba swimming pool (see WATHPOOL).",
   "needs_decision": "no",
@@ -1486,5 +1486,17 @@
   "note": "NCT&H asked Blumont on 17 Dec to complete a company information form for its UAE e-invoicing implementation project. On 19 Dec Operations acknowledged the request and forwarded the form to Accounts to complete as soon as possible.",
   "needs_decision": "no",
   "resolved_on": null
+ },
+ {
+  "id": "SAADIYAT",
+  "item": "LUO OUI outdoor wellness activity at The St. Regis Saadiyat Island (22 Dec)",
+  "area": "Business development",
+  "owner": "Operations Manager",
+  "opened": "2026-12-21",
+  "status": "Open",
+  "last_update": "2026-12-21",
+  "note": "On 21 Dec Operations asked The St. Regis Saadiyat Island for the event requirements, approvals, permits and exact location for a LUO OUI Wellness Pilates outdoor session on 22 Dec, 7:30–9:00 AM. Venue reply not yet seen.",
+  "needs_decision": "no",
+  "resolved_on": ""
  }
 ]

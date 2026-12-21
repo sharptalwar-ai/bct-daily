@@ -2,41 +2,41 @@
  {
   "n": 1,
   "area": "Occupancy",
-  "text": "No occupancy figure was reported for Saturday 19 Dec: Reception's room availability report for that day had not arrived by this morning. The latest figure is 74 of 183 units occupied on 18 Dec (40.4%), including 25 Rabdan rooms."
+  "text": "75 of 183 units were occupied on Sunday 20 Dec (41.0%), including 25 Rabdan rooms, up one from 74 on 18 Dec. Reception logged 1 check-in, no check-outs and no walk-in inquiries; 10 units are out of order and 3 reserved."
  },
  {
   "n": 2,
   "area": "Reporting",
-  "text": "3 of 7 department reports came in for 19 Dec: Maintenance, restaurant and café sales, and a first daily report from the facility team (counted under Housekeeping). No Operations summary, HR & Accounts, Flower shop or IT report was seen by this morning."
+  "text": "1 of 7 department reports came in for 20 Dec: café sales. Reception's room availability report also arrived. No Operations summary, Housekeeping, Maintenance, HR & Accounts, Flower shop or IT report was seen by this morning."
  },
  {
   "n": 3,
-  "area": "Maintenance",
-  "text": "Maintenance logged 13 items and closed 8, including the room 612 hot water issue, the room 1103 washroom ceiling and door skirting, the room 812 dishwasher pipe, fused lights in room 207, two shower and wall-door fixes in room 602 and the ground-floor trap door. Staircase and corridor painting continue; the water tank ball valve, emergency exit clearance and the fire riser coupling replacement are still pending."
+  "area": "Sales & café",
+  "text": "The café sales summary (outlet not stated) showed 171 AED from 7 covers on 20 Dec: 106 AED of drinks and 65 AED of food. The Bread Lab reported no sales."
  },
  {
   "n": 4,
-  "area": "Pest control & vendors",
-  "text": "The facility team supervised pest control in 25 rooms across floors 2 to 16 and checked each room. Maintenance is still following up Tamouh on the fire extinguisher PPM and Solo Energy on the hot water system."
+  "area": "Guest complaint",
+  "text": "The room 801 guest emailed again on 20 Dec asking for an update on the refund request. In an earlier message the guest said they may take the complaint to the Abu Dhabi tourism and consumer protection authorities. It has been waiting on a Management decision since 17 Dec."
  },
  {
   "n": 5,
-  "area": "Sales & café",
-  "text": "The Oui Café lobby reported zero sales for the third day running, citing low foot traffic and very limited stock; it again asked to go live, for entrance signage and a takeaway menu, and said coffee beans are running out. A separate café sales summary (outlet not stated) showed 114 AED from 5 covers."
+  "area": "Business development",
+  "text": "On 21 Dec Operations asked The St. Regis Saadiyat Island for the requirements and location for a LUO OUI outdoor wellness session on 22 Dec, 7:30 to 9:00 AM. The venue's reply has not been seen yet."
  },
  {
   "n": 6,
-  "area": "Business development",
-  "text": "Operations sent Sirius Holdings the completed vendor documents and pre-qualification form for BCT Flowers, resent a corporate accommodation proposal to MBZUAI, and passed NCT&H's e-invoicing company information request to Accounts."
+  "area": "Decisions waiting",
+  "text": "Six register items are waiting on a Management decision: the lift AMC, the calorifier leak repair, the facility management AMC proposal, the room 801 refund, the new housekeeping arrangement and the Al Wathba pool refill."
  },
  {
   "n": 7,
-  "area": "Decisions waiting",
-  "text": "Six items are waiting on a Management decision: the lift AMC, the calorifier leak repair, the facility management AMC proposal, the room 801 refund, the new housekeeping arrangement and the Al Wathba pool refill."
+  "area": "Tasks",
+  "text": "Staff marked 52 tasks Done in the Task Tracker since the last report. 10 tasks are now marked Needs decision, including the lift AMC proposals, the list of active AMC contracts, the AHU coupling and water tank wall repair, the Al Wathba LED lamp quotations, the room 801 refund and the TECON BMS quotation follow-up (4 rows). None is marked Blocked."
  },
  {
   "n": 8,
   "area": "Tasks",
-  "text": "No task in the Task Tracker is marked Blocked or Needs decision. 1 new task was added; 39 open tasks are past their due date and none was marked Done since the last report."
+  "text": "1 new task was added (St. Regis event arrangements). 7 open tasks are past their due date, including the Oui Café coffee bean supply and the Tamouh and Solo Energy follow-ups."
  }
 ]
