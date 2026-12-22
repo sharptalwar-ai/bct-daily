@@ -1,12 +1,48 @@
 [
  {
+  "id": "T216",
+  "date": "2026-12-21",
+  "from": "IT",
+  "owner": "IT",
+  "task": "Complete the cabling for the additional camera",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T215",
+  "date": "2026-12-21",
+  "from": "AJ1881 Restaurant",
+  "owner": "Operations Manager",
+  "task": "Arrange the ingredients for the new menu trial and review the café's request for a freezer to avoid stock spoilage",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T214",
+  "date": "2026-12-21",
+  "from": "AJ1881 Restaurant",
+  "owner": "AJ1881 Restaurant",
+  "task": "Run the food trial for the new café menu",
+  "due": "2026-12-22",
+  "status": "Not started"
+ },
+ {
+  "id": "T213",
+  "date": "2026-12-21",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Complete the remaining staircase painting and corridor touch-ups, clear the dumped materials from the emergency exit area, replace the domestic water tank ball valve and coordinate Tamouh and RR Facility on the fire riser coupling replacement",
+  "due": "2026-12-22",
+  "status": "Not started"
+ },
+ {
   "id": "T212",
   "date": "2026-12-21",
   "from": "Operations Manager",
   "owner": "Operations Manager",
   "task": "Confirm with The St. Regis Saadiyat Island the requirements, approvals and exact location for the LUO OUI outdoor wellness activity on 22 Dec, 7:30–9:00 AM",
   "due": "2026-12-22",
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T211",
@@ -15,7 +51,7 @@
   "owner": "Accounts",
   "task": "Complete the company information form for NCT&H's UAE e-invoicing project and return it to NCT&H",
   "due": null,
-  "status": "Not started"
+  "status": "Needs decision"
  },
  {
   "id": "T210",
@@ -24,7 +60,7 @@
   "owner": "Vehicle supplier (Infinity Logistics)",
   "task": "Return the outstanding fifth vehicle to Blumont immediately and confirm the return arrangements",
   "due": null,
-  "status": "Not started"
+  "status": "Done"
  },
  {
   "id": "T209",
@@ -33,7 +69,7 @@
   "owner": "Metasoft (IT vendor)",
   "task": "Complete the Wi-Fi rack cleanup and labelling, submit the project completion report and inspect the site for the additional cameras next week",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T208",
@@ -42,7 +78,7 @@
   "owner": "Flower shop",
   "task": "Place the flower order with Gulf Flowers, the lowest complete quotation, after checking that all flowers are fresh and meet quality standards",
   "due": null,
-  "status": "Not started"
+  "status": "Done"
  },
  {
   "id": "T207",
@@ -51,7 +87,7 @@
   "owner": "Operations Manager",
   "task": "Provide the Oui Café's Deliveroo requirements: menu with photos, bank IBAN, trade licence and email ID",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T206",
@@ -60,7 +96,7 @@
   "owner": "Operations Manager",
   "task": "Review and approve the Maintenance material request list for building maintenance works and arrange the materials",
   "due": null,
-  "status": "Not started"
+  "status": "Needs decision"
  },
  {
   "id": "T205",
@@ -189,24 +225,6 @@
   "status": "Needs decision"
  },
  {
-  "id": "T191",
-  "date": "2026-12-14",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Carry out the vase inventory with the new florist and prepare new arrangements and social media edits",
-  "due": "2026-12-15",
-  "status": "Done"
- },
- {
-  "id": "T190",
-  "date": "2026-12-14",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Replace the domestic water tank ball valve, clear the dumped materials from the emergency exit area, follow up the room 1112 oven replacement and replace the fused chandelier bulbs on the 11th and 15th floors",
-  "due": "2026-12-15",
-  "status": "Done"
- },
- {
   "id": "T189",
   "date": "2026-12-14",
   "from": "Operations Manager",
@@ -214,15 +232,6 @@
   "task": "Assess and repair the ground-floor AHU blower bearing coupling and the Basement 2 domestic water tank wall, and confirm whether in-house work or vendor support is needed",
   "due": null,
   "status": "Needs decision"
- },
- {
-  "id": "T188",
-  "date": "2026-12-14",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Strictly monitor building cleaning and the staff roster on 14 and 15 Dec, with before-and-after photos and a daily update",
-  "due": "2026-12-15",
-  "status": "Done"
  },
  {
   "id": "T187",
