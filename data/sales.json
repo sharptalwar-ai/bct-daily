@@ -238,5 +238,11 @@
   "outlet": "Café sales report (outlet not stated)",
   "sales_aed": 198,
   "covers": 7
+ },
+ {
+  "date": "2026-12-22",
+  "outlet": "Café sales report (outlet not stated)",
+  "sales_aed": 226,
+  "covers": 12
  }
 ]

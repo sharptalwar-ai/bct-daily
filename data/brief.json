@@ -1,42 +1,10 @@
 [
- {
-  "n": 1,
-  "area": "Occupancy",
-  "text": "78 of 183 units were occupied on Monday 21 Dec (42.6%), including 25 Rabdan rooms, up from 75 on 20 Dec. Reception logged 5 check-ins, 1 check-out and no walk-in inquiries; 10 units are out of order and 3 reserved."
- },
- {
-  "n": 2,
-  "area": "Reporting",
-  "text": "3 of 7 department reports came in for 21 Dec: Maintenance, IT and café sales. Reception's room availability report also arrived, and IT's late report for 19 Dec. No Operations summary, Housekeeping, HR & Accounts or Flower shop report was seen by this morning."
- },
- {
-  "n": 3,
-  "area": "Maintenance",
-  "text": "Maintenance logged and completed 11 jobs on 21 Dec, including tile grouting in rooms 503, 1209 and 1309, an FCU actuator in room 1412, a blocked sink and window lock in room 1301 and the ground-floor side flap barrier. Staircase and corridor painting, the fire riser coupling and the water tank ball valve are still pending."
- },
- {
-  "n": 4,
-  "area": "Sales & café",
-  "text": "The café sales report showed 198 AED from 7 covers on 21 Dec (156 AED drinks, 42 AED food); the Bread Lab sold nothing. The café again asked for ingredients for the new menu trial, a freezer, the rename to Oui Café and the licence amendment."
- },
- {
-  "n": 5,
-  "area": "Decisions waiting",
-  "text": "Operations sent five new items for Management approval on 21 Dec: the Deliveroo contract for the three OUI Matcha Café branches, the Palm Sports gym agreement, the NCT&H sushi catering agreement and payment, the Mawasem Park wellness activity budget and the Al Wathba CCTV and NVR quotation. The lift AMC recommendation was sent again."
- },
- {
-  "n": 6,
-  "area": "Tenants & guests",
-  "text": "The room 801 guest's refund request is still waiting on a Management decision since 17 Dec. Marketing reported that Reneco says it will leave the building if its Tawtheeq is not received this week."
- },
- {
-  "n": 7,
-  "area": "Business development",
-  "text": "Sirius Holdings completed BCT Flowers' vendor onboarding and shared the approved LPO. The St. Regis Saadiyat reply on the 22 Dec LUO OUI outdoor session has not been seen."
- },
- {
-  "n": 8,
-  "area": "Tasks",
-  "text": "4 new tasks were added and staff marked 2 tasks Done since the last report (the flower order and the fifth vehicle return). 12 tasks are marked Needs decision, including the lift AMC proposals, the room 801 refund, the maintenance material request, the Al Wathba LED lamp quotations and the NCT&H e-invoicing form; none is Blocked. 7 open tasks are past their due date. RR Facility reports the Al Wathba pool refill done, but the sheet still shows that task In progress."
- }
+ {"n": 1, "area": "Occupancy", "text": "78 of 183 units were occupied on Tuesday 22 Dec (42.6%), including 25 Rabdan rooms, the same as on 21 Dec. Reception logged no check-ins, 1 check-out and no walk-in inquiries."},
+ {"n": 2, "area": "Reporting", "text": "4 of 7 department reports came in for 22 Dec: the Operations daily report, Maintenance, HR & Accounts and café sales. Reception's room availability report also arrived. No Housekeeping, Flower shop or IT daily report was seen by this morning."},
+ {"n": 3, "area": "Maintenance", "text": "Maintenance completed 10 jobs on 22 Dec, including the room 406 washroom ceiling, corridor wall painting near rooms 1601 and 1607, four fixes in room 1201 and fused lights in room 1306. Staircase and corridor painting, the fire riser coupling, the fire extinguisher PPM and the water tank ball valve are still pending."},
+ {"n": 4, "area": "Problems", "text": "Operations listed five problems needing rectification: the lift (urgent), hot water, AC thermostats, the calorifier leak and the room 801 guest refund complaint."},
+ {"n": 5, "area": "Ras Al Khaimah client", "text": "Operations inspected and confirmed 21 Premium Units for the Ras Al Khaimah client's January 2027 short stay and reported the client's payment received in full. Maintenance, IT and Housekeeping were asked to finish pending works and room setup before arrival, and Reception asked the client for guest documents."},
+ {"n": 6, "area": "Decisions waiting", "text": "Operations listed four items under Management approval: the lift AMC and repair quotation, the Deliveroo contract (ready for signature), the Al Wathba CCTV quotation and the Palm Sports gym contract. Accounts listed the Averda supplier payment as waiting for approval, and IT asked Accounts to approve the payment to close the old Wi-Fi account."},
+ {"n": 7, "area": "Sales & business", "text": "The café sales report showed 226 AED from 12 covers on 22 Dec (184 AED drinks, 42 AED food). Elsewedy Electric asked for corporate monthly rates for a one-month stay from 23 Dec. The PACT contract is signed and the Sirius Holdings flower onboarding forms are complete."},
+ {"n": 8, "area": "Tasks", "text": "6 new tasks were added; no task was marked Done since the last report. 12 tasks are marked Needs decision, including the lift AMC proposals, the room 801 refund, the maintenance material request, the Al Wathba LED lamp quotations and the NCT&H e-invoicing form; none is Blocked. 10 open tasks are past their due date."}
 ]

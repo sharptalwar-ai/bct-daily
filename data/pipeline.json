@@ -20,8 +20,8 @@
   "lead": "Ras Al Khaimah client",
   "need": "15 premium rooms for 5 days",
   "stage": "Won",
-  "last": "2026-12-14",
-  "note": "Earlier asked for a discount and double-occupancy options. Operations reported on 17 Nov that the client approved the proposal (15 premium rooms, 5 days); booking and payment not yet confirmed. On 18 Nov Operations sent the client the accommodation proposal with confirmation and check-in requirements. On 19 Nov Operations reported it is waiting for the client’s response and confirmation. Still waiting for the client’s confirmation on 20 Nov. On 21 Nov Operations reported the client being handed over to Accounts; booking and payment still not confirmed. On 1 Dec Operations sent a revised proposal for 20 Jan – 1 Feb 2027; the client is willing to proceed but asked for an additional discount for the larger group, pending management review. On 3 Dec Operations confirmed the offer was approved by Management and the CEO, sent a revised premium apartment offer and asked the client to sign the price agreement. On 4 Dec the client confirmed the final room list, dates and budget; Operations reported the client will transfer payment on Monday. On 5 Dec Operations sent the client the accommodation offer; the client is expected to transfer payment on Monday. On 7 Dec Operations listed the accommodation offer for follow-up; the client is expected to transfer payment on Monday. Payment not yet confirmed. On 8 Dec the client chased for feedback and payment details; Operations sent the price agreement and contract for signature with a proforma invoice for payment. Payment not yet confirmed. On 14 Dec Operations reported the client’s payment done for 21 units, and sent the client the amended price agreement with the room types revised to Premium (1 bed / 3 beds)."
+  "last": "2026-12-22",
+  "note": "Earlier asked for a discount and double-occupancy options. Operations reported on 17 Nov that the client approved the proposal (15 premium rooms, 5 days); booking and payment not yet confirmed. On 18 Nov Operations sent the client the accommodation proposal with confirmation and check-in requirements. On 19 Nov Operations reported it is waiting for the client’s response and confirmation. Still waiting for the client’s confirmation on 20 Nov. On 21 Nov Operations reported the client being handed over to Accounts; booking and payment still not confirmed. On 1 Dec Operations sent a revised proposal for 20 Jan – 1 Feb 2027; the client is willing to proceed but asked for an additional discount for the larger group, pending management review. On 3 Dec Operations confirmed the offer was approved by Management and the CEO, sent a revised premium apartment offer and asked the client to sign the price agreement. On 4 Dec the client confirmed the final room list, dates and budget; Operations reported the client will transfer payment on Monday. On 5 Dec Operations sent the client the accommodation offer; the client is expected to transfer payment on Monday. On 7 Dec Operations listed the accommodation offer for follow-up; the client is expected to transfer payment on Monday. Payment not yet confirmed. On 8 Dec the client chased for feedback and payment details; Operations sent the price agreement and contract for signature with a proforma invoice for payment. Payment not yet confirmed. On 14 Dec Operations reported the client’s payment done for 21 units, and sent the client the amended price agreement with the room types revised to Premium (1 bed / 3 beds). On 22 Dec Operations confirmed the 21 Premium Units, reported the full payment received and verified, and Reception asked the client for guest details and documents for the January 2027 check-in."
  },
  {
   "id": "P9",
@@ -142,5 +142,13 @@
   "stage": "Proposal",
   "last": "2026-12-19",
   "note": "Operations sent a corporate accommodation proposal on 18 Dec and resent it on 19 Dec, offering a viewing and corporate rates. Reply not yet seen."
+ },
+ {
+  "id": "P27",
+  "lead": "Elsewedy Electric (group company)",
+  "need": "Corporate B2B rates; one-month stay 23 Dec 2026 – 23 Jan 2027, no breakfast, unit with or without kitchen",
+  "stage": "Follow-up",
+  "last": "2026-12-22",
+  "note": "Asked on 22 Dec for corporate rates for occasional visitors and then for a one-month stay. Marketing replied that meals are not offered and asked about the kitchen; Elsewedy asked for monthly totals for both options. Rates not yet sent."
  }
 ]

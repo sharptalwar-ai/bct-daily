@@ -1,5 +1,59 @@
 [
  {
+  "id": "T222",
+  "date": "2026-12-22",
+  "from": "PACT",
+  "owner": "Accounts",
+  "task": "Complete PACT's UAE e-invoicing customer validation form for AJ 1881 before the 24 Dec deadline",
+  "due": "2026-12-24",
+  "status": "Not started"
+ },
+ {
+  "id": "T221",
+  "date": "2026-12-22",
+  "from": "Elsewedy Electric",
+  "owner": "Marketing",
+  "task": "Send Elsewedy Electric the best corporate monthly rates, with taxes and charges, for a unit with a kitchen and a unit without a kitchen for a one-month stay from 23 Dec 2026 to 23 Jan 2027",
+  "due": "2026-12-23",
+  "status": "Not started"
+ },
+ {
+  "id": "T220",
+  "date": "2026-12-22",
+  "from": "Accounts",
+  "owner": "GarFuture IFM",
+  "task": "Send Blumont the updated invoice for the earlier fit-out works so Accounts can review it",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T219",
+  "date": "2026-12-22",
+  "from": "IT",
+  "owner": "Accounts",
+  "task": "Confirm whether the one-time payment to close the old Business in a Box Wi-Fi account can proceed so IT can finalise the disconnection",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T218",
+  "date": "2026-12-22",
+  "from": "Reception",
+  "owner": "Reception",
+  "task": "Collect the Ras Al Khaimah client's guest details and documents needed for the January 2027 check-in",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T217",
+  "date": "2026-12-22",
+  "from": "Operations Manager",
+  "owner": "Maintenance / IT / Housekeeping",
+  "task": "Complete all pending rectifications, TV and Wi-Fi checks and full room setup in the 21 Premium Units allocated to the Ras Al Khaimah client before the guests arrive, and report the pending works and materials needed",
+  "due": null,
+  "status": "Not started"
+ },
+ {
   "id": "T216",
   "date": "2026-12-21",
   "from": "IT",
@@ -186,24 +240,6 @@
   "owner": "Operations Manager",
   "task": "Inspect and repair the 9 items in the CEO's urgent maintenance notice (leaks near the control valve and on the 7th floor, washroom ceilings in rooms 406 and 412, room 507 ceiling, 2nd-floor corridor AC vent, a ceiling light fitting, 5th-floor corridor wall, 2nd-floor lift lobby skirting) and return a PDF with before-and-after photos, technician and completion time for each",
   "due": "2026-12-17",
-  "status": "Done"
- },
- {
-  "id": "T195",
-  "date": "2026-12-15",
-  "from": "AJ1881 Restaurant",
-  "owner": "Operations Manager",
-  "task": "Review the Oui Café lobby promotion ideas and the request for menu boards at the main entrances and lifts and printed takeaway menus",
-  "due": null,
-  "status": "Done"
- },
- {
-  "id": "T194",
-  "date": "2026-12-15",
-  "from": "IHC",
-  "owner": "Accounts",
-  "task": "Arrange signature of the IHC flower contract, now approved by IHC's legal team, and send IHC the signed copy",
-  "due": null,
   "status": "Done"
  },
  {
