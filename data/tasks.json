@@ -1,370 +1,37 @@
 [
  {
-  "id": "T222",
-  "date": "2026-12-22",
-  "from": "PACT",
-  "owner": "Accounts",
-  "task": "Complete PACT's UAE e-invoicing customer validation form for AJ 1881 before the 24 Dec deadline",
-  "due": "2026-12-24",
-  "status": "Not started"
- },
- {
-  "id": "T221",
-  "date": "2026-12-22",
-  "from": "Elsewedy Electric",
-  "owner": "Marketing",
-  "task": "Send Elsewedy Electric the best corporate monthly rates, with taxes and charges, for a unit with a kitchen and a unit without a kitchen for a one-month stay from 23 Dec 2026 to 23 Jan 2027",
-  "due": "2026-12-23",
-  "status": "Not started"
- },
- {
-  "id": "T220",
-  "date": "2026-12-22",
-  "from": "Accounts",
-  "owner": "GarFuture IFM",
-  "task": "Send Blumont the updated invoice for the earlier fit-out works so Accounts can review it",
-  "due": null,
-  "status": "Not started"
- },
- {
-  "id": "T219",
-  "date": "2026-12-22",
-  "from": "IT",
-  "owner": "Accounts",
-  "task": "Confirm whether the one-time payment to close the old Business in a Box Wi-Fi account can proceed so IT can finalise the disconnection",
-  "due": null,
-  "status": "Not started"
- },
- {
-  "id": "T218",
-  "date": "2026-12-22",
-  "from": "Reception",
-  "owner": "Reception",
-  "task": "Collect the Ras Al Khaimah client's guest details and documents needed for the January 2027 check-in",
-  "due": null,
-  "status": "Not started"
- },
- {
-  "id": "T217",
-  "date": "2026-12-22",
-  "from": "Operations Manager",
-  "owner": "Maintenance / IT / Housekeeping",
-  "task": "Complete all pending rectifications, TV and Wi-Fi checks and full room setup in the 21 Premium Units allocated to the Ras Al Khaimah client before the guests arrive, and report the pending works and materials needed",
-  "due": null,
-  "status": "Not started"
- },
- {
-  "id": "T216",
-  "date": "2026-12-21",
-  "from": "IT",
-  "owner": "IT",
-  "task": "Complete the cabling for the additional camera",
-  "due": null,
-  "status": "Not started"
- },
- {
-  "id": "T215",
-  "date": "2026-12-21",
-  "from": "AJ1881 Restaurant",
-  "owner": "Operations Manager",
-  "task": "Arrange the ingredients for the new menu trial and review the café's request for a freezer to avoid stock spoilage",
-  "due": null,
-  "status": "Not started"
- },
- {
-  "id": "T214",
-  "date": "2026-12-21",
-  "from": "AJ1881 Restaurant",
-  "owner": "AJ1881 Restaurant",
-  "task": "Run the food trial for the new café menu",
-  "due": "2026-12-22",
-  "status": "Not started"
- },
- {
-  "id": "T213",
-  "date": "2026-12-21",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Complete the remaining staircase painting and corridor touch-ups, clear the dumped materials from the emergency exit area, replace the domestic water tank ball valve and coordinate Tamouh and RR Facility on the fire riser coupling replacement",
-  "due": "2026-12-22",
-  "status": "Not started"
- },
- {
-  "id": "T212",
-  "date": "2026-12-21",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Confirm with The St. Regis Saadiyat Island the requirements, approvals and exact location for the LUO OUI outdoor wellness activity on 22 Dec, 7:30–9:00 AM",
-  "due": "2026-12-22",
-  "status": "In progress"
- },
- {
-  "id": "T211",
-  "date": "2026-12-19",
-  "from": "Operations Manager",
-  "owner": "Accounts",
-  "task": "Complete the company information form for NCT&H's UAE e-invoicing project and return it to NCT&H",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T210",
-  "date": "2026-12-18",
-  "from": "CEO",
-  "owner": "Vehicle supplier (Infinity Logistics)",
-  "task": "Return the outstanding fifth vehicle to Blumont immediately and confirm the return arrangements",
-  "due": null,
-  "status": "Done"
- },
- {
-  "id": "T209",
-  "date": "2026-12-18",
-  "from": "Metasoft (via Operations Manager)",
-  "owner": "Metasoft (IT vendor)",
-  "task": "Complete the Wi-Fi rack cleanup and labelling, submit the project completion report and inspect the site for the additional cameras next week",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T208",
-  "date": "2026-12-18",
-  "from": "Operations Manager",
-  "owner": "Flower shop",
-  "task": "Place the flower order with Gulf Flowers, the lowest complete quotation, after checking that all flowers are fresh and meet quality standards",
-  "due": null,
-  "status": "Done"
- },
- {
-  "id": "T207",
-  "date": "2026-12-17",
-  "from": "Oui Café",
-  "owner": "Operations Manager",
-  "task": "Provide the Oui Café's Deliveroo requirements: menu with photos, bank IBAN, trade licence and email ID",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T206",
-  "date": "2026-12-17",
-  "from": "Maintenance",
-  "owner": "Operations Manager",
-  "task": "Review and approve the Maintenance material request list for building maintenance works and arrange the materials",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T205",
-  "date": "2026-12-17",
-  "from": "RR Facility (via Operations Manager)",
-  "owner": "Operations Manager",
-  "task": "Once Management decides, tell RR Facility whether to keep the two-day weekly housekeeping arrangement at the full monthly fee or end the service on 31 Dec",
-  "due": "2026-12-31",
-  "status": "Done"
- },
- {
-  "id": "T204",
-  "date": "2026-12-17",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Advise what immediate action can be taken on the room 801 guest's refund complaint, coordinate with the relevant departments and give a clear update on next steps",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T203",
-  "date": "2026-12-17",
-  "from": "CEO",
-  "owner": "Flower shop",
-  "task": "Submit the pending flower supplier quotations, including direct international suppliers from outside the UAE",
-  "due": "2026-12-18",
-  "status": "Done"
- },
- {
-  "id": "T202",
-  "date": "2026-12-17",
-  "from": "CEO",
-  "owner": "Flower shop",
-  "task": "Deep-clean the flower shop inside and outside four times a day, refresh the flower settings daily and post daily photos of the shop and arrangements to the WhatsApp group",
-  "due": null,
-  "status": "Done"
- },
- {
-  "id": "T201",
-  "date": "2026-12-16",
-  "from": "Oui Café",
-  "owner": "Operations Manager",
-  "task": "Arrange the Oui Café lobby's pending supply request, as coffee beans are running out",
-  "due": "2026-12-17",
-  "status": "In progress"
- },
- {
-  "id": "T200",
-  "date": "2026-12-16",
-  "from": "Management office",
-  "owner": "AJ1881 Restaurant",
-  "task": "Hand the original AJ1881 Z-report copies for 22 Oct to 14 Dec to Accounts for checking and filing",
-  "due": null,
-  "status": "Done"
- },
- {
-  "id": "T199",
-  "date": "2026-12-16",
-  "from": "Oui Café",
-  "owner": "Oui Café",
-  "task": "Finalise the Oui Café lobby menu with the chef and team, using guest feedback, and submit it for launch approval",
-  "due": "2026-12-17",
-  "status": "Done"
- },
- {
-  "id": "T198",
-  "date": "2026-12-16",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Complete the handover of BCT Flowers expense records, office contracts and monthly billing details to Accounts",
-  "due": "2026-12-17",
-  "status": "Done"
- },
- {
-  "id": "T197",
-  "date": "2026-12-16",
-  "from": "Maintenance",
-  "owner": "Maintenance",
-  "task": "Follow up Tamouh on completing the fire extinguisher PPM and Solo Energy on the hot water system inspection and repair",
-  "due": "2026-12-17",
-  "status": "In progress"
- },
- {
-  "id": "T196",
-  "date": "2026-12-16",
-  "from": "CEO",
-  "owner": "Operations Manager",
-  "task": "Inspect and repair the 9 items in the CEO's urgent maintenance notice (leaks near the control valve and on the 7th floor, washroom ceilings in rooms 406 and 412, room 507 ceiling, 2nd-floor corridor AC vent, a ceiling light fitting, 5th-floor corridor wall, 2nd-floor lift lobby skirting) and return a PDF with before-and-after photos, technician and completion time for each",
-  "due": "2026-12-17",
-  "status": "Done"
- },
- {
-  "id": "T193",
-  "date": "2026-12-15",
-  "from": "Operations Manager",
-  "owner": "RR Facility",
-  "task": "Send a maintenance team to the Al Wathba location to refill the swimming pool",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T192",
-  "date": "2026-12-14",
-  "from": "RR Facility (via Operations Manager)",
-  "owner": "Operations Manager",
-  "task": "Send the Al Wathba Villa LED wall lamp quotations (8 lamps) to Management for approval",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T189",
-  "date": "2026-12-14",
-  "from": "Operations Manager",
-  "owner": "Maintenance",
-  "task": "Assess and repair the ground-floor AHU blower bearing coupling and the Basement 2 domestic water tank wall, and confirm whether in-house work or vendor support is needed",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T187",
-  "date": "2026-12-14",
-  "from": "Management",
-  "owner": "Operations Manager",
-  "task": "Share the complete lift AMC proposals from all three vendors for Management review",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T185",
-  "date": "2026-12-12",
-  "from": "Operations Manager",
-  "owner": "Maintenance",
-  "task": "Inspect the leaking fountains at Al Wathba Villa and confirm whether the repairs can be done in-house or need outside support",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T184",
-  "date": "2026-12-12",
-  "from": "Operations Manager",
-  "owner": "RR Facility",
-  "task": "Share copies of all active AMC contracts, current service agreements and contracts nearing expiry (with expiry dates) for Blumont Capital Tower",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T179",
-  "date": "2026-12-10",
-  "from": "IT",
-  "owner": "IT",
-  "task": "Replace the 4 offline cameras and the NVR at Al Wathba Farmhouse to restore admin access, and clean all camera lenses, subject to approval",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T176",
-  "date": "2026-12-09",
-  "from": "RR Facility",
-  "owner": "Operations Manager",
-  "task": "Confirm to RR Facility the housekeeping and maintenance staff deployment for Villa 11 and Al Wathba Villa, and whether it is temporary or permanent",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T175",
-  "date": "2026-12-09",
-  "from": "Maintenance",
-  "owner": "Operations Manager",
-  "task": "Review the Al Wathba Villa inspection snag list and assign the concerned team to complete the pending rectification works",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T173",
-  "date": "2026-12-09",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Follow up the BCT Flowers registration with Talabat, Deliveroo and Keeta, and gather Talabat's remaining requirements (bank details, owner's ID and signature)",
-  "due": null,
-  "status": "In progress"
- },
- {
-  "id": "T155",
-  "date": "2026-12-05",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Follow up the TEcon BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
-  "due": "2026-12-06",
-  "status": "Needs decision"
- },
- {
-  "id": "T152",
-  "date": "2026-12-04",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal (Talabat, Deliveroo, Keeta, Noon)",
-  "due": "2026-12-05",
-  "status": "Needs decision"
- },
- {
-  "id": "T147",
-  "date": "2026-12-03",
+  "id": "T131",
+  "date": "2026-12-01",
   "from": "Operations Manager",
   "owner": "Operations Manager",
   "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
-  "due": "2026-12-04",
+  "due": "2026-12-02",
   "status": "Needs decision"
  },
  {
-  "id": "T143",
+  "id": "T135",
+  "date": "2026-12-02",
+  "from": "HR & Accounts",
+  "owner": "All staff",
+  "task": "Treat 2 and 3 Dec as normal working days; take substitute and regular days off only as scheduled and approved by Management",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T139",
+  "date": "2026-12-02",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Manage BCT Flowers social media, prepare new arrangements and video content, and follow up the supplier on the next shipment and delivery schedule for IHC and Sirius Holdings",
+  "due": "2026-12-03",
+  "status": "In progress"
+ },
+ {
+  "id": "T140",
   "date": "2026-12-03",
   "from": "HR & Accounts",
   "owner": "Operations Manager",
-  "task": "Focus the Al Samha F&B team on increasing sales, controlling expenses and stock, and team performance",
+  "task": "Start the in-house pest control schedule immediately, coordinating with RR Pest Control’s Monday and Tuesday visits",
   "due": null,
   "status": "In progress"
  },
@@ -378,39 +45,390 @@
   "status": "In progress"
  },
  {
-  "id": "T140",
+  "id": "T143",
   "date": "2026-12-03",
   "from": "HR & Accounts",
   "owner": "Operations Manager",
-  "task": "Start the in-house pest control schedule immediately, coordinating with RR Pest Control’s Monday and Tuesday visits",
+  "task": "Focus the Al Samha F&B team on increasing sales, controlling expenses and stock, and team performance",
   "due": null,
   "status": "In progress"
  },
  {
-  "id": "T139",
-  "date": "2026-12-02",
-  "from": "Flower shop",
-  "owner": "Flower shop",
-  "task": "Manage BCT Flowers social media, prepare new arrangements and video content, and follow up the supplier on the next shipment and delivery schedule for IHC and Sirius Holdings",
-  "due": "2026-12-03",
-  "status": "In progress"
- },
- {
-  "id": "T135",
-  "date": "2026-12-02",
-  "from": "HR & Accounts",
-  "owner": "All staff",
-  "task": "Treat 2 and 3 Dec as normal working days; take substitute and regular days off only as scheduled and approved by Management",
-  "due": null,
-  "status": "Needs decision"
- },
- {
-  "id": "T131",
-  "date": "2026-12-01",
+  "id": "T147",
+  "date": "2026-12-03",
   "from": "Operations Manager",
   "owner": "Operations Manager",
   "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
-  "due": "2026-12-02",
+  "due": "2026-12-04",
   "status": "Needs decision"
+ },
+ {
+  "id": "T152",
+  "date": "2026-12-04",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up the TECON BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal (Talabat, Deliveroo, Keeta, Noon)",
+  "due": "2026-12-05",
+  "status": "Needs decision"
+ },
+ {
+  "id": "T155",
+  "date": "2026-12-05",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up the TEcon BMS quotation and scope of work, continue bulk room proposals, complete the vacant room inspection reports and prepare the Oui Café delivery platform proposal",
+  "due": "2026-12-06",
+  "status": "Needs decision"
+ },
+ {
+  "id": "T173",
+  "date": "2026-12-09",
+  "from": "Flower shop",
+  "owner": "Flower shop",
+  "task": "Follow up the BCT Flowers registration with Talabat, Deliveroo and Keeta, and gather Talabat's remaining requirements (bank details, owner's ID and signature)",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T175",
+  "date": "2026-12-09",
+  "from": "Maintenance",
+  "owner": "Operations Manager",
+  "task": "Review the Al Wathba Villa inspection snag list and assign the concerned team to complete the pending rectification works",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T176",
+  "date": "2026-12-09",
+  "from": "RR Facility",
+  "owner": "Operations Manager",
+  "task": "Confirm to RR Facility the housekeeping and maintenance staff deployment for Villa 11 and Al Wathba Villa, and whether it is temporary or permanent",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T179",
+  "date": "2026-12-10",
+  "from": "IT",
+  "owner": "IT",
+  "task": "Replace the 4 offline cameras and the NVR at Al Wathba Farmhouse to restore admin access, and clean all camera lenses, subject to approval",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T184",
+  "date": "2026-12-12",
+  "from": "Operations Manager",
+  "owner": "RR Facility",
+  "task": "Share copies of all active AMC contracts, current service agreements and contracts nearing expiry (with expiry dates) for Blumont Capital Tower",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T185",
+  "date": "2026-12-12",
+  "from": "Operations Manager",
+  "owner": "Maintenance",
+  "task": "Inspect the leaking fountains at Al Wathba Villa and confirm whether the repairs can be done in-house or need outside support",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T187",
+  "date": "2026-12-14",
+  "from": "Management",
+  "owner": "Operations Manager",
+  "task": "Share the complete lift AMC proposals from all three vendors for Management review",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T189",
+  "date": "2026-12-14",
+  "from": "Operations Manager",
+  "owner": "Maintenance",
+  "task": "Assess and repair the ground-floor AHU blower bearing coupling and the Basement 2 domestic water tank wall, and confirm whether in-house work or vendor support is needed",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T192",
+  "date": "2026-12-14",
+  "from": "RR Facility (via Operations Manager)",
+  "owner": "Operations Manager",
+  "task": "Send the Al Wathba Villa LED wall lamp quotations (8 lamps) to Management for approval",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T193",
+  "date": "2026-12-15",
+  "from": "Operations Manager",
+  "owner": "RR Facility",
+  "task": "Send a maintenance team to the Al Wathba location to refill the swimming pool",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T197",
+  "date": "2026-12-16",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Follow up Tamouh on completing the fire extinguisher PPM and Solo Energy on the hot water system inspection and repair",
+  "due": "2026-12-17",
+  "status": "In progress"
+ },
+ {
+  "id": "T201",
+  "date": "2026-12-16",
+  "from": "Oui Café",
+  "owner": "Operations Manager",
+  "task": "Arrange the Oui Café lobby's pending supply request, as coffee beans are running out",
+  "due": "2026-12-17",
+  "status": "In progress"
+ },
+ {
+  "id": "T202",
+  "date": "2026-12-17",
+  "from": "CEO",
+  "owner": "Flower shop",
+  "task": "Deep-clean the flower shop inside and outside four times a day, refresh the flower settings daily and post daily photos of the shop and arrangements to the WhatsApp group",
+  "due": null,
+  "status": "Done"
+ },
+ {
+  "id": "T203",
+  "date": "2026-12-17",
+  "from": "CEO",
+  "owner": "Flower shop",
+  "task": "Submit the pending flower supplier quotations, including direct international suppliers from outside the UAE",
+  "due": "2026-12-18",
+  "status": "Done"
+ },
+ {
+  "id": "T204",
+  "date": "2026-12-17",
+  "from": "CEO",
+  "owner": "Operations Manager",
+  "task": "Advise what immediate action can be taken on the room 801 guest's refund complaint, coordinate with the relevant departments and give a clear update on next steps",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T205",
+  "date": "2026-12-17",
+  "from": "RR Facility (via Operations Manager)",
+  "owner": "Operations Manager",
+  "task": "Once Management decides, tell RR Facility whether to keep the two-day weekly housekeeping arrangement at the full monthly fee or end the service on 31 Dec",
+  "due": "2026-12-31",
+  "status": "Done"
+ },
+ {
+  "id": "T206",
+  "date": "2026-12-17",
+  "from": "Maintenance",
+  "owner": "Operations Manager",
+  "task": "Review and approve the Maintenance material request list for building maintenance works and arrange the materials",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T207",
+  "date": "2026-12-17",
+  "from": "Oui Café",
+  "owner": "Operations Manager",
+  "task": "Provide the Oui Café's Deliveroo requirements: menu with photos, bank IBAN, trade licence and email ID",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T208",
+  "date": "2026-12-18",
+  "from": "Operations Manager",
+  "owner": "Flower shop",
+  "task": "Place the flower order with Gulf Flowers, the lowest complete quotation, after checking that all flowers are fresh and meet quality standards",
+  "due": null,
+  "status": "Done"
+ },
+ {
+  "id": "T209",
+  "date": "2026-12-18",
+  "from": "Metasoft (via Operations Manager)",
+  "owner": "Metasoft (IT vendor)",
+  "task": "Complete the Wi-Fi rack cleanup and labelling, submit the project completion report and inspect the site for the additional cameras next week",
+  "due": null,
+  "status": "In progress"
+ },
+ {
+  "id": "T210",
+  "date": "2026-12-18",
+  "from": "CEO",
+  "owner": "Vehicle supplier (Infinity Logistics)",
+  "task": "Return the outstanding fifth vehicle to Blumont immediately and confirm the return arrangements",
+  "due": null,
+  "status": "Done"
+ },
+ {
+  "id": "T211",
+  "date": "2026-12-19",
+  "from": "Operations Manager",
+  "owner": "Accounts",
+  "task": "Complete the company information form for NCT&H's UAE e-invoicing project and return it to NCT&H",
+  "due": null,
+  "status": "Needs decision"
+ },
+ {
+  "id": "T212",
+  "date": "2026-12-21",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Confirm with The St. Regis Saadiyat Island the requirements, approvals and exact location for the LUO OUI outdoor wellness activity on 22 Dec, 7:30–9:00 AM",
+  "due": "2026-12-22",
+  "status": "In progress"
+ },
+ {
+  "id": "T213",
+  "date": "2026-12-21",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Complete the remaining staircase painting and corridor touch-ups, clear the dumped materials from the emergency exit area, replace the domestic water tank ball valve and coordinate Tamouh and RR Facility on the fire riser coupling replacement",
+  "due": "2026-12-22",
+  "status": "Not started"
+ },
+ {
+  "id": "T214",
+  "date": "2026-12-21",
+  "from": "AJ1881 Restaurant",
+  "owner": "AJ1881 Restaurant",
+  "task": "Run the food trial for the new café menu",
+  "due": "2026-12-22",
+  "status": "Not started"
+ },
+ {
+  "id": "T215",
+  "date": "2026-12-21",
+  "from": "AJ1881 Restaurant",
+  "owner": "Operations Manager",
+  "task": "Arrange the ingredients for the new menu trial and review the café's request for a freezer to avoid stock spoilage",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T216",
+  "date": "2026-12-21",
+  "from": "IT",
+  "owner": "IT",
+  "task": "Complete the cabling for the additional camera",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T217",
+  "date": "2026-12-22",
+  "from": "Operations Manager",
+  "owner": "Maintenance / IT / Housekeeping",
+  "task": "Complete all pending rectifications, TV and Wi-Fi checks and full room setup in the 21 Premium Units allocated to the Ras Al Khaimah client before the guests arrive, and report the pending works and materials needed",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T218",
+  "date": "2026-12-22",
+  "from": "Reception",
+  "owner": "Reception",
+  "task": "Collect the Ras Al Khaimah client's guest details and documents needed for the January 2027 check-in",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T219",
+  "date": "2026-12-22",
+  "from": "IT",
+  "owner": "Accounts",
+  "task": "Confirm whether the one-time payment to close the old Business in a Box Wi-Fi account can proceed so IT can finalise the disconnection",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T220",
+  "date": "2026-12-22",
+  "from": "Accounts",
+  "owner": "GarFuture IFM",
+  "task": "Send Blumont the updated invoice for the earlier fit-out works so Accounts can review it",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T221",
+  "date": "2026-12-22",
+  "from": "Elsewedy Electric",
+  "owner": "Marketing",
+  "task": "Send Elsewedy Electric the best corporate monthly rates, with taxes and charges, for a unit with a kitchen and a unit without a kitchen for a one-month stay from 23 Dec 2026 to 23 Jan 2027",
+  "due": "2026-12-23",
+  "status": "Not started"
+ },
+ {
+  "id": "T222",
+  "date": "2026-12-22",
+  "from": "PACT",
+  "owner": "Accounts",
+  "task": "Complete PACT's UAE e-invoicing customer validation form for AJ 1881 before the 24 Dec deadline",
+  "due": "2026-12-24",
+  "status": "Not started"
+ },
+ {
+  "id": "T223",
+  "date": "2026-12-23",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Confirm completion of the 18-piece fire pressure line riser coupling replacement by Tamouh and the rope access team",
+  "due": "2026-12-24",
+  "status": "Not started"
+ },
+ {
+  "id": "T224",
+  "date": "2026-12-23",
+  "from": "RR Facility",
+  "owner": "Operations Manager",
+  "task": "Give RR Facility Management's decision on the housekeeping service: two days a week at the full monthly fee, or ending the service on 31 Dec",
+  "due": "2026-12-31",
+  "status": "Not started"
+ },
+ {
+  "id": "T225",
+  "date": "2026-12-23",
+  "from": "Marketing",
+  "owner": "PAL Group (leasing)",
+  "task": "Prepare the PHO7 Restaurant tenancy contract renewal requested by the tenant",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T226",
+  "date": "2026-12-23",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Review the updated GarFuture IFM invoices received on 23 Dec for the earlier fit-out works",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T227",
+  "date": "2026-12-24",
+  "from": "Reneco",
+  "owner": "Operations Manager",
+  "task": "Resolve the failing Tawtheeq submission and complete the Reneco office contract registration",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T228",
+  "date": "2026-12-24",
+  "from": "Marketing",
+  "owner": "Gas supplier (Alfanar Gas)",
+  "task": "Schedule the building gas refill for Saturday 26 Dec",
+  "due": "2026-12-26",
+  "status": "Not started"
  }
 ]

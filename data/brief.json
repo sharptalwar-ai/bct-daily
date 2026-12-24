@@ -1,10 +1,37 @@
 [
- {"n": 1, "area": "Occupancy", "text": "78 of 183 units were occupied on Tuesday 22 Dec (42.6%), including 25 Rabdan rooms, the same as on 21 Dec. Reception logged no check-ins, 1 check-out and no walk-in inquiries."},
- {"n": 2, "area": "Reporting", "text": "4 of 7 department reports came in for 22 Dec: the Operations daily report, Maintenance, HR & Accounts and café sales. Reception's room availability report also arrived. No Housekeeping, Flower shop or IT daily report was seen by this morning."},
- {"n": 3, "area": "Maintenance", "text": "Maintenance completed 10 jobs on 22 Dec, including the room 406 washroom ceiling, corridor wall painting near rooms 1601 and 1607, four fixes in room 1201 and fused lights in room 1306. Staircase and corridor painting, the fire riser coupling, the fire extinguisher PPM and the water tank ball valve are still pending."},
- {"n": 4, "area": "Problems", "text": "Operations listed five problems needing rectification: the lift (urgent), hot water, AC thermostats, the calorifier leak and the room 801 guest refund complaint."},
- {"n": 5, "area": "Ras Al Khaimah client", "text": "Operations inspected and confirmed 21 Premium Units for the Ras Al Khaimah client's January 2027 short stay and reported the client's payment received in full. Maintenance, IT and Housekeeping were asked to finish pending works and room setup before arrival, and Reception asked the client for guest documents."},
- {"n": 6, "area": "Decisions waiting", "text": "Operations listed four items under Management approval: the lift AMC and repair quotation, the Deliveroo contract (ready for signature), the Al Wathba CCTV quotation and the Palm Sports gym contract. Accounts listed the Averda supplier payment as waiting for approval, and IT asked Accounts to approve the payment to close the old Wi-Fi account."},
- {"n": 7, "area": "Sales & business", "text": "The café sales report showed 226 AED from 12 covers on 22 Dec (184 AED drinks, 42 AED food). Elsewedy Electric asked for corporate monthly rates for a one-month stay from 23 Dec. The PACT contract is signed and the Sirius Holdings flower onboarding forms are complete."},
- {"n": 8, "area": "Tasks", "text": "6 new tasks were added; no task was marked Done since the last report. 12 tasks are marked Needs decision, including the lift AMC proposals, the room 801 refund, the maintenance material request, the Al Wathba LED lamp quotations and the NCT&H e-invoicing form; none is Blocked. 10 open tasks are past their due date."}
+ {
+  "n": 1,
+  "area": "Occupancy",
+  "text": "78 of 183 units were occupied on Wednesday 23 Dec (42.6%), including 25 Rabdan rooms, the same as on 22 Dec. Reception logged no check-ins, no check-outs and 1 walk-in inquiry."
+ },
+ {
+  "n": 2,
+  "area": "Reporting",
+  "text": "3 of 7 department reports came in for 23 Dec: Maintenance, HR & Accounts and café sales. Reception's room availability report also arrived. No Operations summary, Housekeeping, Flower shop or IT report was seen by this morning. IT's 22 Dec report and the facility team's 21 and 22 Dec reports arrived late, on 23 Dec."
+ },
+ {
+  "n": 3,
+  "area": "Maintenance",
+  "text": "Maintenance completed 9 jobs on 23 Dec, all closed: the room 1407 washroom ceiling, cabinet, wallpaper and washroom door fixes in room 511, skirting in room 704, a peeling wall in room 1111, the dryer in room 205, the noisy AC fan bearing in room 1106 and a shattaf holder in room 812. Tamouh and the rope access team were on site to replace 18 fire riser couplings; staircase and corridor painting and the fire extinguisher PPM are still pending."
+ },
+ {
+  "n": 4,
+  "area": "Tenancy",
+  "text": "Reneco chased its Tawtheeq contract again; Operations says the renewal submission is failing because of the change in the contract amount. PHO7 Restaurant asked to renew its tenancy contract. The room 212 tenant will not renew and leaves by 31 Dec. The vehicle supplier returned the fifth car, and its receipt was confirmed."
+ },
+ {
+  "n": 5,
+  "area": "Decisions waiting",
+  "text": "13 register items are waiting on Management, including the lift AMC, the room 801 refund, the Deliveroo contract, the Palm Sports gym contract, the Al Wathba CCTV quotation and the Averda payment, which Accounts listed again. RR Facility chased on 23 Dec for an answer on the housekeeping arrangement."
+ },
+ {
+  "n": 6,
+  "area": "Sales & business",
+  "text": "The café sales report showed 443 AED from 12 covers on 23 Dec (243 AED food, 200 AED drinks). Operations is planning an outdoor yoga activity at The St. Regis on 26 Dec, and a building gas refill was requested for Saturday 26 Dec. Accounts reported no overdue rent and no returned cheques."
+ },
+ {
+  "n": 7,
+  "area": "Tasks",
+  "text": "6 new tasks were added; no task was marked Done since the last report. 12 tasks are marked Needs decision, including the lift AMC proposals, the room 801 refund, the maintenance material request, the Al Wathba LED lamp quotations and the NCT&H e-invoicing form; none is Blocked. 11 open tasks are past their due date. GarFuture sent its updated invoices on 23 Dec, but the tracker still shows that task Not started."
+ }
 ]
