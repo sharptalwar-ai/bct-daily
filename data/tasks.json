@@ -189,24 +189,6 @@
   "status": "In progress"
  },
  {
-  "id": "T202",
-  "date": "2026-12-17",
-  "from": "CEO",
-  "owner": "Flower shop",
-  "task": "Deep-clean the flower shop inside and outside four times a day, refresh the flower settings daily and post daily photos of the shop and arrangements to the WhatsApp group",
-  "due": null,
-  "status": "Done"
- },
- {
-  "id": "T203",
-  "date": "2026-12-17",
-  "from": "CEO",
-  "owner": "Flower shop",
-  "task": "Submit the pending flower supplier quotations, including direct international suppliers from outside the UAE",
-  "due": "2026-12-18",
-  "status": "Done"
- },
- {
   "id": "T204",
   "date": "2026-12-17",
   "from": "CEO",
@@ -214,15 +196,6 @@
   "task": "Advise what immediate action can be taken on the room 801 guest's refund complaint, coordinate with the relevant departments and give a clear update on next steps",
   "due": null,
   "status": "Needs decision"
- },
- {
-  "id": "T205",
-  "date": "2026-12-17",
-  "from": "RR Facility (via Operations Manager)",
-  "owner": "Operations Manager",
-  "task": "Once Management decides, tell RR Facility whether to keep the two-day weekly housekeeping arrangement at the full monthly fee or end the service on 31 Dec",
-  "due": "2026-12-31",
-  "status": "Done"
  },
  {
   "id": "T206",
@@ -429,6 +402,69 @@
   "owner": "Gas supplier (Alfanar Gas)",
   "task": "Schedule the building gas refill for Saturday 26 Dec",
   "due": "2026-12-26",
+  "status": "Not started"
+ },
+ {
+  "id": "T229",
+  "date": "2026-12-24",
+  "from": "St. Regis Saadiyat",
+  "owner": "Operations Manager",
+  "task": "Confirm the preferred venue and timing of the 26 Dec outdoor yoga activity with The St. Regis Saadiyat hotel management so it can check availability",
+  "due": "2026-12-25",
+  "status": "Not started"
+ },
+ {
+  "id": "T230",
+  "date": "2026-12-24",
+  "from": "Accounts",
+  "owner": "Vehicle supplier (Infinity Logistics)",
+  "task": "Confirm the expected payment dates for the outstanding unpaid invoices and send the receipts for payments already made",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T231",
+  "date": "2026-12-24",
+  "from": "RR Facility (via Operations Manager)",
+  "owner": "Operations Manager",
+  "task": "Get Management's decision on the quotation to replace the Chiller 01 compressor PC board at Al Wathba Villa and pass it to RR Facility",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T232",
+  "date": "2026-12-24",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Get Management approval of the proposed New Year's Day (1 Jan 2027) staff holiday schedule and share the final roster with the team",
+  "due": "2026-12-31",
+  "status": "Not started"
+ },
+ {
+  "id": "T233",
+  "date": "2026-12-24",
+  "from": "Operations Manager",
+  "owner": "Securiguard (security vendor)",
+  "task": "Issue security uniforms for the three Blumont security team members",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T234",
+  "date": "2026-12-24",
+  "from": "IT",
+  "owner": "IT",
+  "task": "Replace the room 311 door card reader",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T235",
+  "date": "2026-12-24",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Follow up Management's approval of the NCT&H sushi catering agreement for the 10 Dec event and arrange the pending payment once approved",
+  "due": null,
   "status": "Not started"
  }
 ]
