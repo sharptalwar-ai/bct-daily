@@ -216,15 +216,6 @@
   "status": "In progress"
  },
  {
-  "id": "T208",
-  "date": "2026-12-18",
-  "from": "Operations Manager",
-  "owner": "Flower shop",
-  "task": "Place the flower order with Gulf Flowers, the lowest complete quotation, after checking that all flowers are fresh and meet quality standards",
-  "due": null,
-  "status": "Done"
- },
- {
   "id": "T209",
   "date": "2026-12-18",
   "from": "Metasoft (via Operations Manager)",
@@ -232,15 +223,6 @@
   "task": "Complete the Wi-Fi rack cleanup and labelling, submit the project completion report and inspect the site for the additional cameras next week",
   "due": null,
   "status": "In progress"
- },
- {
-  "id": "T210",
-  "date": "2026-12-18",
-  "from": "CEO",
-  "owner": "Vehicle supplier (Infinity Logistics)",
-  "task": "Return the outstanding fifth vehicle to Blumont immediately and confirm the return arrangements",
-  "due": null,
-  "status": "Done"
  },
  {
   "id": "T211",
@@ -258,7 +240,7 @@
   "owner": "Operations Manager",
   "task": "Confirm with The St. Regis Saadiyat Island the requirements, approvals and exact location for the LUO OUI outdoor wellness activity on 22 Dec, 7:30–9:00 AM",
   "due": "2026-12-22",
-  "status": "In progress"
+  "status": "Done"
  },
  {
   "id": "T213",
@@ -267,7 +249,7 @@
   "owner": "Maintenance",
   "task": "Complete the remaining staircase painting and corridor touch-ups, clear the dumped materials from the emergency exit area, replace the domestic water tank ball valve and coordinate Tamouh and RR Facility on the fire riser coupling replacement",
   "due": "2026-12-22",
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T214",
@@ -276,7 +258,7 @@
   "owner": "AJ1881 Restaurant",
   "task": "Run the food trial for the new café menu",
   "due": "2026-12-22",
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T215",
@@ -339,7 +321,7 @@
   "owner": "Marketing",
   "task": "Send Elsewedy Electric the best corporate monthly rates, with taxes and charges, for a unit with a kitchen and a unit without a kitchen for a one-month stay from 23 Dec 2026 to 23 Jan 2027",
   "due": "2026-12-23",
-  "status": "Not started"
+  "status": "Done"
  },
  {
   "id": "T222",
@@ -465,6 +447,60 @@
   "owner": "Operations Manager",
   "task": "Follow up Management's approval of the NCT&H sushi catering agreement for the 10 Dec event and arrange the pending payment once approved",
   "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T236",
+  "date": "2026-12-25",
+  "from": "Operations Manager",
+  "owner": "All staff",
+  "task": "Do not renew, extend or process any tenant contract without Accounts clearance, Operations review and the CEO's signature, and give every approved renewal a serial number and the company stamp",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T237",
+  "date": "2026-12-25",
+  "from": "Accounts",
+  "owner": "Marketing / Operations Manager",
+  "task": "Verify the security deposit records against the cheque handover list, check whether cheque photocopies exist, and review the contract renewals that are missing signatures and the company seal",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T238",
+  "date": "2026-12-25",
+  "from": "Operations Manager",
+  "owner": "Accounts",
+  "task": "Check whether Blumont Capital falls within the UAE e-invoicing implementation scope and plan the preparations for next year",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T239",
+  "date": "2026-12-25",
+  "from": "Operations Manager",
+  "owner": "Accounts / Operations Manager",
+  "task": "Verify the room 708 security deposit records and get legal advice on how to process the refund for the checked-out tenant",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T240",
+  "date": "2026-12-25",
+  "from": "CEO",
+  "owner": "All staff",
+  "task": "From 26 Dec wear executive attire or the issued uniform, and attach supporting evidence (photos, screenshots or records) to every report, complaint and incident update",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T241",
+  "date": "2026-12-25",
+  "from": "Marketing",
+  "owner": "All staff",
+  "task": "Submit the employee details requested for the Equal Software records (signature photo, UAE address and UAE emergency contact)",
+  "due": "2026-12-26",
   "status": "Not started"
  }
 ]
