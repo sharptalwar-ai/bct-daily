@@ -144,15 +144,6 @@
   "status": "Needs decision"
  },
  {
-  "id": "T189",
-  "date": "2026-12-14",
-  "from": "Operations Manager",
-  "owner": "Maintenance",
-  "task": "Assess and repair the ground-floor AHU blower bearing coupling and the Basement 2 domestic water tank wall, and confirm whether in-house work or vendor support is needed",
-  "due": null,
-  "status": "Needs decision"
- },
- {
   "id": "T192",
   "date": "2026-12-14",
   "from": "RR Facility (via Operations Manager)",
@@ -160,15 +151,6 @@
   "task": "Send the Al Wathba Villa LED wall lamp quotations (8 lamps) to Management for approval",
   "due": null,
   "status": "Needs decision"
- },
- {
-  "id": "T193",
-  "date": "2026-12-15",
-  "from": "Operations Manager",
-  "owner": "RR Facility",
-  "task": "Send a maintenance team to the Al Wathba location to refill the swimming pool",
-  "due": null,
-  "status": "In progress"
  },
  {
   "id": "T197",
@@ -276,7 +258,7 @@
   "owner": "IT",
   "task": "Complete the cabling for the additional camera",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T217",
@@ -285,7 +267,7 @@
   "owner": "Maintenance / IT / Housekeeping",
   "task": "Complete all pending rectifications, TV and Wi-Fi checks and full room setup in the 21 Premium Units allocated to the Ras Al Khaimah client before the guests arrive, and report the pending works and materials needed",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T218",
@@ -294,7 +276,7 @@
   "owner": "Reception",
   "task": "Collect the Ras Al Khaimah client's guest details and documents needed for the January 2027 check-in",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T219",
@@ -339,7 +321,7 @@
   "owner": "Maintenance",
   "task": "Confirm completion of the 18-piece fire pressure line riser coupling replacement by Tamouh and the rope access team",
   "due": "2026-12-24",
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T224",
@@ -411,7 +393,7 @@
   "owner": "Operations Manager",
   "task": "Get Management's decision on the quotation to replace the Chiller 01 compressor PC board at Al Wathba Villa and pass it to RR Facility",
   "due": null,
-  "status": "Not started"
+  "status": "Needs decision"
  },
  {
   "id": "T232",
@@ -429,7 +411,7 @@
   "owner": "Securiguard (security vendor)",
   "task": "Issue security uniforms for the three Blumont security team members",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T234",
@@ -438,7 +420,7 @@
   "owner": "IT",
   "task": "Replace the room 311 door card reader",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T235",
@@ -447,7 +429,7 @@
   "owner": "Operations Manager",
   "task": "Follow up Management's approval of the NCT&H sushi catering agreement for the 10 Dec event and arrange the pending payment once approved",
   "due": null,
-  "status": "Not started"
+  "status": "Needs decision"
  },
  {
   "id": "T236",
@@ -456,7 +438,7 @@
   "owner": "All staff",
   "task": "Do not renew, extend or process any tenant contract without Accounts clearance, Operations review and the CEO's signature, and give every approved renewal a serial number and the company stamp",
   "due": null,
-  "status": "Not started"
+  "status": "Done"
  },
  {
   "id": "T237",
@@ -465,7 +447,7 @@
   "owner": "Marketing / Operations Manager",
   "task": "Verify the security deposit records against the cheque handover list, check whether cheque photocopies exist, and review the contract renewals that are missing signatures and the company seal",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T238",
@@ -474,7 +456,7 @@
   "owner": "Accounts",
   "task": "Check whether Blumont Capital falls within the UAE e-invoicing implementation scope and plan the preparations for next year",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T239",
@@ -483,7 +465,7 @@
   "owner": "Accounts / Operations Manager",
   "task": "Verify the room 708 security deposit records and get legal advice on how to process the refund for the checked-out tenant",
   "due": null,
-  "status": "Not started"
+  "status": "In progress"
  },
  {
   "id": "T240",
@@ -492,7 +474,7 @@
   "owner": "All staff",
   "task": "From 26 Dec wear executive attire or the issued uniform, and attach supporting evidence (photos, screenshots or records) to every report, complaint and incident update",
   "due": null,
-  "status": "Not started"
+  "status": "Done"
  },
  {
   "id": "T241",
@@ -501,6 +483,96 @@
   "owner": "All staff",
   "task": "Submit the employee details requested for the Equal Software records (signature photo, UAE address and UAE emergency contact)",
   "due": "2026-12-26",
+  "status": "In progress"
+ },
+ {
+  "id": "T242",
+  "date": "2026-12-26",
+  "from": "Marketing",
+  "owner": "Operations Manager",
+  "task": "Get Management approval for the lift contractor to inspect and fix the continuous alarm on Lift No. 2 in the lobby, which tenants have complained about",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T243",
+  "date": "2026-12-26",
+  "from": "Marketing",
+  "owner": "Management",
+  "task": "Decide the rates and durations for the tenant renewal and extension requests on contracts expiring on 29 and 31 Dec so Marketing can inform the tenants",
+  "due": "2026-12-29",
+  "status": "Not started"
+ },
+ {
+  "id": "T244",
+  "date": "2026-12-26",
+  "from": "Accounts",
+  "owner": "Marketing / Operations Manager",
+  "task": "Prepare the full list of tenants due for renewal in 2027 with room, period, invoice, deposit and proposed renewal amount, and get Management approval of the amounts before signing",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T245",
+  "date": "2026-12-26",
+  "from": "Accounts",
+  "owner": "Rabdan Academy",
+  "task": "Confirm whether the Rabdan price agreement also applies to professors who pay personally or only to students booked through the Rabdan portal",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T246",
+  "date": "2026-12-26",
+  "from": "Accounts",
+  "owner": "Insurance broker",
+  "task": "Advise whether the broken main entrance glass sliding door is covered by the building property insurance",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T247",
+  "date": "2026-12-26",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Coordinate the fire pump motor re-energisation now that the riser coupling replacement is complete",
+  "due": "2026-12-27",
+  "status": "Not started"
+ },
+ {
+  "id": "T248",
+  "date": "2026-12-26",
+  "from": "Operations Manager",
+  "owner": "Flower shop",
+  "task": "Put the revised Monday flower schedule in place (supplier delivery 8-9 AM, setup 10 AM-12 PM) for IHC, Sirius and the clinics and inform the clients",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T249",
+  "date": "2026-12-26",
+  "from": "Operations Manager",
+  "owner": "Operations Manager",
+  "task": "Arrange the shower head materials needed to fix the rooms",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T250",
+  "date": "2026-12-26",
+  "from": "Oui Café",
+  "owner": "Operations Manager",
+  "task": "Review Oui Café's request to stock the full menu (pastries and sweets, not only drinks) and replace the matcha tools moved to Saadiyat",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T251",
+  "date": "2026-12-26",
+  "from": "Oui Café",
+  "owner": "Oui Café",
+  "task": "Run the meet-and-greet with Santa at Samha Greenhouse",
+  "due": "2026-12-27",
   "status": "Not started"
  }
 ]
