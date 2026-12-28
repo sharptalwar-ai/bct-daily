@@ -574,5 +574,32 @@
   "task": "Run the meet-and-greet with Santa at Samha Greenhouse",
   "due": "2026-12-27",
   "status": "Not started"
+ },
+ {
+  "id": "T252",
+  "date": "2026-12-27",
+  "from": "Oui Café",
+  "owner": "Oui Café / Maintenance",
+  "task": "Report the restroom water line overflow at the Al Samha café to the Samha maintenance team and get the water line fixed",
+  "due": "2026-12-28",
+  "status": "Not started"
+ },
+ {
+  "id": "T253",
+  "date": "2026-12-27",
+  "from": "Oui Café",
+  "owner": "Operations Manager",
+  "task": "Review Oui Café's requests for a foamboard at the park's main entrance, new Oui Cafe signage in place of AJ1881, Wi-Fi, a music speaker and a coordinated driver to move staff between Greenhouse and Blumont",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T254",
+  "date": "2026-12-27",
+  "from": "Accounts",
+  "owner": "Management",
+  "task": "Approve or decline the Averda waste collection supplier payment that Accounts lists as waiting for approval",
+  "due": null,
+  "status": "Not started"
  }
 ]
