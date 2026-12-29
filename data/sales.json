@@ -286,5 +286,11 @@
   "outlet": "BCT Flowers",
   "sales_aed": 0,
   "covers": null
+ },
+ {
+  "date": "2026-12-28",
+  "outlet": "AJ1881 Restaurant",
+  "sales_aed": 48,
+  "covers": 3
  }
 ]

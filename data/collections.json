@@ -12,8 +12,8 @@
   "group": "Tower – commercial",
   "tenant": "Maestro Pizza",
   "detail": "Ground floor",
-  "status": "Reconciled",
-  "note": "Payments cross-checked against the lease on 10 Nov. Accounts' 24 Dec report lists two Maestro Investment LLC cheques as deposited; whether these are Maestro Pizza's rent cheques is not confirmed."
+  "status": "Paid",
+  "note": "Payments cross-checked against the lease on 10 Nov. Accounts' 24 Dec report lists two Maestro Investment LLC cheques as deposited; whether these are Maestro Pizza's rent cheques is not confirmed. On 28 Dec Marketing confirmed from the bank statement that the Maestro cheque payments were received, and Accounts acknowledged."
  },
  {
   "id": "C3",
@@ -78,5 +78,13 @@
   "detail": "3 bedroom · 25 Sep 2026 – 24 Sep 2027",
   "status": "Reconciled",
   "note": "Record updated 10 Nov."
+ },
+ {
+  "id": "C11",
+  "group": "Tower – commercial",
+  "tenant": "Rabdan Academy",
+  "detail": "Student accommodation · November and December 2026 invoices",
+  "status": "Paid",
+  "note": "On 28 Dec Marketing confirmed from the bank statement that the Rabdan payment for November and December was credited."
  }
 ]

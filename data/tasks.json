@@ -216,15 +216,6 @@
   "status": "Needs decision"
  },
  {
-  "id": "T212",
-  "date": "2026-12-21",
-  "from": "Operations Manager",
-  "owner": "Operations Manager",
-  "task": "Confirm with The St. Regis Saadiyat Island the requirements, approvals and exact location for the LUO OUI outdoor wellness activity on 22 Dec, 7:30–9:00 AM",
-  "due": "2026-12-22",
-  "status": "Done"
- },
- {
   "id": "T213",
   "date": "2026-12-21",
   "from": "Maintenance",
@@ -599,6 +590,51 @@
   "from": "Accounts",
   "owner": "Management",
   "task": "Approve or decline the Averda waste collection supplier payment that Accounts lists as waiting for approval",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T255",
+  "date": "2026-12-28",
+  "from": "CEO",
+  "owner": "IT",
+  "task": "Carry out a daily IT inspection of the whole building, including every unoccupied room, and send a daily report listing the rooms checked, defects found, actions taken, items to repair or replace, with photos",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T256",
+  "date": "2026-12-28",
+  "from": "Marketing",
+  "owner": "All staff",
+  "task": "Hand the hard copies of all purchase documents, supplier invoices and sales receipts, arranged by date, to Accounts every morning",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T257",
+  "date": "2026-12-28",
+  "from": "Insurance broker",
+  "owner": "Marketing",
+  "task": "Send the insurance broker any evidence that the main entrance glass door broke from an external impact, as the broker says spontaneous glass breakage is generally not covered",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T258",
+  "date": "2026-12-28",
+  "from": "PAL Group",
+  "owner": "PAL Group (accounts)",
+  "task": "Add comments to Blumont's list of missing tenant deposit cheques, showing which cheques PAL Group holds, and send it back to Marketing",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T259",
+  "date": "2026-12-29",
+  "from": "Operations Manager",
+  "owner": "RR Facility",
+  "task": "Carry out the Al Wathba Villa CCTV and NVR scope of work that the Operations Manager approved on 29 Dec",
   "due": null,
   "status": "Not started"
  }
