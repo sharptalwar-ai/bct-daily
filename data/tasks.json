@@ -637,5 +637,86 @@
   "task": "Carry out the Al Wathba Villa CCTV and NVR scope of work that the Operations Manager approved on 29 Dec",
   "due": null,
   "status": "Not started"
+ },
+ {
+  "id": "T260",
+  "date": "2026-12-29",
+  "from": "CEO",
+  "owner": "Accounts / Marketing",
+  "task": "Submit the full authenticated occupancy and tenant payment audit, confirming the occupied room count and each tenant's payment proof, paid-through date, outstanding balance and renewal status",
+  "due": "2026-12-30",
+  "status": "Not started"
+ },
+ {
+  "id": "T261",
+  "date": "2026-12-29",
+  "from": "Operations Manager",
+  "owner": "Accounts / Reception",
+  "task": "Share the updated consolidated payment list for all tenants, commercial offices, private properties, PHO, Maestro and spa and parking rental, with balances and payments to date",
+  "due": "2026-12-29",
+  "status": "Not started"
+ },
+ {
+  "id": "T262",
+  "date": "2026-12-29",
+  "from": "Operations Manager",
+  "owner": "All staff",
+  "task": "Post updates in the WhatsApp group every 30 minutes, attend the 9 AM, 2 PM and 6 PM lobby briefings and submit an end-of-day report every day",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T263",
+  "date": "2026-12-29",
+  "from": "Accounts",
+  "owner": "Marketing / Reception",
+  "task": "Tell Management and Accounts about every tenant payment renewal in advance, before it is approved or processed",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T264",
+  "date": "2026-12-29",
+  "from": "Operations Manager",
+  "owner": "Management",
+  "task": "Approve the towels and linen purchase needed for the Ras Al Khaimah client's January check-in",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T265",
+  "date": "2026-12-29",
+  "from": "Operations Manager",
+  "owner": "Management",
+  "task": "Approve the Palm Sports gym project contract so Operations can move to the next step",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T266",
+  "date": "2026-12-29",
+  "from": "Operations Manager",
+  "owner": "Maintenance",
+  "task": "Rectify the AC thermostat issues reported in the rooms",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T267",
+  "date": "2026-12-30",
+  "from": "Marketing",
+  "owner": "Tranetech (Equal Software vendor)",
+  "task": "Complete the Equal Software HR Admin module update and fix the problem adding contracts to the system",
+  "due": "2026-12-31",
+  "status": "Not started"
+ },
+ {
+  "id": "T268",
+  "date": "2026-12-29",
+  "from": "PACT",
+  "owner": "Management / Accounts",
+  "task": "Advise PACT of the outstanding amount Healthcare BBP should transfer to Blumont Capital, based on the statement of account PACT sent",
+  "due": null,
+  "status": "Not started"
  }
 ]
