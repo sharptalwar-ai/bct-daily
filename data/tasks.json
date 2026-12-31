@@ -288,15 +288,6 @@
   "status": "Not started"
  },
  {
-  "id": "T221",
-  "date": "2026-12-22",
-  "from": "Elsewedy Electric",
-  "owner": "Marketing",
-  "task": "Send Elsewedy Electric the best corporate monthly rates, with taxes and charges, for a unit with a kitchen and a unit without a kitchen for a one-month stay from 23 Dec 2026 to 23 Jan 2027",
-  "due": "2026-12-23",
-  "status": "Done"
- },
- {
   "id": "T222",
   "date": "2026-12-22",
   "from": "PACT",
@@ -717,6 +708,69 @@
   "owner": "Management / Accounts",
   "task": "Advise PACT of the outstanding amount Healthcare BBP should transfer to Blumont Capital, based on the statement of account PACT sent",
   "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T269",
+  "date": "2026-12-30",
+  "from": "Management",
+  "owner": "Marketing / Operations Manager",
+  "task": "Hand all cheques on hand (blank, signed and tenant security cheques) to Accounts with a signed list of cheque number, payee, amount and date",
+  "due": "2026-12-31",
+  "status": "Not started"
+ },
+ {
+  "id": "T270",
+  "date": "2026-12-30",
+  "from": "Management",
+  "owner": "All staff",
+  "task": "Release no cheque without written approval from Accounts, Operations and the CEO, and change, waive or promise no contract term without written Management approval",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T271",
+  "date": "2026-12-30",
+  "from": "Operations Manager",
+  "owner": "Management",
+  "task": "Approve the CCTV quotation for Al Wathba Villa",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T272",
+  "date": "2026-12-30",
+  "from": "Operations Manager",
+  "owner": "Management",
+  "task": "Approve the Deliveroo contract so the onboarding process can start",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T273",
+  "date": "2026-12-30",
+  "from": "Oui Café",
+  "owner": "Oui Café",
+  "task": "Complete the month-end inventory and sales consolidation",
+  "due": "2026-12-31",
+  "status": "Not started"
+ },
+ {
+  "id": "T274",
+  "date": "2026-12-30",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Process the security deposit clearance for the room 212 tenant checking out on 31 Dec, with the required approvals",
+  "due": "2026-12-31",
+  "status": "Not started"
+ },
+ {
+  "id": "T275",
+  "date": "2026-12-30",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Get a renewal or check-out answer from the tenants of units 211, 409, 612 and 1209, whose contracts end on 30 or 31 Dec",
+  "due": "2026-12-31",
   "status": "Not started"
  }
 ]

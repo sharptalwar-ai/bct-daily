@@ -1,10 +1,42 @@
 [
- {"n": 1, "area": "Occupancy", "text": "Occupancy on Tuesday 29 Dec was 75 of 183 units (41.0%), including 25 Rabdan rooms, down from 76 on 28 Dec. Reception reported no walk-in inquiries or check-ins and 2 check-outs (rooms 612 and 1109)."},
- {"n": 2, "area": "Reporting", "text": "5 of 7 department reports came in for 29 Dec: Operations, Maintenance, Accounts, IT and café sales, plus the Reception room report. No Housekeeping or Flower shop report was seen."},
- {"n": 3, "area": "Audit", "text": "The CEO said the occupied room count is unclear and set a full audit deadline of 30 Dec, asking for the confirmed room count and complete payment records, paid-through dates and renewal status for every tenant. The Operations Manager also asked Accounts and Reception for a consolidated payment list by the end of 29 Dec; it was not seen in email."},
- {"n": 4, "area": "Renewals", "text": "Accounts' renewal update shows rooms 204, 306, 308, 512 and 1309 paid or agreed for January, room 212 not renewing (check-out 31 Dec), room 1112 asking to keep its current price and four tenants not yet reached. Accounts reminded staff that every payment renewal must be notified to Management and Accounts in advance."},
- {"n": 5, "area": "Maintenance", "text": "Maintenance closed 15 room jobs, mainly fused lights, wall painting and fittings in rooms 1509, 1510, 812, 1112 and 705, and finished the Staircase 2 side wall painting. Fire line charging by Tamouh, pressure testing and the fire pump motor re-energisation are still pending."},
- {"n": 6, "area": "Business", "text": "Operations signed the Deliveroo contract, visited Galleria Mall for a business proposal and sent proposals for a lobby food display and delivery and a delivery-only central kitchen at Villa 11. Café card sales were AED 108. IT inspected 13 rooms and fixed the room 803 access card."},
- {"n": 7, "area": "Decisions waiting", "text": "18 register items are waiting on Management. Operations listed the lift repair and AMC, the Palm Sports gym contract and a towels and linen purchase for the Ras Al Khaimah client's January check-in, and said all earlier approvals are still pending. PACT asked Management to confirm the amount Healthcare BBP should transfer to Blumont Capital."},
- {"n": 8, "area": "Tasks", "text": "9 new tasks were added, including the 30 Dec audit, the consolidated payment list and new team reporting rules. No task was marked Done since the last report. 13 tasks are marked Needs decision, including the lift AMC proposals, the room 801 refund, the maintenance material request, the Chiller 01 board, the LED wall lamps and the NCT&H sushi catering payment; none is Blocked. 17 open tasks are past their due date, including the fire pump re-energisation and the PACT e-invoicing form."}
+ {
+  "n": 1,
+  "area": "Occupancy",
+  "text": "Occupancy on Wednesday 30 Dec was 74 of 183 units (40.4%), including 25 Rabdan rooms, down from 75 on 29 Dec. The Facilities room sheet shows 3 check-outs and 10 rooms out of order; rooms 1109 and 810 checked out on 29 and 30 Dec. No check-in or inquiry count was reported."
+ },
+ {
+  "n": 2,
+  "area": "Reporting",
+  "text": "5 of 7 department reports came in for 30 Dec: Operations, Maintenance, Accounts, IT and restaurant sales, plus the Facilities room sheet. No Housekeeping or Flower shop report was seen."
+ },
+ {
+  "n": 3,
+  "area": "Audit and cheques",
+  "text": "The CEO's full occupancy and payment audit was due on 30 Dec; the complete authenticated report was not seen in email. Management set new cheque controls: no cheque leaves the company without written approval from Accounts, Operations and the CEO, all cheques on hand go to Accounts with a signed list by 5 PM on 31 Dec, and no contract term may be changed without written Management approval."
+ },
+ {
+  "n": 4,
+  "area": "Renewals",
+  "text": "Accounts reported unit 701 paid for one month, units 1101, 1301 and 1501 due to pay on 31 Dec, unit 1612 renewing, and units 1112 and 1501 renewing only at the same rate. Room 212 checks out on 31 Dec and wants its deposit cleared the same day; units 211, 409, 612 and 1209 have not replied. Operations said a 5% increase now applies to renewals."
+ },
+ {
+  "n": 5,
+  "area": "Maintenance",
+  "text": "Maintenance closed 11 room jobs, including curtains, wallpaper, painting and lights in rooms 203, 303, 810, 1109, 1211, 1403, 1602 and 512, and continued AC servicing and painting in vacant rooms. Tamouh said a team will come on 31 Dec for the pending fire pressure line work; fire pump re-energisation is still pending."
+ },
+ {
+  "n": 6,
+  "area": "Business",
+  "text": "AJ1881 Restaurant sold AED 523 with 12 covers; the lobby Oui Café made no sales and says it has only coffee and tea to offer. Operations sent the Samha, lobby food display and Villa 11 central kitchen proposals to the group. IT blocked three room cards and fixed the Reception printer and PC."
+ },
+ {
+  "n": 7,
+  "area": "Decisions waiting",
+  "text": "19 register items are waiting on Management. Operations listed the lift AMC and repair quotation, the Deliveroo onboarding contract, the Al Wathba CCTV quotation and the Palm Sports gym contract, and said all earlier approvals are still pending. The Healthcare BBP transfer amount was passed to that company's compliance team and is not yet confirmed."
+ },
+ {
+  "n": 8,
+  "area": "Tasks",
+  "text": "7 new tasks were added, including the cheque handover by 31 Dec, the new cheque and contract rules and the room 212 deposit clearance. No task was marked Done since the last report. 13 tasks are marked Needs decision, including the lift AMC proposals, the room 801 refund, the maintenance material request, the Chiller 01 board, the LED wall lamps and the NCT&H sushi catering payment; none is Blocked. 20 open tasks are past their due date, including the 30 Dec audit, the consolidated payment list and the fire pump re-energisation."
+ }
 ]
