@@ -772,5 +772,113 @@
   "task": "Get a renewal or check-out answer from the tenants of units 211, 409, 612 and 1209, whose contracts end on 30 or 31 Dec",
   "due": "2026-12-31",
   "status": "Not started"
+ },
+ {
+  "id": "T276",
+  "date": "2026-12-31",
+  "from": "CEO",
+  "owner": "Marketing",
+  "task": "Send the CEO a daily update with end-of-day occupancy, check-outs, complaints received, rooms approved as ready with photo evidence, upcoming reservations and same-day inquiries",
+  "due": "2027-01-30",
+  "status": "Not started"
+ },
+ {
+  "id": "T277",
+  "date": "2026-12-31",
+  "from": "Marketing",
+  "owner": "Maintenance",
+  "task": "Fix the no-hot-water complaints in rooms 401 and 312 and the 17th floor spa",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T278",
+  "date": "2026-12-31",
+  "from": "Marketing",
+  "owner": "Housekeeping",
+  "task": "Carry out pest control in room 1312 after the tenant reported cockroaches",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T279",
+  "date": "2026-12-31",
+  "from": "Maintenance",
+  "owner": "Maintenance",
+  "task": "Get Tamouh's confirmation of the fire pressure line pressure test and leakage inspection results",
+  "due": "2027-01-01",
+  "status": "Not started"
+ },
+ {
+  "id": "T280",
+  "date": "2026-12-31",
+  "from": "Operations Manager",
+  "owner": "Oui Café / AJ1881 / St Regis Oui",
+  "task": "Submit the January 2027 stock requirement lists, checked against existing stock, for review and approval before any purchase",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T281",
+  "date": "2026-12-31",
+  "from": "Accounts",
+  "owner": "Operations team",
+  "task": "Record every item received or issued and submit all invoices, bills and receipts to Accounts every week",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T282",
+  "date": "2026-12-31",
+  "from": "Accounts",
+  "owner": "Marketing",
+  "task": "Hand over to Accounts all accounting and finance work currently handled by Marketing, with records and outstanding matters",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T283",
+  "date": "2026-12-31",
+  "from": "Marketing",
+  "owner": "Accounts / Flower shop",
+  "task": "For each flower order get three supplier quotations, choose the lowest, and pay the supplier at or before the Monday morning delivery",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T284",
+  "date": "2026-12-31",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Add the extra Rabdan room checked in on 31 Dec to the January 2027 Rabdan invoice",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T285",
+  "date": "2026-12-31",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Submit the December flower invoices to Sirius, IHC and LifeCore clinic and follow up the unpaid November invoices from Sirius and IHC",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T286",
+  "date": "2026-12-31",
+  "from": "Accounts",
+  "owner": "Accounts",
+  "task": "Follow up the Sama Yalwa car rent invoices for April to November, which Accounts reports as due and submitted",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T287",
+  "date": "2026-12-31",
+  "from": "GarFuture IFM",
+  "owner": "Management",
+  "task": "Decide and reply in writing to GarFuture IFM, which demands its outstanding fit-out payment by next week",
+  "due": null,
+  "status": "Not started"
  }
 ]

@@ -1,47 +1,5 @@
 [
  {
-  "key": "Operations summary|2026-12-24",
-  "dept": "Operations summary",
-  "date": "2026-12-24",
-  "status": "Not seen"
- },
- {
-  "key": "Housekeeping|2026-12-24",
-  "dept": "Housekeeping",
-  "date": "2026-12-24",
-  "status": "Not seen"
- },
- {
-  "key": "Maintenance|2026-12-24",
-  "dept": "Maintenance",
-  "date": "2026-12-24",
-  "status": "Received"
- },
- {
-  "key": "HR & Accounts|2026-12-24",
-  "dept": "HR & Accounts",
-  "date": "2026-12-24",
-  "status": "Received"
- },
- {
-  "key": "Flower shop|2026-12-24",
-  "dept": "Flower shop",
-  "date": "2026-12-24",
-  "status": "Not seen"
- },
- {
-  "key": "IT|2026-12-24",
-  "dept": "IT",
-  "date": "2026-12-24",
-  "status": "Received"
- },
- {
-  "key": "Restaurant sales|2026-12-24",
-  "dept": "Restaurant sales",
-  "date": "2026-12-24",
-  "status": "Received"
- },
- {
   "key": "Operations summary|2026-12-25",
   "dept": "Operations summary",
   "date": "2026-12-25",
@@ -291,6 +249,48 @@
   "key": "Restaurant sales|2026-12-30",
   "dept": "Restaurant sales",
   "date": "2026-12-30",
+  "status": "Received"
+ },
+ {
+  "key": "Operations summary|2026-12-31",
+  "dept": "Operations summary",
+  "date": "2026-12-31",
+  "status": "Received"
+ },
+ {
+  "key": "Housekeeping|2026-12-31",
+  "dept": "Housekeeping",
+  "date": "2026-12-31",
+  "status": "Not seen"
+ },
+ {
+  "key": "Maintenance|2026-12-31",
+  "dept": "Maintenance",
+  "date": "2026-12-31",
+  "status": "Received"
+ },
+ {
+  "key": "HR & Accounts|2026-12-31",
+  "dept": "HR & Accounts",
+  "date": "2026-12-31",
+  "status": "Received"
+ },
+ {
+  "key": "Flower shop|2026-12-31",
+  "dept": "Flower shop",
+  "date": "2026-12-31",
+  "status": "Not seen"
+ },
+ {
+  "key": "IT|2026-12-31",
+  "dept": "IT",
+  "date": "2026-12-31",
+  "status": "Received"
+ },
+ {
+  "key": "Restaurant sales|2026-12-31",
+  "dept": "Restaurant sales",
+  "date": "2026-12-31",
   "status": "Received"
  }
 ]
