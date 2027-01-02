@@ -414,15 +414,6 @@
   "status": "Needs decision"
  },
  {
-  "id": "T236",
-  "date": "2026-12-25",
-  "from": "Operations Manager",
-  "owner": "All staff",
-  "task": "Do not renew, extend or process any tenant contract without Accounts clearance, Operations review and the CEO's signature, and give every approved renewal a serial number and the company stamp",
-  "due": null,
-  "status": "Done"
- },
- {
   "id": "T237",
   "date": "2026-12-25",
   "from": "Accounts",
@@ -448,15 +439,6 @@
   "task": "Verify the room 708 security deposit records and get legal advice on how to process the refund for the checked-out tenant",
   "due": null,
   "status": "In progress"
- },
- {
-  "id": "T240",
-  "date": "2026-12-25",
-  "from": "CEO",
-  "owner": "All staff",
-  "task": "From 26 Dec wear executive attire or the issued uniform, and attach supporting evidence (photos, screenshots or records) to every report, complaint and incident update",
-  "due": null,
-  "status": "Done"
  },
  {
   "id": "T241",
@@ -878,6 +860,24 @@
   "from": "GarFuture IFM",
   "owner": "Management",
   "task": "Decide and reply in writing to GarFuture IFM, which demands its outstanding fit-out payment by next week",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T288",
+  "date": "2027-01-02",
+  "from": "Maintenance",
+  "owner": "Management",
+  "task": "Approve the plumbing materials to replace the faulty basement main water tank filling valve, which does not close and lets water run continuously, and allow Maintenance to arrange supply isolation with Abu Dhabi Water / TAQA",
+  "due": null,
+  "status": "Not started"
+ },
+ {
+  "id": "T289",
+  "date": "2027-01-01",
+  "from": "Marketing",
+  "owner": "Security / Accounts",
+  "task": "Follow the NexFold Laundry procedure: log and sign laundry quantities out and in, get the provider's receipt before items leave, and check month-end invoices against the logbook before a payment request",
   "due": null,
   "status": "Not started"
  }
